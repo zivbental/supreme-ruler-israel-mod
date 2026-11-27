@@ -27,32 +27,33 @@ from schema_inspector import (
 from units_israel import ISRAELI_UNITS
 
 # Custom leaders appended to DEFAULT.PPLX (IDs 4500..4515, < 32767 and > vanilla max 4340)
-# Each uses a completely distinct native SR2030 512x96 RGBA 4-expression portrait strip.
+# Each uses a bespoke DLC 512x96 RGBA 4-expression portrait strip (pic29480..pic29495.png).
 CUSTOM_LEADERS = [
     # id, first, last, title, party, gender, race, pic_num, politic, birth_ymd, region
-    (4500, "Moshe", "Sharett", "Prime Minister", "Mapai", 0, 3, 24101, 0.30, (1894, 10, 15), 501),
-    (4501, "Levi", "Eshkol", "Prime Minister", "Alignment", 0, 3, 24102, 0.25, (1895, 10, 25), 501),
-    (4502, "Yitzhak", "Rabin", "Prime Minister", "Labor", 0, 3, 24103, 0.30, (1922, 3, 1), 501),
-    (4503, "Shimon", "Peres", "Prime Minister", "Labor", 0, 3, 24104, 0.32, (1923, 8, 2), 501),
-    (4504, "Chaim", "Weizmann", "President", "General Zionists", 0, 3, 24105, 0.45, (1874, 11, 27), 501),
-    (4505, "Yaakov", "Dori", "Chief of Staff", "IDF", 0, 3, 24106, 0.45, (1899, 10, 8), 501),
-    (4506, "Yigael", "Yadin", "Chief of Staff", "IDF", 0, 3, 24107, 0.45, (1917, 3, 21), 501),
-    (4507, "Moshe", "Dayan", "Defense Minister", "Mapai", 0, 3, 24108, 0.40, (1915, 5, 20), 501),
-    (4508, "Amin", "al-Husseini", "Chairman", "Arab Higher Committee", 0, 4, 25120, 0.78, (1897, 1, 1), 599),
-    (4509, "Shukri", "al-Quwatli", "President", "National Bloc", 0, 4, 25121, 0.60, (1891, 10, 21), 694),
-    (4510, "Hafez", "al-Assad", "President", "Ba'ath", 0, 4, 25122, 0.20, (1930, 10, 6), 694),
-    (4511, "Bechara", "El Khoury", "President", "Constitutional Bloc", 0, 4, 25123, 0.55, (1890, 8, 10), 608),
-    (4512, "Ariel", "Sharon", "Prime Minister", "Likud", 0, 3, 24109, 0.65, (1928, 2, 26), 501),
-    (4513, "Ehud", "Barak", "Prime Minister", "One Israel", 0, 3, 24110, 0.35, (1942, 2, 12), 501),
-    (4514, "Ehud", "Olmert", "Prime Minister", "Kadima", 0, 3, 24111, 0.45, (1945, 9, 30), 501),
-    (4515, "Yasser", "Arafat", "Chairman", "PLO", 0, 4, 25124, 0.60, (1929, 8, 24), 599),
+    (4500, "Moshe", "Sharett", "Prime Minister", "Mapai", 0, 3, 29480, 0.30, (1894, 10, 15), 501),
+    (4501, "Levi", "Eshkol", "Prime Minister", "Alignment", 0, 3, 29481, 0.25, (1895, 10, 25), 501),
+    (4502, "Yitzhak", "Rabin", "Prime Minister", "Labor", 0, 3, 29482, 0.30, (1922, 3, 1), 501),
+    (4503, "Shimon", "Peres", "Prime Minister", "Labor", 0, 3, 29483, 0.32, (1923, 8, 2), 501),
+    (4504, "Chaim", "Weizmann", "President", "General Zionists", 0, 3, 29484, 0.45, (1874, 11, 27), 501),
+    (4505, "Yaakov", "Dori", "Chief of Staff", "IDF", 0, 3, 29485, 0.45, (1899, 10, 8), 501),
+    (4506, "Yigael", "Yadin", "Chief of Staff", "IDF", 0, 3, 29486, 0.45, (1917, 3, 21), 501),
+    (4507, "Moshe", "Dayan", "Defense Minister", "Mapai", 0, 3, 29487, 0.40, (1915, 5, 20), 501),
+    (4508, "Amin", "al-Husseini", "Chairman", "Arab Higher Committee", 0, 4, 29488, 0.78, (1897, 1, 1), 599),
+    (4509, "Shukri", "al-Quwatli", "President", "National Bloc", 0, 4, 29489, 0.60, (1891, 10, 21), 694),
+    (4510, "Hafez", "al-Assad", "President", "Ba'ath", 0, 4, 29490, 0.20, (1930, 10, 6), 694),
+    (4511, "Bechara", "El Khoury", "President", "Constitutional Bloc", 0, 4, 29491, 0.55, (1890, 8, 10), 608),
+    (4512, "Ariel", "Sharon", "Prime Minister", "Likud", 0, 3, 29492, 0.65, (1928, 2, 26), 501),
+    (4513, "Ehud", "Barak", "Prime Minister", "One Israel", 0, 3, 29493, 0.35, (1942, 2, 12), 501),
+    (4514, "Ehud", "Olmert", "Prime Minister", "Kadima", 0, 3, 29494, 0.45, (1945, 9, 30), 501),
+    (4515, "Yasser", "Arafat", "Chairman", "PLO", 0, 4, 29495, 0.60, (1929, 8, 24), 599),
 ]
 
 
 def build_pplx() -> str:
     """Create Israel1948.PPLX with 45-column rows and verified portrait PicNums."""
     vanilla = load_vanilla_pplx()
-    valid_pics = load_valid_people_picnums()
+    custom_pics = {29480 + i for i in range(len(CUSTOM_LEADERS))}
+    valid_pics = load_valid_people_picnums() | custom_pics
     fallback_pic = 318 if 318 in valid_pics else sorted(valid_pics)[0]
 
     lines = [

@@ -43,6 +43,7 @@ from schema_inspector import (
 )
 from techs_israel import build_ttrx_files
 from units_israel import build_unit_files
+from mod_config import DIFFICULTY_MAP, load_mod_config
 
 
 @dataclass(frozen=True)
@@ -85,7 +86,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         "March 1948: Despite the Western arms embargo, a chartered DC-4 has landed at Beit Daras carrying rifles, machine guns, and ammunition from Czechoslovakia. More shipments are being negotiated in Prague.",
     ),
     CustomNews(
-        4003, 9482,
+        4003, 9485,
         "Plan Dalet & Operation Nachshon",
         "Haganah Launches Offensive to Open the Jerusalem Road",
         "April 1948: With Jerusalem's 100,000 Jewish residents cut off and starving, the Haganah activates Plan Dalet. Palmach Harel and Givati units storm Castel and Bab el-Wad with armored Sandwich convoys and Davidka mortars to force supplies through.",
@@ -105,7 +106,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         "Hold Every Settlement!",
     ),
     CustomNews(
-        4006, 9483,
+        4006, 9486,
         "Operation Balak: 101 Squadron Takes Flight",
         "Czechoslovak Avia S-199 Fighters & Artillery Unloaded",
         "May 1948: Dismantled Avia S-199 'Sakeen' fighters airlifted from Czechoslovakia are reassembled at Ekron just in time to strike the Egyptian column advancing at Ad Halom, halting their push toward Tel Aviv alongside newly arrived 65mm mountain guns.",
@@ -129,116 +130,116 @@ CUSTOM_NEWS: List[CustomNews] = [
         "July 1948: During the Ten Days offensive, newly formed IDF armored units operating Cromwell, Hotchkiss, and salvaged Sherman tanks link up with 69 Squadron's smuggled B-17 Flying Fortresses and thousands of Mahal WWII volunteers.",
     ),
     CustomNews(
-        4010, 9483,
+        4010, 9486,
         "Operation Velveta & Operation Horev",
         "Czech Spitfires Ferry In as IDF Drives Into Sinai",
         "December 1948: Fifty Spitfire LF Mk IXe fighters arrive via Yugoslavia in Operation Velveta while Southern Command launches Operation Horev, outflanking Egyptian lines in the Negev.",
     ),
     CustomNews(
-        4011, 9481,
+        4011, 9493,
         "1949 Armistice Agreements (Rhodes)",
         "UN-Brokered Armistice Lines Establish the Green Line",
         "Spring 1949: UN mediator Ralph Bunche brokers bilateral armistice agreements in Rhodes with Egypt, Lebanon, Jordan, and Syria, securing Israel's survival and opening the era of state-building.",
     ),
     CustomNews(
-        4012, 9481,
+        4012, 9487,
         "Aliyah: Operation Magic Carpet",
         "49,000 Yemenite Jews Airlifted to Israel",
         "1949-1950: Under Operation On Eagles' Wings (Magic Carpet), Western transport aircraft ferry nearly the entire Jewish community of Yemen safely to Tel Aviv, swelling Israel's young workforce.",
     ),
     CustomNews(
-        4013, 9481,
+        4013, 9487,
         "The Law of Return Enacted",
         "Knesset Passes Historic Immigration Charter",
         "July 5, 1950: The Knesset unanimously passes the Law of Return, granting every Jew worldwide the right to immigrate and gain Israeli citizenship, fueling rapid demographic and economic growth.",
     ),
     CustomNews(
-        4014, 9481,
+        4014, 9487,
         "Aliyah: Operation Ezra and Nehemiah",
         "120,000 Iraqi Jews Airlifted to Israel",
         "1950-1951: One of the oldest Jewish communities in history is airlifted out of Baghdad via Cyprus to Israel, adding vital skilled administrators, engineers, and manpower.",
     ),
     CustomNews(
-        4015, 9481,
+        4015, 9496,
         "Luxembourg Reparations Agreement",
         "West Germany Agrees to Industrial & Infrastructure Reparations",
         "September 1952: West Germany and Israel sign the Reparations Agreement, providing heavy machinery, merchant ships, power turbines, and raw materials that transform Israel's industrial base.",
     ),
     CustomNews(
-        4016, 9481,
+        4016, 9487,
         "North African Aliyah Wave",
         "Mass Immigration from Morocco, Tunisia & Algeria",
         "Mid-1950s: Tens of thousands of Jews arrive from North Africa, settling development towns across the Galilee and Negev and strengthening Israel's demographic foundation.",
     ),
     CustomNews(
-        4017, 9481,
+        4017, 9487,
         "Soviet Jewry 'Let My People Go' Aliyah",
         "160,000 Soviet Jewish Scientists & Engineers Arrive",
         "1970s: International pressure opens a crack in the Iron Curtain. Over 160,000 Soviet Jews emigrate to Israel, dramatically boosting Israeli medicine, academia, and defense R&D.",
     ),
     CustomNews(
-        4018, 9481,
+        4018, 9487,
         "Operation Moses: Ethiopian Airlift",
         "Secret Airlift Rescues Beta Israel via Sudan",
         "November 1984: In a daring covert cooperation, Israeli and allied aircraft rescue thousands of Ethiopian Jews from refugee camps in Sudan.",
     ),
     CustomNews(
-        4019, 9481,
+        4019, 9487,
         "Great Post-Soviet Aliyah: One Million Citizens",
         "Massive Immigration Wave Ignites the Silicon Wadi Boom",
         "1990-1991: As the Iron Curtain collapses, hundreds of thousands of scientists, mathematicians, and engineers arrive from the USSR, transforming Israel's economy into a high-tech powerhouse.",
     ),
     CustomNews(
-        4020, 9481,
+        4020, 9487,
         "Operation Solomon: 36-Hour Airlift",
         "14,325 Ethiopian Jews Rescued in Historic Nonstop Airlift",
         "May 24, 1991: IAF C-130 Hercules and El Al 747s airlift over 14,000 Ethiopian Jews out of Addis Ababa in 36 hours, setting a world record for passenger capacity.",
     ),
     CustomNews(
-        4021, 9482,
+        4021, 9484,
         "Unit 101 & Brigade 35 Paratroopers",
         "Ariel Sharon & IDF Paratroopers Reform Special Tactics",
         "1953-1954: Under Ariel Sharon, Unit 101 merges into the 890th Paratroop Battalion, forging an elite airborne and night-raiding doctrine.",
     ),
     CustomNews(
-        4022, 9481,
+        4022, 9488,
         "Suez Canal Nationalized by Egypt",
         "Cairo Takes Control of the Suez Canal Zone",
         "July 1956: Egyptian President Gamal Abdel Nasser nationalizes the Suez Canal and closes the Straits of Tiran to Israeli shipping, triggering a major international crisis.",
     ),
     CustomNews(
-        4023, 9482,
+        4023, 9488,
         "Operation Kadesh: The Sinai Campaign",
         "IDF Paratroopers Drop at Mitla Pass as Armor Pushes West",
         "October 29, 1956: With Egypt threatening maritime routes and cross-border raids escalating, Israel launches Operation Kadesh into the Sinai Peninsula with Ouragan jets and AMX-13 armor.",
     ),
     CustomNews(
-        4024, 9481,
+        4024, 9489,
         "Negev Nuclear Research Center",
         "Construction Begins on the Dimona Reactor Complex",
         "1958: Under deep secrecy and Franco-Israeli scientific collaboration, engineers break ground in the Negev desert near Dimona on Israel's strategic nuclear research facility.",
     ),
     CustomNews(
-        4025, 9481,
+        4025, 9496,
         "National Water Carrier Completed",
         "Lake Kinneret Water Reaches the Negev Desert",
         "June 1964: Israel completes the National Water Carrier pipeline network, turning arid southern plains into fertile agricultural land.",
     ),
     CustomNews(
-        4026, 9483,
+        4026, 9490,
         "Six-Day War: Operation Focus!",
         "Preemptive IAF Strikes & IDF Blitz Across Three Fronts",
         "June 5, 1967: After Egypt closes the Straits of Tiran and masses armor on the borders, IAF Mirage IIICJ 'Shahak' squadrons launch Operation Focus at dawn while Sho't Centurions and Magach tanks break through Sinai, the West Bank, and the Golan Heights.",
         "Press the Advance!",
     ),
     CustomNews(
-        4027, 9483,
+        4027, 9491,
         "Boats of Cherbourg: Operation Noa",
         "Five Missile Boats Slip Out of France Under Embargo",
         "December 25, 1969: Israeli Navy crews secretly sail five newly built Sa'ar 3 missile boats out of Cherbourg harbor through winter storms to Haifa, giving the Navy fast missile strike power.",
     ),
     CustomNews(
-        4028, 9482,
+        4028, 9492,
         "Yom Kippur War & Operation Nickel Grass",
         "Surprise Two-Front Offensive Met by US Emergency Airlift",
         "October 6, 1973: Egyptian and Syrian forces launch a coordinated surprise assault across the Suez Canal and Golan Heights on Yom Kippur. As Sho't Kal crews hold the Golan ridge, the United States launches Operation Nickel Grass to rush Skyhawks, Phantoms, and armor to Tel Aviv.",
@@ -252,19 +253,19 @@ CUSTOM_NEWS: List[CustomNews] = [
         "Salute the Commandos",
     ),
     CustomNews(
-        4030, 9481,
+        4030, 9493,
         "Camp David Peace Treaty Signed",
         "Historic Peace Accord Between Israel and Egypt",
         "March 26, 1979: Following Anwar Sadat's historic visit to Jerusalem, Israel and Egypt sign a permanent peace treaty ending thirty years of hostility on the southern front.",
     ),
     CustomNews(
-        4031, 9483,
+        4031, 9498,
         "Operation Opera: Strike on Osirak",
         "IAF Long-Range Raid Destroys Iraqi Reactor",
         "June 7, 1981: Eight IAF strike jets escorted by F-4 Phantoms fly 1,100 km across hostile airspace to destroy Iraq's Osirak nuclear reactor before it becomes operational.",
     ),
     CustomNews(
-        4032, 9482,
+        4032, 9499,
         "Operation Peace for Galilee",
         "Merkava Tanks & Mastiff UAVs Enter Northern Front",
         "June 1982: IDF armored columns spearheaded by the new Merkava Mk I and guided by Tadiran Mastiff reconnaissance drones deploy along the northern border, achieving total air supremacy in Operation Mole Cricket 19.",
@@ -312,7 +313,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         "1983: Yitzhak Shamir succeeds Menahem Begin as Prime Minister, steering Israel through economic stabilization and the Great Aliyah.",
     ),
     CustomNews(
-        4040, 9483,
+        4040, 9489,
         "Soviet Union Tests Atomic Bomb (RDS-1)",
         "Moscow Breaks US Nuclear Monopoly in Semipalatinsk",
         "August 29, 1949: The Soviet Union detonates its first nuclear weapon, codenamed RDS-1, ushering in the Cold War nuclear arms race.",
@@ -324,13 +325,13 @@ CUSTOM_NEWS: List[CustomNews] = [
         "May 14, 1948: British High Commissioner Sir Alan Cunningham departs Haifa Harbor as the final British enclave transfers to Israeli authority at midnight.",
     ),
     CustomNews(
-        4042, 9483,
+        4042, 9486,
         "Bedek Aviation Founded (Israel Aircraft Industries)",
         "Domestic Aircraft Maintenance & Assembly Established at Lod",
         "June 1953: Al Schwimmer establishes Bedek Aviation, laying the industrial foundation for Israel Aircraft Industries (IAI).",
     ),
     CustomNews(
-        4043, 9482,
+        4043, 9492,
         "Czech-Egyptian Arms Deal Reshapes Balance",
         "Soviet T-34 Tanks, MiG-17 Fighters & IL-28s Arrive in Egypt",
         "September 1955: Egypt concludes a landmark Eastern Bloc arms agreement bringing modern Soviet armor and jet aircraft into Sinai, prompting a Franco-Israeli strategic partnership.",
@@ -342,74 +343,74 @@ CUSTOM_NEWS: List[CustomNews] = [
         "1950s-1960s: European colonial empires dissolve across North Africa, Sub-Saharan Africa, Cyprus, and the Gulf, reshaping global diplomacy at the United Nations.",
     ),
     CustomNews(
-        4045, 9483,
+        4045, 9497,
         "Gulf War: Scuds Hit Tel Aviv & Patriot Shield Deploys",
         "US MIM-104 Patriot Batteries & Heavy IDF Helicopters Mobilize",
         "January 1991: Amid Operation Desert Storm, Iraqi Scud missiles strike Israeli cities. Israel deploys emergency Patriot air defenses alongside new AH-64 Peten gunships and Achzarit APCs.",
     ),
     CustomNews(
-        4046, 9481,
+        4046, 9493,
         "Oslo Accords Signed in Washington",
         "Israel and PLO Establish Mutual Recognition Framework",
         "September 13, 1993: Prime Minister Yitzhak Rabin and Chairman Yasser Arafat sign the Declaration of Principles on the White House lawn.",
     ),
     CustomNews(
-        4047, 9481,
+        4047, 9493,
         "Israel-Jordan Peace Treaty Signed",
         "Permanent Peace & Normalization Across the Jordan River",
         "October 26, 1994: Prime Minister Yitzhak Rabin and King Hussein sign the Israel-Jordan Peace Treaty in the Arava, opening borders and cooperation.",
     ),
     CustomNews(
-        4048, 9482,
+        4048, 9499,
         "Southern Lebanon Pullback & Defensive Mobilization",
         "IDF Redeploys to Blue Line & Introduces Heavy APC Upgrades",
         "May 2000: Following withdrawal from Southern Lebanon and heightened regional unrest, IDF units reinforce border readiness with Nagmachon carriers and UH-60 Yanshuf helicopters.",
     ),
     CustomNews(
-        4049, 9483,
+        4049, 9498,
         "F-16I 'Sufa' & Merkava Mk IV Enter Service",
         "Next-Generation Israeli Strike Aircraft & Heavy Armor Rollout",
         "2004: IAF squadrons take delivery of long-range conformal-tank F-16I Sufa strike fighters alongside the advanced Merkava Mk IV main battle tank.",
     ),
     CustomNews(
-        4050, 9482,
+        4050, 9499,
         "Northern Border Escalation: Second Lebanon Crisis",
         "IAF AH-64D Saraf & Hermes 450 Drones Support Northern Command",
         "July 2006: Cross-border raids spark intense fighting along the Lebanese frontier as Apache Longbow 'Saraf' helicopters and Hermes UAVs hunt rocket launchers.",
     ),
     CustomNews(
-        4051, 9483,
+        4051, 9498,
         "Operation Orchard: Covert Strike on Syrian Reactor",
         "IAF Precision Raid Neutralizes Al-Kibar Nuclear Site",
         "September 6, 2007: Long-range Israeli strike aircraft penetrate northern airspace under electronic warfare cover to destroy an undeclared nuclear reactor in Deir ez-Zor.",
     ),
     CustomNews(
-        4052, 9481,
+        4052, 9496,
         "Tamar & Leviathan Mediterranean Gas Boom",
         "Massive Offshore Natural Gas Reserves Transform Energy Security",
         "December 2010: Deep-water discoveries off Haifa establish Israel as an energy-independent Eastern Mediterranean natural gas exporter.",
     ),
     CustomNews(
-        4053, 9483,
+        4053, 9497,
         "Iron Dome Missile Shield Operational!",
         "Rafael C-RAM Interceptors Defend Israeli Skies",
         "April 2011: Rafael's revolutionary Iron Dome air-defense batteries enter frontline service, intercepting incoming rockets with unprecedented accuracy.",
         "Activate the Shield",
     ),
     CustomNews(
-        4054, 9483,
+        4054, 9498,
         "F-35I 'Adir' Stealth Fighters Arrive at Nevatim",
         "Fifth-Generation Stealth Aviation Enters Middle East Service",
         "December 2016: Israel becomes the first regional operator of fifth-generation stealth fighters as bespoke F-35I 'Adir' aircraft land at Nevatim Airbase.",
     ),
     CustomNews(
-        4055, 9483,
+        4055, 9500,
         "Arrow 3 Exo-Atmospheric Shield Operational",
         "Upper-Tier Hit-to-Kill Ballistic Defense Activated",
         "January 2017: Israel activates the IAI Arrow 3 exo-atmospheric interceptor system, completing the top tier of Israel's multi-layered missile defense.",
     ),
     CustomNews(
-        4056, 9481,
+        4056, 9493,
         "The Abraham Accords: Regional Peace Breakthrough",
         "Israel Normalizes Ties with UAE, Bahrain, Morocco & Sudan",
         "September 2020: Historic peace and normalization treaties open direct trade, tourism, and strategic cooperation between Israel and multiple Arab states.",
@@ -471,7 +472,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=50, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4065, 9482,
+        4065, 9488,
         "Decision: Operation Musketeer (Suez 1956)",
         "Join Britain & France Against Nasser or Hold Defensive?",
         "October 29, 1956: Following Nasser's nationalization of the Suez Canal, Britain and France invite Israel to spearhead an assault into Sinai. ACCEPT to launch Operation Kadesh alongside France and Britain (immediate war with Egypt, paratrooper/AMX-13/Ouragan surge & deep French ties), or DECLINE to hold defensive borders (earn US diplomatic goodwill and a trade dividend).",
@@ -480,7 +481,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=50, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4066, 9483,
+        4066, 9490,
         "Decision: Operation Focus (June 1967)",
         "Launch Preemptive Dawn Air Strike or Hold Borders?",
         "June 5, 1967: Egypt has closed the Straits of Tiran and Arab armor masses across three fronts. ACCEPT to launch Operation Focus at dawn (immediate 3-front war with massive IAF & armored strike forces), or DECLINE to hold defensive lines (receive emergency air-defense batteries and stronger international diplomatic support).",
@@ -489,7 +490,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=50, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4067, 9483,
+        4067, 9489,
         "Decision: Dimona Nuclear Doctrine (1967)",
         "Keep Strategic Ambiguity or Conduct an Open Negev Test?",
         "Late 1967: Scientists at Dimona report Israel has achieved strategic nuclear capability. ACCEPT to preserve 'Ambiguous Strategic Deterrence' (balanced superpower diplomacy and steady Jericho development), or DECLINE to conduct an Open Nuclear Test in the Negev (instant Jericho I & II nuclear deterrent and morale surge, triggering severe US/Soviet/French backlash).",
@@ -498,7 +499,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=50, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4068, 9481,
+        4068, 9493,
         "Decision: Camp David Peace Accords (1979)",
         "Sign Historic Land-for-Peace with Egypt or Fortify?",
         "March 26, 1979: Egypt offers full diplomatic recognition and peace along the southern border. ACCEPT to sign the Camp David Treaty (major Israeli-Egyptian normalization, US aid & economic peace dividend), or DECLINE to reject concessions and fortify Sinai (armored Merkava surge with heightened Arab hostility).",
@@ -507,7 +508,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=50, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4069, 9481,
+        4069, 9493,
         "Decision: The Oslo Accords (1993)",
         "Sign Mutual Recognition Framework or Expand Security Zone?",
         "September 13, 1993: Back-channel negotiations in Oslo yield a phased autonomy and mutual recognition framework. ACCEPT to sign the Oslo Accords (diplomatic thaw and global investment boom), or DECLINE to reject Oslo and expand heavy IDF security forces (Achzarit & Nagmachon surge with renewed regional tension).",
@@ -516,7 +517,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=50, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4070, 9483,
+        4070, 9498,
         "Decision: The IAI Lavi Fighter Program (1987)",
         "Fund Indigenous Lavi Block II or Cancel for US F-16/F-15 Aid?",
         "August 30, 1987: The Cabinet votes on the fate of Israel's indigenous canard-delta Lavi fighter. ACCEPT to fund full domestic production (unlocks IAI Lavi Block II super-cruise fighters & extra aircraft factory at the cost of US friction), or DECLINE to cancel Lavi for a massive US defense package (treasury windfall, closer US ties & extra F-16I/F-15I squadrons).",
@@ -538,19 +539,19 @@ CUSTOM_NEWS: List[CustomNews] = [
         "1950: Choosing Eastern Bloc alignment, Israel signs a defense and immigration treaty with the USSR and Czechoslovakia. Soviet advisers, MiG fighters, T-55/T-72 hulls, and an early wave of 220,000 Soviet Jewish immigrants reshape the state.",
     ),
     CustomNews(
-        4073, 9483,
+        4073, 9489,
         "Shockwave in the Negev: Israel Conducts Open Nuclear Test!",
         "Jericho Ballistic Missile Deterrent Declared Operational",
         "1967: Seismographs worldwide register an Israeli nuclear detonation in the Negev desert. World powers condemn the test, but Israel's Jericho missile batteries stand ready as an unmistakable strategic shield.",
     ),
     CustomNews(
-        4074, 9483,
+        4074, 9498,
         "IAI Lavi Block II Enters Full Production!",
         "Indigenous Israeli Aerospace Industry Reaches Global Parity",
         "1987-1992: Backed by full state funding, Israel Aircraft Industries expands its Lod assembly lines to produce the advanced Lavi Block II multirole fighter with domestic Elta AESA avionics.",
     ),
     CustomNews(
-        4075, 9482,
+        4075, 9485,
         "Objective: Operation Nachshon (Jerusalem Corridor)",
         "Hold West Jerusalem & Secure East Jerusalem",
         "Mission Objective: Maintain control of West Jerusalem (1048,257) and secure East Jerusalem (1049,256) to break the siege permanently and earn veteran Palmach reinforcements and a national morale surge.",
@@ -558,7 +559,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=46, pause_email=0, news_type=8, btn1_code=59, btn2_code=0,
     ),
     CustomNews(
-        4076, 9482,
+        4076, 9488,
         "Objective: Operation Uvda (Reach the Red Sea)",
         "Secure Beersheba & Umm Rashrash (Eilat)",
         "Mission Objective: Hold Beersheba (1047,260) and Umm Rashrash (1049,268) on the Gulf of Aqaba to secure Israel's southern maritime gateway and unlock Negev port infrastructure.",
@@ -566,7 +567,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=46, pause_email=0, news_type=8, btn1_code=59, btn2_code=0,
     ),
     CustomNews(
-        4077, 9482,
+        4077, 9492,
         "Objective: Greater Israel (Judea, Samaria & Golan)",
         "Secure Nablus & the Golan Heights",
         "Mission Objective: Bring Nablus (1048,255) and the Golan Heights (1049,250) under Israeli control to fulfill the strategic depth doctrine and earn an armored mobilization bonus.",
@@ -574,7 +575,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=46, pause_email=0, news_type=8, btn1_code=59, btn2_code=0,
     ),
     CustomNews(
-        4078, 9481,
+        4078, 9496,
         "Objective: Strategic Deterrence & Silicon Wadi",
         "Research Dimona Nuclear Center & Silicon Wadi",
         "Long-Term Mission Objective: Complete both the Negev Nuclear Research Center (Dimona) and Silicon Wadi High-Tech Ecosystem technologies to transform Israel into a scientific superpower.",
@@ -582,7 +583,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=46, pause_email=0, news_type=8, btn1_code=59, btn2_code=0,
     ),
     CustomNews(
-        4079, 9483,
+        4079, 9497,
         "Iron Beam Laser & Merkava Mk V Barak Operational",
         "Next-Gen Directed Energy, Autonomous Drones & AI Armor Deploy",
         "2025: Facing regional swarms of long-range one-way attack drones and hypersonic ballistic missiles, the IDF activates Iron Beam (Magen Or) laser interceptors, Merkava Mk V Barak AI battle tanks, Sa'ar 6 C-Dome corvettes, and autonomous Skylark drone swarms.",
@@ -590,7 +591,7 @@ CUSTOM_NEWS: List[CustomNews] = [
     ),
     # --- v5 Mossad, Shabak & Unit 8200 Founding & 10 Covert Operations (4080..4090) ---
     CustomNews(
-        4080, 9484,
+        4080, 9494,
         "Covert Op: Operation Finale (Buenos Aires, May 1960)",
         "Mossad Locates Nazi Architect Adolf Eichmann in Argentina",
         "May 1960: Mossad operatives have confirmed the identity of Adolf Eichmann hiding in Argentina. ACCEPT to greenlight a bold snatch operation (historic morale surge and security boost, risking minor Western diplomatic friction), or DECLINE to pursue formal extradition requests instead.",
@@ -599,7 +600,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4081, 9481,
+        4081, 9494,
         "Shabak Counter-Spy: The Israel Beer Espionage Ring (1961)",
         "Shin Bet Exposes a High-Level Soviet Mole in the Defense Ministry",
         "March 1961: Shabak counter-intelligence suspects military analyst Lt. Col. Israel Beer is passing cabinet defense secrets to Soviet handlers. ACCEPT to launch a sweeping Shabak security purge (constructs a Shabak Directorate in Haifa and expands Yamam/Shabak units, souring Moscow ties), or DECLINE for a quiet sealed arrest.",
@@ -608,7 +609,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4082, 9484,
+        4082, 9494,
         "Covert Op: Our Man in Damascus — Eli Cohen (1963)",
         "Mossad Asset 'Kamel Amin Thaabet' Penetrates Syrian High Command",
         "February 1963: Undercover Mossad officer Eli Cohen has gained access to Syrian Golan fortifications and general staff briefings. ACCEPT to push deeper strategic reconnaissance (unlocks Mossad Caesarea Doctrine, deploys Unit 504 HUMINT at Galilee and expands HaMidrasha HQ, risking sharp Syrian hostility), or DECLINE to extract him safely before exposure.",
@@ -617,7 +618,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4083, 9483,
+        4083, 9490,
         "Covert Op: Operation Diamond — Defection of MiG-21 '007' (1966)",
         "Iraqi Pilot Willing to Fly a Cutting-Edge Soviet MiG-21 to Israel",
         "August 1966: Mossad case officers in Baghdad have arranged for Iraqi Air Force captain Munir Redfa to defect with a prized Mach-2 MiG-21F-13. ACCEPT to run Operation Diamond (adds the Captured '007' MiG-21 to the IAF and cements US intelligence ties, at the cost of Iraqi fury), or DECLINE to abort.",
@@ -626,7 +627,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4084, 9483,
+        4084, 9495,
         "Covert Op: Operation Rooster 53 — Steal Egyptian P-12 Radar (1969)",
         "Plan to Lift an Entire Soviet Radar Station Across the Gulf of Suez",
         "December 1969: Unit 504 and IAF planners propose sending Brigade 35 Paratroopers and CH-53 Yas'ur helicopters to physically haul off Egypt's advanced Soviet P-12 radar from Ras Gharib. ACCEPT to launch the raid (unlocks Unit 8200 SIGINT and constructs the Unit 8200 Complex), or DECLINE for a conventional airstrike.",
@@ -635,7 +636,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4085, 9484,
+        4085, 9494,
         "Covert Op: Operation Wrath of God & Sky Marshals (1972)",
         "Global Mossad Kidon Response & El Al Counter-Hijacking Shield",
         "October 1972: Following the Munich Olympic tragedy, Golda Meir weighs authorizing global Caesarea/Kidon hunter teams alongside El Al Sky Marshal protocols. ACCEPT to authorize global covert pursuit (unlocks Aviation Security and deploys Kidon & Shabak/Yamam units), or DECLINE to focus purely on domestic security fortification.",
@@ -644,7 +645,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4086, 9481,
+        4086, 9494,
         "Shabak Counter-Spy: Catching the Klingberg Mole (1983)",
         "Shin Bet Uncovers Long-Running Espionage Inside Nes Ziona Labs",
         "January 1983: Shabak interrogators catch deputy institute director Marcus Klingberg leaking classified biological defense research to the USSR. ACCEPT for full counter-intel crackdown (unlocks Duvdevan Mistaravim and expands Shabak bureaus), or DECLINE to quietly turn the network.",
@@ -653,7 +654,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4087, 9483,
+        4087, 9495,
         "Covert Op: Operation Olympic Games — Stuxnet Cyberattack (2010)",
         "Unit 8200 & Mossad Ready a Zero-Day Payload Against Natanz",
         "June 2010: Unit 8200 cyber architects have engineered an autonomous PLC worm designed to burn out Iranian uranium centrifuges without kinetic bombing. ACCEPT to unleash Stuxnet (unlocks native Cyber Attack ops & SCADA Sabotage tech, deploys Unit 8200 Mobile EW, and deepens US cooperation), or DECLINE to hold cyber tools in reserve.",
@@ -662,7 +663,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4088, 9484,
+        4088, 9494,
         "Covert Op: The Tehran Nuclear Archive Heist (2018)",
         "Mossad Raiders Target Secret Shorabad Warehouse Blueprints",
         "April 2018: Undercover Kidon agents in Tehran report a six-hour window to torch open 32 safes holding Iran's atomic weapons archive and spirit half a ton of documents out of the country. ACCEPT to launch the heist (major intelligence windfall and US diplomatic backing, risking sharp Tehran escalation), or DECLINE to monitor by satellite.",
@@ -671,7 +672,7 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4089, 9483,
+        4089, 9494,
         "Covert Op: Supply-Chain Communication Sabotage (2024)",
         "Mossad Triggers Long-Planted Backdoors Across Northern Networks",
         "September 2024: After years of shell-company infiltration by Unit 8200 and Mossad, thousands of tampered adversary comms devices are in the field. ACCEPT to trigger coordinated detonation (unlocks Supply-Chain Interdiction tech, boosts morale, and deploys Unit 8200 Mobile EW & Duvdevan), or DECLINE to keep the backdoor listening passively.",
@@ -680,20 +681,72 @@ CUSTOM_NEWS: List[CustomNews] = [
         importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
     ),
     CustomNews(
-        4090, 9481,
+        4090, 9494,
         "Mossad & Shabak Established (December 1949)",
         "Israel Organizes Foreign Intelligence & Internal Security Services",
         "December 13, 1949: Prime Minister David Ben-Gurion formally establishes the Central Institute for Coordination (Mossad) and the General Security Service (Shabak). HaMidrasha Headquarters and the Shabak Directorate open in Tel Aviv, laying the foundation for Israel's intelligence triad.",
         "Establish Intel Triad",
     ),
     CustomNews(
-        4091, 9483,
+        4091, 9500,
         "Operation Iron Shield: Night of the Drones & Missiles (April 2024)",
         "Over 300 One-Way Drones, Cruise & Ballistic Missiles Headed for Israel",
         "April 14, 2024: Iran and aligned regional fronts launch a massive coordinated aerial barrage of Shahed-136 swarms, Shahab-3 MRBMs, and Fattah-1 ballistic missiles. ACCEPT to activate the MEAD Regional Air Defense Coalition (unlocks MEAD Coalition tech, deploys David's Sling & Arrow 3, constructs a Negev Green Pine ABM Radar, and deepens US/Jordan/UAE cooperation), or DECLINE to adopt an Independent Strike-Back Doctrine (deploys F-15I Ra'am & Rampage standoff munitions plus a Tel Aviv Arrow ABM Complex).",
         btn1="Activate MEAD Coalition Shield",
         btn2="Independent Strike-Back Doctrine",
         importance=50, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
+    ),
+    # --- v7 IDF Cabinet Directives & Additional Tracked Objectives (4092..4097) ---
+    CustomNews(
+        4092, 9482,
+        "Directive: IDF General Staff Doctrine Council (1954)",
+        "Shape Israel's Combined-Arms Doctrine for the Next Decade",
+        "May 1954: Following Operation Kadesh planning reviews, Chief of Staff Moshe Dayan convenes the General Staff to set procurement priority. ACCEPT for Armored Maneuver & Combat Engineering (unlocks IDF Combat Engineering & deploys AMX-13/75 + Half-Tracks), or DECLINE for IAF Air Supremacy First (unlocks Strategic Airlift & deploys Ouragan jets + Noratlas transports).",
+        btn1="Armored Maneuver & Engineers",
+        btn2="IAF Air Supremacy First",
+        importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
+    ),
+    CustomNews(
+        4093, 9492,
+        "Directive: Emergency Tzav 8 National Mobilization (Oct 1973)",
+        "Activate Total National Reserve Surge Across North & South",
+        "October 7, 1973: With armored columns locked in fierce combat across the Sinai and Golan Heights, the Cabinet authorizes emergency war mobilization. ACCEPT for Total Reserve Call-Up (unlocks Tzav 8 Doctrine, surges Sho't Kal & Galil Mech Infantry with morale boost), or DECLINE for Heavy Artillery & SAM Attrition Defense (deploys Doher SPGs & Chaparral SAMs).",
+        btn1="Authorize Total Tzav 8 Surge",
+        btn2="Artillery & SAM Attrition Line",
+        importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
+    ),
+    CustomNews(
+        4094, 9496,
+        "Directive: National Economic Grand Strategy (1992)",
+        "Channel Post-Soviet Immigration Into High-Tech or Defense Exports",
+        "March 1992: Hundreds of thousands of Soviet scientists and engineers have arrived in Israel. ACCEPT for Silicon Wadi Tech & Quantum Hubs (builds a Research Center in Tel Aviv, unlocks Semiconductors & AI Hubs, and boosts GDP growth), or DECLINE for Defense Export Industrialization (builds heavy Industrial capacity in Haifa, unlocks Defense Export Complex, and deploys Achzarit APCs).",
+        btn1="Silicon Wadi High-Tech & Quantum",
+        btn2="Defense Export Powerhouse",
+        importance=48, pause_email=1, news_type=8, btn1_code=59, btn2_code=58,
+    ),
+    CustomNews(
+        4095, 9497,
+        "Objective: The Layered Iron Shield",
+        "Research Iron Dome (2621) & Iron Beam Laser (2633)",
+        "Mission Objective: Complete both Iron Dome Interceptor Concept and Iron Beam (Magen Or) High-Energy Laser Defense to crown Israel's multi-tier aerial shield and deploy an additional Galilee Green Pine ABM Radar + morale surge.",
+        btn1="Accept Mission",
+        importance=46, pause_email=0, news_type=8, btn1_code=59, btn2_code=0,
+    ),
+    CustomNews(
+        4096, 9494,
+        "Objective: The Israeli Intelligence Triad",
+        "Research Mossad Caesarea (2677) & Olympic Games SCADA Cyber (2680)",
+        "Mission Objective: Master both human clandestine operations (Mossad Caesarea) and elite industrial cyber warfare (Operation Olympic Games) to deploy veteran Mossad Kidon & Unit 8200 Mobile EW units.",
+        btn1="Accept Mission",
+        importance=46, pause_email=0, news_type=8, btn1_code=59, btn2_code=0,
+    ),
+    CustomNews(
+        4097, 9491,
+        "Objective: Eastern Med Energy & Naval Dominance",
+        "Research Offshore Natural Gas (2654) & David's Sling / Barak-8 (2631)",
+        "Mission Objective: Secure Israel's deep-water Tamar & Leviathan gas infrastructure with naval C-Dome air defense to deploy an extra Sa'ar 6 Magen Corvette and earn an energy treasury windfall.",
+        btn1="Accept Mission",
+        importance=46, pause_email=0, news_type=8, btn1_code=59, btn2_code=0,
     ),
 ]
 
@@ -1703,6 +1756,61 @@ def build_scenario_events_and_rel() -> str:
     add_ev(t_sup + 1440, 14, reg=IRAN_REGION_ID, other_reg=ISRAEL_REGION_ID, f0=-0.30, f1=-0.25, cond1=sup_acc, cond2=irn_alive, prio=74, comment="Supply-Chain Iran Hostility")
     add_ev(t_sup + 2880, 10, param=13921, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1046, i3=255, cond1=sup_dec, cond2=isr_alive, prio=74, comment="Passive SIGINT Collection G550 Shavit")
 
+    # === v7 IDF CABINET DIRECTIVES & ADDITIONAL CAMPAIGN OBJECTIVES (4092..4097) ===
+    t_dir1 = event_minutes(1954, 5, 1)
+    d1_acc, d1_dec = add_decision_fork(t_dir1, 4092, "IDF Doctrine Council 1954")
+    add_ev(t_dir1 + 1440, 22, reg=ISRAEL_REGION_ID, i0=2626, cond1=d1_acc, cond2=isr_alive, prio=80, comment="Doctrine: Unlock Armored Combat Eng")
+    add_ev(t_dir1 + 1440, 10, param=2863, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1047, i3=260, cond1=d1_acc, cond2=isr_alive, prio=78, comment="Doctrine: AMX-13/75 Regiment")
+    add_ev(t_dir1 + 1440, 10, param=879, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1046, i3=255, cond1=d1_acc, cond2=isr_alive, prio=76, comment="Doctrine: Zachlam Half-Tracks")
+    add_ev(t_dir1 + 2880, 22, reg=ISRAEL_REGION_ID, i0=2636, cond1=d1_dec, cond2=isr_alive, prio=80, comment="Doctrine: Unlock IAF Strategic Airlift")
+    add_ev(t_dir1 + 2880, 10, param=9502, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1046, i3=255, cond1=d1_dec, cond2=isr_alive, prio=78, comment="Doctrine: MD-450 Ouragan Wing")
+    add_ev(t_dir1 + 2880, 10, param=14864, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1046, i3=255, cond1=d1_dec, cond2=isr_alive, prio=76, comment="Doctrine: Nord Noratlas Wing")
+
+    t_dir2 = event_minutes(1973, 10, 7)
+    d2_acc, d2_dec = add_decision_fork(t_dir2, 4093, "Tzav 8 Mobilization 1973")
+    add_ev(t_dir2 + 1440, 22, reg=ISRAEL_REGION_ID, i0=2660, cond1=d2_acc, cond2=isr_alive, prio=82, comment="Tzav 8: Unlock Rapid Reserve Doctrine")
+    add_ev(t_dir2 + 1440, 10, param=2865, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1048, i3=251, cond1=d2_acc, cond2=isr_alive, prio=78, comment="Tzav 8: Sho't Kal Reserve Brigade")
+    add_ev(t_dir2 + 1440, 10, param=877, reg=ISRAEL_REGION_ID, i0=0, i1=2, i2=1046, i3=255, cond1=d2_acc, cond2=isr_alive, prio=76, comment="Tzav 8: Galil Reserve Infantry")
+    add_ev(t_dir2 + 1440, 24, reg=ISRAEL_REGION_ID, f1=1.15, cond1=d2_acc, cond2=isr_alive, prio=74, comment="Tzav 8: National Unity Surge")
+    add_ev(t_dir2 + 2880, 10, param=4878, reg=ISRAEL_REGION_ID, i0=0, i1=2, i2=1047, i3=260, cond1=d2_dec, cond2=isr_alive, prio=78, comment="Attrition: Doher 155mm SPG")
+    add_ev(t_dir2 + 2880, 10, param=5865, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1048, i3=251, cond1=d2_dec, cond2=isr_alive, prio=76, comment="Attrition: Chaparral Drakon SAM")
+
+    t_dir3 = event_minutes(1992, 3, 1)
+    d3_acc, d3_dec = add_decision_fork(t_dir3, 4094, "Economic Strategy 1992")
+    add_ev(t_dir3 + 1440, 22, reg=ISRAEL_REGION_ID, i0=2655, cond1=d3_acc, cond2=isr_alive, prio=80, comment="Econ: Unlock Semiconductors & Quantum")
+    add_ev(t_dir3 + 1440, 34, param=21100, reg=-1, i0=0, i1=1, i2=1046, i3=255, cond1=d3_acc, cond2=isr_alive, prio=76, comment="Econ: Tel Aviv Research Center")
+    add_ev(t_dir3 + 1440, 24, reg=ISRAEL_REGION_ID, f1=1.20, cond1=d3_acc, cond2=isr_alive, prio=76, comment="Econ: Silicon Wadi Growth Boom")
+    add_ev(t_dir3 + 2880, 22, reg=ISRAEL_REGION_ID, i0=2652, cond1=d3_dec, cond2=isr_alive, prio=80, comment="Econ: Unlock Defense Export Complex")
+    add_ev(t_dir3 + 2880, 34, param=21055, reg=-1, i0=0, i1=1, i2=1046, i3=251, cond1=d3_dec, cond2=isr_alive, prio=76, comment="Econ: Haifa Heavy Industry")
+    add_ev(t_dir3 + 2880, 10, param=880, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1046, i3=255, cond1=d3_dec, cond2=isr_alive, prio=74, comment="Econ: Achzarit Mk I Batch")
+
+    # Objective 5: The Layered Iron Shield (2621 + 2633)
+    t_obj5 = event_minutes(2011, 5, 1)
+    obj5 = add_ev(t_obj5, 59, param=4095, reg=ISRAEL_REGION_ID, cond1=isr_alive, cond2=isr_human, prio=80, comment="OBJ5: Layered Iron Shield")
+    o5_c1 = add_ev(t_obj5, 45, reg=ISRAEL_REGION_ID, i0=21, i1=2621, cond1=obj5, persist=1, prio=78, comment="OBJ5 Knows Iron Dome")
+    o5_c2 = add_ev(t_obj5, 45, reg=ISRAEL_REGION_ID, i0=21, i1=2633, cond1=obj5, persist=1, prio=78, comment="OBJ5 Knows Iron Beam")
+    o5_done = add_ev(t_obj5, 61, reg=ISRAEL_REGION_ID, i0=obj5, i1=1, cond1=o5_c1, cond2=o5_c2, prio=76, comment="OBJ5 Complete Iron Shield")
+    add_ev(t_obj5, 34, param=21908, reg=-1, i0=0, i1=1, i2=1048, i3=251, cond1=o5_done, prio=76, comment="OBJ5 Reward Upper Galilee Green Pine")
+    add_ev(t_obj5, 24, reg=ISRAEL_REGION_ID, f1=1.18, cond1=o5_done, prio=74, comment="OBJ5 Reward Shield Morale")
+
+    # Objective 6: The Israeli Intelligence Triad (2677 + 2680)
+    t_obj6 = event_minutes(1963, 4, 1)
+    obj6 = add_ev(t_obj6, 59, param=4096, reg=ISRAEL_REGION_ID, cond1=isr_alive, cond2=isr_human, prio=80, comment="OBJ6: Intelligence Triad")
+    o6_c1 = add_ev(t_obj6, 45, reg=ISRAEL_REGION_ID, i0=21, i1=2677, cond1=obj6, persist=1, prio=78, comment="OBJ6 Knows Mossad Caesarea")
+    o6_c2 = add_ev(t_obj6, 45, reg=ISRAEL_REGION_ID, i0=21, i1=2680, cond1=obj6, persist=1, prio=78, comment="OBJ6 Knows Olympic Games Cyber")
+    o6_done = add_ev(t_obj6, 61, reg=ISRAEL_REGION_ID, i0=obj6, i1=1, cond1=o6_c1, cond2=o6_c2, prio=76, comment="OBJ6 Complete Intelligence Triad")
+    add_ev(t_obj6, 10, param=898, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1046, i3=255, cond1=o6_done, prio=76, comment="OBJ6 Reward Kidon Cell")
+    add_ev(t_obj6, 10, param=1865, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1046, i3=255, cond1=o6_done, prio=76, comment="OBJ6 Reward Unit 8200 EW")
+
+    # Objective 7: Eastern Med Energy & Naval Dominance (2654 + 2631)
+    t_obj7 = event_minutes(2010, 12, 30)
+    obj7 = add_ev(t_obj7, 59, param=4097, reg=ISRAEL_REGION_ID, cond1=isr_alive, cond2=isr_human, prio=80, comment="OBJ7: Med Energy & Naval")
+    o7_c1 = add_ev(t_obj7, 45, reg=ISRAEL_REGION_ID, i0=21, i1=2654, cond1=obj7, persist=1, prio=78, comment="OBJ7 Knows Offshore Gas")
+    o7_c2 = add_ev(t_obj7, 45, reg=ISRAEL_REGION_ID, i0=21, i1=2631, cond1=obj7, persist=1, prio=78, comment="OBJ7 Knows David's Sling Barak-8")
+    o7_done = add_ev(t_obj7, 61, reg=ISRAEL_REGION_ID, i0=obj7, i1=1, cond1=o7_c1, cond2=o7_c2, prio=76, comment="OBJ7 Complete Naval Dominance")
+    add_ev(t_obj7, 10, param=18863, reg=ISRAEL_REGION_ID, i0=0, i1=1, i2=1045, i3=251, cond1=o7_done, prio=76, comment="OBJ7 Reward Sa'ar 6 Magen")
+    add_ev(t_obj7, 24, reg=ISRAEL_REGION_ID, f1=1.22, cond1=o7_done, prio=74, comment="OBJ7 Reward Energy Treasury")
+
     # === HISTORICAL ISRAELI, REGIONAL & SUPERPOWER LEADER TRANSITIONS (1951 - 2022) ===
     isr_pm_events = [
         (1954, 1, 26, 4033, 4500, "PM Moshe Sharett"),
@@ -1853,9 +1961,13 @@ def build_localization_text() -> str:
 
 
 def build_scenario_definition() -> str:
-    """Build Sandbox/Israel 1948.scenario with standard Cache/Israel1948.SAV caching."""
+    """Build Sandbox/Israel 1948.scenario with standard Cache/Israel1948.SAV + DLC Skin4/Styles."""
+    cfg = load_mod_config()
+    diff_str = DIFFICULTY_MAP.get(str(cfg.get("difficulty", "historic")), "2, 2, 2")
+    music_val = str(cfg.get("map_music", 0))
+    grey_val = "0" if cfg.get("color_portraits", True) else "1"
     return "\n".join([
-        "// SCENARIO DEFINITION - Israel 1948: Partition to Statehood",
+        "// SCENARIO DEFINITION - Israel 1948: Partition to Statehood (DLC Edition)",
         "// ifset key: 0x01: Load CVP; 0x02: Load Rest of Source; 0x03: Load all; 0x04: Load Cache",
         "",
         "#ifset 0x01",
@@ -1886,7 +1998,8 @@ def build_scenario_definition() -> str:
         '#include "Israel1948.OOF", "MAPS\\"',
         '#include "Israel1948.OOB", "MAPS\\ORBATS\\"',
         '#include "AllLoad.INI", "INI\\"',
-        "// Re-include Israel1948.NEWSITEMS after AllLoad.INI so AllLoad's DEFAULT.NEWSITEMS does not override custom events",
+        "// Load custom DLC Styles & NewsItems after AllLoad.INI so defaults do not override them",
+        '#include "Israel1948-Styles.csv"',
         '#include "Israel1948.NEWSITEMS", "MAPS\\DATA\\"',
         '#include "Israel1948.csv"',
         "#endifset",
@@ -1898,7 +2011,8 @@ def build_scenario_definition() -> str:
         "#endifset",
         "",
         "#ifset 0x04",
-        "// Reload custom news items after &&SAV + AllLoad.ini (NEWSITEMS are not stored inside .SAV)",
+        "// Reload custom DLC Styles & NewsItems after &&SAV + AllLoad.ini",
+        '#include "Israel1948-Styles.csv"',
         '#include "Israel1948.NEWSITEMS", "MAPS\\DATA\\"',
         "#endifset",
         "",
@@ -1910,7 +2024,7 @@ def build_scenario_definition() -> str:
         "startymd:       1947, 11, 29",
         "defaultregion:  501",
         "scenarioid:     ISR48",
-        "difficulty:     2, 2, 2",
+        f"difficulty:     {diff_str}",
         "resources:      2",
         "initialfunds:   1",
         "reservelimit:   ",
@@ -1929,8 +2043,8 @@ def build_scenario_definition() -> str:
         "groupresearchmerge: 1",
         "relationseffect: 2",
         "limitinscenario: 1",
-        "mapmusic:       ",
-        "mapgui:         0",
+        f"mapmusic:       {music_val}",
+        "mapgui:         4",
         "mapsplash:      948",
         "campaigngame:   0",
         "victoryhex:     , ",
@@ -1951,7 +2065,7 @@ def build_scenario_definition() -> str:
         "nosphere:       0",
         "spherenn:       3",
         "balliedrepairunit: 1",
-        "bgreyscalephoto: 1",
+        f"bgreyscalephoto: {grey_val}",
         "regioncolkeepmil: 1",
         "infectionlevel: 0",
         "bzombies:       0",

@@ -1,0 +1,9 @@
+{
+  "ui_theme": "tactical_blue",
+  "color_portraits": true,
+  "difficulty": "historic",
+  "arms_embargo": true,
+  "missile_shield_mode": "realistic",
+  "starting_treasury_mult": 1.0,
+  "map_music": 0
+}

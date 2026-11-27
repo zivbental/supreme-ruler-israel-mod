@@ -77,7 +77,11 @@ def main() -> int:
     v_pplx = load_vanilla_pplx()
     v_news = load_vanilla_newsitems()
     v_meshes = load_valid_mesh_picnums()
-    v_people_pics = load_valid_people_picnums()
+    v_people_pics = load_valid_people_picnums() | {
+        int(m.group(1))
+        for f in (DIST_DIR / "Graphics/People").glob("pic*.png")
+        if (m := re.match(r"pic(\d+)\.png", f.name, re.I))
+    }
     v_imagery_pics = {
         int(m.group(1))
         for f in (SR2030_DIR / "Graphics/Imagery").glob("w*.jpg")
@@ -334,7 +338,7 @@ def main() -> int:
         elif ev_type == 44 and ((cols[14] and cols[14] != "0") or (cols[15] and cols[15] != "0")):
             errors.append(f"Israel1948.csv:{lno} ev_type=44 must transfer single hex (i2/i3 empty or 0), got ({cols[14]}, {cols[15]})")
 
-    # 11. Validate Artwork dimensions & Scenario #includes
+    # 11. Validate DLC Artwork, Skin4 UI Sheets, Styles & Scenario #includes
     splash = DIST_DIR / "Graphics/Splash/spl0948.png"
     if not splash.exists():
         errors.append("Missing dist/Graphics/Splash/spl0948.png")
@@ -342,14 +346,42 @@ def main() -> int:
         with Image.open(splash) as im:
             if im.size != (546, 358):
                 errors.append(f"spl0948.png expected (546, 358), got {im.size}")
-    for i in range(1, 5):
-        img = DIST_DIR / f"Graphics/Imagery/w00948{i}.jpg"
+
+    for i in range(9481, 9501):
+        img = DIST_DIR / f"Graphics/Imagery/w00{i}.jpg"
         if not img.exists():
             errors.append(f"Missing {img.name}")
         else:
             with Image.open(img) as im:
                 if im.size != (1024, 1024):
                     errors.append(f"{img.name} expected (1024, 1024), got {im.size}")
+
+    for pnum in range(29480, 29496):
+        pfile = DIST_DIR / f"Graphics/People/pic{pnum}.png"
+        if not pfile.exists():
+            errors.append(f"Missing custom portrait {pfile.name}")
+        else:
+            with Image.open(pfile) as im:
+                if im.size != (512, 96):
+                    errors.append(f"{pfile.name} expected (512, 96), got {im.size}")
+
+    skin_files = [
+        DIST_DIR / "Graphics/Skin4/SRBITSK.png",
+        DIST_DIR / "Localize/LOCALEN/Graphics/Skin4/SRBITS5.png",
+    ] + [DIST_DIR / f"Graphics/Skin4c/SRBITS{sc}.png" for sc in ("6", "9", "A", "G", "H", "I")]
+    for sf in skin_files:
+        if not sf.exists():
+            errors.append(f"Missing UI Skin4 sheet {sf.relative_to(DIST_DIR)}")
+        else:
+            with Image.open(sf) as im:
+                if im.size != (2048, 2048):
+                    errors.append(f"{sf.name} expected (2048, 2048), got {im.size}")
+
+    styles_path = DIST_DIR / "Sandbox/Israel 1948/Israel1948-Styles.csv"
+    if not styles_path.exists():
+        errors.append("Missing Sandbox/Israel 1948/Israel1948-Styles.csv")
+    elif "&&OBSTYLES" not in styles_path.read_text(encoding="cp1252"):
+        errors.append("Israel1948-Styles.csv missing &&OBSTYLES section")
 
     scen_txt = (DIST_DIR / "Sandbox/Israel 1948.scenario").read_text(encoding="cp1252")
     if re.search(r"^\s*ignorecache\s*:\s*1\b", scen_txt, re.I | re.M):
@@ -359,6 +391,9 @@ def main() -> int:
     news_inc_count = len(re.findall(r'^#include\s+"Israel1948\.NEWSITEMS"\s*,\s*"MAPS\\DATA\\"', scen_txt, re.M))
     if news_inc_count < 2:
         errors.append(f'Scenario must include "Israel1948.NEWSITEMS" in both 0x02 and 0x04 (found {news_inc_count})')
+    styles_inc_count = len(re.findall(r'^#include\s+"Israel1948-Styles\.csv"', scen_txt, re.M))
+    if styles_inc_count < 2:
+        errors.append(f'Scenario must include "Israel1948-Styles.csv" in both 0x02 and 0x04 (found {styles_inc_count})')
     for inc, folder in re.findall(r'^#include\s+"([^"]+)"(?:\s*,\s*"([^"]*)")?', scen_txt, re.M):
         if inc.startswith(("DEFAULT.", "Theatres", "AllSource", "AllLoad", "LocalText-Regions")):
             continue

@@ -36,6 +36,7 @@ from schema_inspector import (
 )
 from techs_israel import ISRAELI_TECHS
 from units_israel import ISRAELI_UNITS
+from mod_config import load_mod_config
 
 # Map World2030 Region ID -> ColdWar.CVP Region ID where BattleGoat renumbered regions
 W2030_TO_SRCW_REGION: Dict[int, int] = {
@@ -386,6 +387,7 @@ def build_cvp_and_regionincl() -> Tuple[str, str, Set[int]]:
     cw_stats = _parse_coldwar_cvp_stats()
     ttrx = load_vanilla_ttrx()
     units = load_vanilla_unit_templates()
+    cfg = load_mod_config()
 
     matches = list(re.finditer(r"^&&CVP\s+(\d+)\b.*?(?=^&&CVP\s+\d+\b|\Z)", wtxt, re.M | re.S))
     active_rids: Set[int] = {int(m.group(1)) for m in matches}
@@ -449,6 +451,11 @@ def build_cvp_and_regionincl() -> Tuple[str, str, Set[int]]:
 
         if rid in EXPLICIT_1947_CVP:
             overrides.update(EXPLICIT_1947_CVP[rid])
+            if rid == ISRAEL_REGION_ID:
+                if not cfg.get("arms_embargo", True):
+                    overrides["armsavail"] = "IMUWZ"
+                t_mult = float(cfg.get("starting_treasury_mult", 1.0))
+                overrides["treasury"] = str(int(round(180000000 * t_mult)))
             if "techlevel" in EXPLICIT_1947_CVP[rid]:
                 tl = int(EXPLICIT_1947_CVP[rid]["techlevel"])
 

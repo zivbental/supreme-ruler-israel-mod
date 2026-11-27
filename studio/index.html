@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Israel 1948 — Grand Campaign DLC Studio</title>
+<style>
+  :root {
+    --bg: #080f1a;
+    --panel: #0f1b2e;
+    --panel2: #15253e;
+    --border: #28466e;
+    --accent: #3898e8;
+    --gold: #e6b84c;
+    --text: #eaf2fa;
+    --muted: #8ea6c4;
+    --ok: #38c97a;
+    --warn: #e6a838;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at top right, #132847 0%, var(--bg) 60%);
+    color: var(--text);
+    min-height: 100vh;
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 28px; border-bottom: 1px solid var(--border);
+    background: rgba(10, 18, 32, 0.92); position: sticky; top: 0; z-index: 10;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .star {
+    width: 34px; height: 34px; border: 2px solid var(--gold); border-radius: 8px;
+    display: grid; place-items: center; color: var(--gold); font-weight: 700; font-size: 18px;
+    background: rgba(230,184,76,0.1);
+  }
+  h1 { margin: 0; font-size: 19px; letter-spacing: 0.6px; }
+  .sub { font-size: 12px; color: var(--muted); }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; }
+  nav button {
+    background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+    padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 13px;
+  }
+  nav button.active {
+    background: var(--accent); color: #05101d; border-color: var(--accent);
+  }
+  main { max-width: 1280px; margin: 0 auto; padding: 24px; }
+  .tab { display: none; }
+  .tab.active { display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    padding: 18px; box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  }
+  .kpi { font-size: 28px; font-weight: 700; color: var(--gold); }
+  .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.8px; }
+  .hero { display: grid; grid-template-columns: 360px 1fr; gap: 20px; align-items: stretch; margin-bottom: 20px; }
+  @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+  .hero img { width: 100%; border-radius: 8px; border: 2px solid var(--gold); display: block; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn {
+    padding: 10px 16px; border-radius: 7px; border: 1px solid var(--border);
+    background: var(--panel2); color: var(--text); font-weight: 600; cursor: pointer; font-size: 13px;
+  }
+  .btn.primary { background: var(--accent); color: #05101d; border-color: var(--accent); }
+  .btn.gold { background: var(--gold); color: #161105; border-color: var(--gold); }
+  .btn:hover { filter: brightness(1.1); }
+  pre.log {
+    background: #060b14; border: 1px solid var(--border); border-radius: 8px;
+    padding: 14px; color: #b7d2f0; font-size: 12px; max-height: 260px; overflow: auto;
+    white-space: pre-wrap;
+  }
+  .theme-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 20px; }
+  .theme-card {
+    background: var(--panel2); border: 2px solid var(--border); border-radius: 10px; padding: 16px; cursor: pointer;
+  }
+  .theme-card.selected { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(230,184,76,0.25); }
+  .swatch { display: flex; gap: 6px; margin: 10px 0; }
+  .swatch span { width: 28px; height: 14px; border-radius: 3px; display: inline-block; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 12px; }
+  .gal-item { background: var(--panel2); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .gal-item img { width: 100%; height: 150px; object-fit: cover; display: block; }
+  .gal-item.portrait img { height: 64px; object-fit: contain; background: #091220; }
+  .gal-cap { padding: 8px 10px; font-size: 12px; color: var(--muted); }
+  .form-row { margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  select, input[type="number"], input[type="search"] {
+    background: #081222; color: var(--text); border: 1px solid var(--border);
+    padding: 8px 12px; border-radius: 6px; font-size: 13px;
+  }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(40,70,110,0.5); vertical-align: top; }
+  th { color: var(--gold); font-size: 12px; text-transform: uppercase; }
+  .pill { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 11px; background: var(--panel2); border: 1px solid var(--border); margin-right: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="star">✡</div>
+    <div>
+      <h1>ISRAEL 1948 — DLC STUDIO &amp; LAUNCHER</h1>
+      <div class="sub" id="statusLine">Loading mod status...</div>
+    </div>
+  </div>
+  <nav>
+    <button class="active" onclick="showTab('overview', this)">Overview &amp; Launch</button>
+    <button onclick="showTab('themes', this)">UI Themes &amp; Art</button>
+    <button onclick="showTab('customizer', this)">Campaign Rules</button>
+    <button onclick="showTab('codex', this)">DLC Codex</button>
+    <button onclick="showTab('console', this)">Build Log</button>
+  </nav>
+</header>
+
+<main>
+  <section id="tab-overview" class="tab active">
+    <div class="hero">
+      <div class="card" style="padding: 12px;">
+        <img id="splashImg" src="/api/gallery/splash/spl0948.png" alt="Israel 1948 Splash" />
+      </div>
+      <div class="card">
+        <div class="label">Grand Campaign Status</div>
+        <h2 style="margin:6px 0 10px 0;">Partition to Statehood (1947–2035+)</h2>
+        <p style="color:var(--muted); margin-top:0;">
+          Full-world November 29, 1947 overhaul featuring non-destructive <b>Skin4 DLC HUD</b>,
+          layered Iron Dome / David's Sling / Arrow 3 &amp; 4 / Iron Beam interception, Mossad &amp; Shabak
+          covert operations, IDF Directives, and 16 custom leader portraits.
+        </p>
+        <div class="grid" id="kpiGrid"></div>
+        <div class="actions">
+          <button class="btn primary" onclick="runBuildDeploy()">Save &amp; Rebuild + Deploy</button>
+          <button class="btn gold" onclick="runAction('launch-game')">Launch Supreme Ruler 2030</button>
+          <button class="btn" onclick="runAction('validate')">Run Validator</button>
+          <button class="btn" onclick="runAction('clear-cache')">Invalidate Save Cache</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-themes" class="tab">
+    <h2>DLC HUD Skin &amp; Portrait Palette (Skin4 + Styles.csv)</h2>
+    <div class="theme-grid" id="themeGrid"></div>
+    <button class="btn primary" onclick="applyConfigAndBuild()">Apply Selected Theme (Rebuild + Deploy)</button>
+    <h3 style="margin-top:26px;">Event Illustrations (20 DLC Artworks)</h3>
+    <div class="gallery" id="artGallery"></div>
+    <h3 style="margin-top:26px;">Custom Historical Leader Strips (512x96)</h3>
+    <div class="gallery" id="portraitGallery"></div>
+  </section>
+
+  <section id="tab-customizer" class="tab">
+    <div class="card" style="max-width:700px;">
+      <h2 style="margin-top:0;">Campaign &amp; Gameplay Customizer</h2>
+      <div class="form-row">
+        <div><b>Leader Portrait Style</b><div class="sub">Full color DLC grading vs. archival grayscale</div></div>
+        <select id="cfgColor"><option value="true">Full Color Studio Grading</option><option value="false">1948 Archival Sepia/B&amp;W</option></select>
+      </div>
+      <div class="form-row">
+        <div><b>Scenario Difficulty</b><div class="sub">Global AI &amp; economic baseline</div></div>
+        <select id="cfgDiff"><option value="sandbox">Sandbox (1,1,1)</option><option value="historic">Historical (2,2,2)</option><option value="hardcore">Hardcore (3,3,3)</option></select>
+      </div>
+      <div class="form-row">
+        <div><b>1948 Western Arms Embargo</b><div class="sub">Israel relies on Czech arms &amp; TAAS vs. open Western arms</div></div>
+        <select id="cfgEmbargo"><option value="true">Historical Embargo (armsavail I)</option><option value="false">Open Arms Market (IMUWZ)</option></select>
+      </div>
+      <div class="form-row">
+        <div><b>Anti-Missile Shield Tuning</b><div class="sub">Iron Dome / David's Sling / Arrow / Iron Beam air firepower</div></div>
+        <select id="cfgShield"><option value="realistic">Realistic Layered Shield (1.0x)</option><option value="fortress">Fortress Dome (1.35x)</option><option value="attrition">High-Stress Attrition (0.80x)</option></select>
+      </div>
+      <div class="form-row">
+        <div><b>Starting Treasury Multiplier</b><div class="sub">Scale Israel's Nov 1947 treasury ($180M base)</div></div>
+        <input id="cfgTreas" type="number" step="0.25" min="0.25" max="5.0" value="1.0" />
+      </div>
+      <button class="btn primary" onclick="applyConfigAndBuild()">Save Rules, Rebuild &amp; Deploy</button>
+    </div>
+  </section>
+
+  <section id="tab-codex" class="tab">
+    <div class="actions" style="margin-bottom:12px;">
+      <button class="btn primary" onclick="setCodexMode('units', this)">Units (164)</button>
+      <button class="btn" onclick="setCodexMode('techs', this)">Techs (85)</button>
+      <button class="btn" onclick="setCodexMode('events', this)">Events &amp; Ops (98)</button>
+      <button class="btn" onclick="setCodexMode('leaders', this)">Leaders (16)</button>
+      <input id="codexSearch" type="search" placeholder="Filter by name, ID, flag, or category..." oninput="renderCodex()" style="flex:1; min-width:220px;" />
+    </div>
+    <div class="card"><div id="codexBody">Loading codex...</div></div>
+  </section>
+
+  <section id="tab-console" class="tab">
+    <div class="card">
+      <div class="actions" style="margin-top:0; margin-bottom:12px;">
+        <button class="btn primary" onclick="runAction('build')">Build</button>
+        <button class="btn" onclick="runAction('validate')">Validate</button>
+        <button class="btn" onclick="runAction('deploy')">Deploy to Steam</button>
+        <button class="btn" onclick="runAction('undeploy')">Undeploy</button>
+      </div>
+      <pre class="log" id="cmdLog">Ready.</pre>
+    </div>
+  </section>
+</main>
+
+<script>
+let STATE = { status: null, codex: null, mode: 'units', cfg: {} };
+
+function showTab(name, btn) {
+  document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(el => el.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  if (btn) btn.classList.add('active');
+}
+
+function logMsg(msg) {
+  const el = document.getElementById('cmdLog');
+  el.textContent = '[' + new Date().toLocaleTimeString() + '] ' + msg + '\n' + el.textContent;
+}
+
+async function loadAll() {
+  const [st, cx] = await Promise.all([
+    fetch('/api/status').then(r => r.json()),
+    fetch('/api/codex').then(r => r.json())
+  ]);
+  STATE.status = st;
+  STATE.codex = cx;
+  STATE.cfg = Object.assign({}, st.config);
+
+  const c = st.counts;
+  document.getElementById('statusLine').textContent =
+    `Theme: ${st.themes[st.config.ui_theme].name}  |  Deployed: ${st.deployedCount}/${st.distFileCount}  |  Save Cache: ${st.cacheExists ? st.cacheSizeMB + ' MB' : 'Not cached'}`;
+
+  document.getElementById('kpiGrid').innerHTML = [
+    ['Units & Domes', `${c.units} (${c.israeliUnits} ISR / ${c.regionalUnits} REG)`],
+    ['Technologies', `${c.techs} (${c.israeliTechs} ISR / ${c.regionalTechs} REG)`],
+    ['Events & Ops', `${c.events} Popups / Directives / Objectives`],
+    ['DLC Visuals', `${c.artworks} Artworks • ${c.portraits} Portraits • Skin4`],
+  ].map(([lbl, val]) => `<div class="card" style="padding:12px;"><div class="label">${lbl}</div><div class="kpi" style="font-size:18px; margin-top:4px;">${val}</div></div>`).join('');
+
+  document.getElementById('themeGrid').innerHTML = Object.entries(st.themes).map(([k, t]) => `
+    <div class="theme-card ${STATE.cfg.ui_theme === k ? 'selected' : ''}" onclick="selectTheme('${k}')">
+      <div style="font-weight:700;">${t.name}</div>
+      <div class="sub">${t.subtitle}</div>
+      <div class="swatch">
+        <span style="background:rgb(${t.panel_rgb.join(',')})"></span>
+        <span style="background:rgb(${t.accent_rgb.join(',')})"></span>
+        <span style="background:rgb(${t.gold_rgb.join(',')})"></span>
+      </div>
+    </div>`).join('');
+
+  document.getElementById('artGallery').innerHTML = Array.from({length: 20}, (_, i) => 9481 + i).map(id =>
+    `<div class="gal-item"><img src="/api/gallery/imagery/w00${id}.jpg?t=${Date.now()}" loading="lazy" /><div class="gal-cap">w00${id}.jpg</div></div>`).join('');
+
+  document.getElementById('portraitGallery').innerHTML = cx.leaders.map(l =>
+    `<div class="gal-item portrait"><img src="/api/gallery/people/${l.portraitFile}?t=${Date.now()}" loading="lazy" /><div class="gal-cap">${l.name} (${l.title})</div></div>`).join('');
+
+  document.getElementById('cfgColor').value = String(!!st.config.color_portraits);
+  document.getElementById('cfgDiff').value = st.config.difficulty;
+  document.getElementById('cfgEmbargo').value = String(!!st.config.arms_embargo);
+  document.getElementById('cfgShield').value = st.config.missile_shield_mode;
+  document.getElementById('cfgTreas').value = st.config.starting_treasury_mult;
+  renderCodex();
+}
+
+function selectTheme(k) {
+  STATE.cfg.ui_theme = k;
+  document.querySelectorAll('.theme-card').forEach(el => el.classList.remove('selected'));
+  loadAllThemeSelectionOnly(k);
+}
+function loadAllThemeSelectionOnly(k) {
+  const cards = document.querySelectorAll('.theme-card');
+  const keys = Object.keys(STATE.status.themes);
+  cards.forEach((c, idx) => c.classList.toggle('selected', keys[idx] === k));
+}
+
+async function applyConfigAndBuild() {
+  const payload = {
+    ui_theme: STATE.cfg.ui_theme,
+    color_portraits: document.getElementById('cfgColor').value === 'true',
+    difficulty: document.getElementById('cfgDiff').value,
+    arms_embargo: document.getElementById('cfgEmbargo').value === 'true',
+    missile_shield_mode: document.getElementById('cfgShield').value,
+    starting_treasury_mult: parseFloat(document.getElementById('cfgTreas').value || '1.0'),
+  };
+  await fetch('/api/config', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload) });
+  await runBuildDeploy();
+}
+
+async function runAction(cmd) {
+  logMsg(`Running ${cmd}...`);
+  const res = await fetch('/api/action/' + cmd, { method: 'POST' }).then(r => r.json());
+  logMsg(`${cmd} (exit=${res.exitCode}):\n${res.output}`);
+  await loadAll();
+  document.getElementById('splashImg').src = '/api/gallery/splash/spl0948.png?t=' + Date.now();
+  return res.ok;
+}
+
+async function runBuildDeploy() {
+  if (await runAction('build') && await runAction('validate')) {
+    await runAction('deploy');
+  }
+}
+
+function setCodexMode(mode, btn) {
+  STATE.mode = mode;
+  document.querySelectorAll('#tab-codex .btn').forEach(b => b.classList.remove('primary'));
+  if (btn) btn.classList.add('primary');
+  renderCodex();
+}
+
+function renderCodex() {
+  if (!STATE.codex) return;
+  const q = (document.getElementById('codexSearch').value || '').toLowerCase();
+  const body = document.getElementById('codexBody');
+  if (STATE.mode === 'units') {
+    const rows = STATE.codex.units.filter(u => `${u.id} ${u.name} ${u.side} ${u.flags.join(' ')} ${u.description}`.toLowerCase().includes(q));
+    body.innerHTML = `<table><tr><th>ID</th><th>Unit / Facility</th><th>Year</th><th>Side</th><th>Flags</th><th>Description</th></tr>` +
+      rows.slice(0, 180).map(u => `<tr><td>${u.id}</td><td><b>${u.name}</b></td><td>${u.year}</td><td>${u.side}</td><td>${u.abm ? '<span class="pill">ABM</span>':''}${u.flags.map(f=>`<span class="pill">${f}</span>`).join('')}</td><td style="color:var(--muted)">${u.description}</td></tr>`).join('') + `</table>`;
+  } else if (STATE.mode === 'techs') {
+    const rows = STATE.codex.techs.filter(t => `${t.id} ${t.title} ${t.category} ${t.side} ${t.description}`.toLowerCase().includes(q));
+    body.innerHTML = `<table><tr><th>ID</th><th>Technology</th><th>Category</th><th>Era</th><th>Side</th><th>Effects</th></tr>` +
+      rows.map(t => `<tr><td>${t.id}</td><td><b>${t.title}</b><div class="sub">${t.description}</div></td><td>${t.category}</td><td>${t.year}</td><td>${t.side}</td><td>${t.effects.map(e=>`<span class="pill">${e}</span>`).join('')}</td></tr>`).join('') + `</table>`;
+  } else if (STATE.mode === 'events') {
+    const rows = STATE.codex.events.filter(e => `${e.id} ${e.headline} ${e.kind} ${e.body}`.toLowerCase().includes(q));
+    body.innerHTML = `<table><tr><th>ID</th><th>Type</th><th>Art</th><th>Event / Operation</th><th>Details</th></tr>` +
+      rows.map(e => `<tr><td>${e.id}</td><td><span class="pill">${e.kind}</span></td><td>${e.picNum || ''}</td><td><b>${e.headline}</b><div class="sub">${e.status}</div></td><td style="color:var(--muted)">${e.body}</td></tr>`).join('') + `</table>`;
+  } else {
+    const rows = STATE.codex.leaders.filter(l => `${l.id} ${l.name} ${l.title} ${l.party}`.toLowerCase().includes(q));
+    body.innerHTML = `<table><tr><th>ID</th><th>Portrait Strip</th><th>Leader</th><th>Role / Party</th><th>Region</th></tr>` +
+      rows.map(l => `<tr><td>${l.id}</td><td><img src="/api/gallery/people/${l.portraitFile}" style="height:40px; border-radius:4px;" /></td><td><b>${l.name}</b></td><td>${l.title} (${l.party})</td><td>${l.region}</td></tr>`).join('') + `</table>`;
+  }
+}
+
+loadAll();
+</script>
+</body>
+</html>

@@ -12,6 +12,7 @@ from schema_inspector import (
     load_vanilla_unit_templates,
 )
 from techs_israel import ISRAELI_TECHS
+from mod_config import SHIELD_MODE_MULTS, load_mod_config
 
 
 @dataclass(frozen=True)
@@ -1141,6 +1142,9 @@ def build_unit_files() -> Tuple[str, str]:
     valid_techs = set(load_vanilla_ttrx().keys()) | {t.tech_id for t in ISRAELI_TECHS}
     custom_unit_ids = {u.unit_id for u in ISRAELI_UNITS}
     all_unit_ids = set(templates.keys()) | custom_unit_ids
+    cfg = load_mod_config()
+    shield_mult = SHIELD_MODE_MULTS.get(str(cfg.get("missile_shield_mode", "realistic")), 1.0)
+    shield_unit_ids = {5860, 5861, 5867, 5868, 5869, 18863, 21909, 21910, 21911}
 
     lines = [
         "// Equipment data - Israel 1948 Custom Units",
@@ -1236,6 +1240,9 @@ def build_unit_files() -> Tuple[str, str]:
             row[42] = f"{u.high_air_override:g}"
         if u.air_range_override is not None:
             row[51] = str(u.air_range_override)
+        if u.unit_id in shield_unit_ids and shield_mult != 1.0:
+            for col in (40, 41, 42):
+                row[col] = _scale_num(row[col], shield_mult)
 
         flag_cols = (
             (65, u.ecm),

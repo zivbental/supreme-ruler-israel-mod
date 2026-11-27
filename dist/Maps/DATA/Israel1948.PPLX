@@ -1,20 +1,20 @@
 // People data - Israel 1948 Historical Leaders
 // PeopleID, PType, PFirstName, PName, PTitle, PartyName, Gender, Race, Age, PicNum, Politic, Popularity, Fanaticism, Integrity, Stance, Regionnum, Regionnum2, RegionPref, IQ, Initiative, BirthDate, DeathDate, SpecialtyDept1, PriorityDept0, PriorityDept1, PriorityDept2, PriorityDept3, PriorityDept4, PriorityDept5, SpecialtyDept2, SpecialtyDept3, Bonus1, BonusAmt1, Bonus2, BonusAmt2, Bonus3, BonusAmt3, Bonus4, BonusAmt4, Bonus5, BonusAmt5, Bonus6, BonusAmt6, ppartyname, Timestamp
 &&PEOPLE
-4500,1,Moshe,Sharett,Prime Minister,Mapai,0,3,,24101,0.3,,,,,501,,,,,2413117,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4501,1,Levi,Eshkol,Prime Minister,Alignment,0,3,,24102,0.25,,,,,501,,,,,2413492,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4502,1,Yitzhak,Rabin,Prime Minister,Labor,0,3,,24103,0.3,,,,,501,,,,,2423115,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4503,1,Shimon,Peres,Prime Minister,Labor,0,3,,24104,0.32,,,,,501,,,,,2423634,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4504,1,Chaim,Weizmann,President,General Zionists,0,3,,24105,0.45,,,,,501,,,,,2405855,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4505,1,Yaakov,Dori,Chief of Staff,IDF,0,3,,24106,0.45,,,,,501,,,,,2414936,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4506,1,Yigael,Yadin,Chief of Staff,IDF,0,3,,24107,0.45,,,,,501,,,,,2421309,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4507,1,Moshe,Dayan,Defense Minister,Mapai,0,3,,24108,0.4,,,,,501,,,,,2420638,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4508,1,Amin,al-Husseini,Chairman,Arab Higher Committee,0,4,,25120,0.78,,,,,599,,,,,2413926,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4509,1,Shukri,al-Quwatli,President,National Bloc,0,4,,25121,0.6,,,,,694,,,,,2412027,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4510,1,Hafez,al-Assad,President,Ba'ath,0,4,,25122,0.2,,,,,694,,,,,2426256,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4511,1,Bechara,El Khoury,President,Constitutional Bloc,0,4,,25123,0.55,,,,,608,,,,,2411590,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4512,1,Ariel,Sharon,Prime Minister,Likud,0,3,,24109,0.65,,,,,501,,,,,2425303,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4513,1,Ehud,Barak,Prime Minister,One Israel,0,3,,24110,0.35,,,,,501,,,,,2430403,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4514,1,Ehud,Olmert,Prime Minister,Kadima,0,3,,24111,0.45,,,,,501,,,,,2431729,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
-4515,1,Yasser,Arafat,Chairman,PLO,0,4,,25124,0.6,,,,,599,,,,,2425848,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4500,1,Moshe,Sharett,Prime Minister,Mapai,0,3,,29480,0.3,,,,,501,,,,,2413117,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4501,1,Levi,Eshkol,Prime Minister,Alignment,0,3,,29481,0.25,,,,,501,,,,,2413492,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4502,1,Yitzhak,Rabin,Prime Minister,Labor,0,3,,29482,0.3,,,,,501,,,,,2423115,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4503,1,Shimon,Peres,Prime Minister,Labor,0,3,,29483,0.32,,,,,501,,,,,2423634,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4504,1,Chaim,Weizmann,President,General Zionists,0,3,,29484,0.45,,,,,501,,,,,2405855,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4505,1,Yaakov,Dori,Chief of Staff,IDF,0,3,,29485,0.45,,,,,501,,,,,2414936,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4506,1,Yigael,Yadin,Chief of Staff,IDF,0,3,,29486,0.45,,,,,501,,,,,2421309,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4507,1,Moshe,Dayan,Defense Minister,Mapai,0,3,,29487,0.4,,,,,501,,,,,2420638,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4508,1,Amin,al-Husseini,Chairman,Arab Higher Committee,0,4,,29488,0.78,,,,,599,,,,,2413926,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4509,1,Shukri,al-Quwatli,President,National Bloc,0,4,,29489,0.6,,,,,694,,,,,2412027,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4510,1,Hafez,al-Assad,President,Ba'ath,0,4,,29490,0.2,,,,,694,,,,,2426256,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4511,1,Bechara,El Khoury,President,Constitutional Bloc,0,4,,29491,0.55,,,,,608,,,,,2411590,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4512,1,Ariel,Sharon,Prime Minister,Likud,0,3,,29492,0.65,,,,,501,,,,,2425303,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4513,1,Ehud,Barak,Prime Minister,One Israel,0,3,,29493,0.35,,,,,501,,,,,2430403,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4514,1,Ehud,Olmert,Prime Minister,Kadima,0,3,,29494,0.45,,,,,501,,,,,2431729,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
+4515,1,Yasser,Arafat,Chairman,PLO,0,4,,29495,0.6,,,,,599,,,,,2425848,,,,,,,,,,,0,1,,,,,,,,,,,,11/29/2025 12:00:00
 &&END

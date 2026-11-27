@@ -1,4 +1,4 @@
-// SCENARIO DEFINITION - Israel 1948: Partition to Statehood
+// SCENARIO DEFINITION - Israel 1948: Partition to Statehood (DLC Edition)
 // ifset key: 0x01: Load CVP; 0x02: Load Rest of Source; 0x03: Load all; 0x04: Load Cache
 
 #ifset 0x01
@@ -29,7 +29,8 @@ mapfile "World2030"
 #include "Israel1948.OOF", "MAPS\"
 #include "Israel1948.OOB", "MAPS\ORBATS\"
 #include "AllLoad.INI", "INI\"
-// Re-include Israel1948.NEWSITEMS after AllLoad.INI so AllLoad's DEFAULT.NEWSITEMS does not override custom events
+// Load custom DLC Styles & NewsItems after AllLoad.INI so defaults do not override them
+#include "Israel1948-Styles.csv"
 #include "Israel1948.NEWSITEMS", "MAPS\DATA\"
 #include "Israel1948.csv"
 #endifset
@@ -41,7 +42,8 @@ savfile "Israel1948"
 #endifset
 
 #ifset 0x04
-// Reload custom news items after &&SAV + AllLoad.ini (NEWSITEMS are not stored inside .SAV)
+// Reload custom DLC Styles & NewsItems after &&SAV + AllLoad.ini
+#include "Israel1948-Styles.csv"
 #include "Israel1948.NEWSITEMS", "MAPS\DATA\"
 #endifset
 
@@ -72,8 +74,8 @@ grouployaltymerge: 0
 groupresearchmerge: 1
 relationseffect: 2
 limitinscenario: 1
-mapmusic:       
-mapgui:         0
+mapmusic:       0
+mapgui:         4
 mapsplash:      948
 campaigngame:   0
 victoryhex:     , 
@@ -94,7 +96,7 @@ gamespeed:      0
 nosphere:       0
 spherenn:       3
 balliedrepairunit: 1
-bgreyscalephoto: 1
+bgreyscalephoto: 0
 regioncolkeepmil: 1
 infectionlevel: 0
 bzombies:       0
