@@ -88,7 +88,7 @@ EXPLICIT_1947_CVP: Dict[int, Dict[str, str]] = {
         "capitaly": "255",
         "leadernum": "318",
         "oppositionnum": "320",
-        "treasury": "180000000",
+        "treasury": "180",
         "nationaldebtgdp": "0.18",
     },
     PALESTINE_REGION_ID: {
@@ -113,7 +113,7 @@ EXPLICIT_1947_CVP: Dict[int, Dict[str, str]] = {
         "capitalx": "1049",
         "capitaly": "256",
         "leadernum": "4508",
-        "treasury": "85000000",
+        "treasury": "85",
     },
     JORDAN_REGION_ID: {
         "regionname": '"Transjordan"',
@@ -455,7 +455,7 @@ def build_cvp_and_regionincl() -> Tuple[str, str, Set[int]]:
                 if not cfg.get("arms_embargo", True):
                     overrides["armsavail"] = "IMUWZ"
                 t_mult = float(cfg.get("starting_treasury_mult", 1.0))
-                overrides["treasury"] = str(int(round(180000000 * t_mult)))
+                overrides["treasury"] = str(max(1, int(round(180 * t_mult))))
             if "techlevel" in EXPLICIT_1947_CVP[rid]:
                 tl = int(EXPLICIT_1947_CVP[rid]["techlevel"])
 

@@ -252,6 +252,11 @@ def main() -> int:
         lm = re.search(r"^leadernum\s+(\d+)", block, re.M)
         if lm and int(lm.group(1)) not in all_leaders:
             errors.append(f"Israel1948.CVP region {rid} references missing leadernum {lm.group(1)}")
+        tr_m = re.search(r"^\s*treasury\s+([0-9.\-]+)", block, re.M)
+        if tr_m:
+            tr_val = float(tr_m.group(1))
+            if tr_val > 50000:
+                errors.append(f"Israel1948.CVP region {rid} treasury {tr_m.group(1)} exceeds 50000 ($M unit expected, not raw dollars)")
         m_tech = re.search(rf"&&REGIONTECHS\s+{rid}\s*\n(.*?)(?=\n&&|\Z)", block, re.S)
         if m_tech:
             for ln in m_tech.group(1).splitlines():

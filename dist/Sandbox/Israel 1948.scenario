@@ -57,7 +57,7 @@ defaultregion:  501
 scenarioid:     ISR48
 difficulty:     2, 2, 2
 resources:      2
-initialfunds:   1
+initialfunds:   2
 reservelimit:   
 aistance:       
 startyear:      

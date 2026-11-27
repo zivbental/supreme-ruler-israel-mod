@@ -2026,7 +2026,7 @@ def build_scenario_definition() -> str:
         "scenarioid:     ISR48",
         f"difficulty:     {diff_str}",
         "resources:      2",
-        "initialfunds:   1",
+        "initialfunds:   2",
         "reservelimit:   ",
         "aistance:       ",
         "startyear:      ",
