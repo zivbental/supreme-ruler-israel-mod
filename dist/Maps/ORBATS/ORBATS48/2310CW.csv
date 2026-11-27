@@ -1,0 +1,98 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2310,// Ported from 2310CW.csv
+10089,,,,1,,,12 Fighter-Bomber,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25
+10089,,,,1,,,13 Fighter-Bomber,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-30
+9977,,,,1,,,21 Fighter-Interceptor,,,,,,,,,,,,,9 Ftr-Interceptor,P-36G Hawk
+12127,,,,0.5,,,21 Bomber,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+13027,,,,1,,,15 Reconnaissance,,,,,,,,,,,,,13 Patrol,PBY-5A Catalina
+13030,,,,0.5,,,26 Reconnaissance,,,,,,,,,,,,,13 Patrol,PV-2 Harpoon
+13026,,,,0.5,,,57 Observation,,,,,,,,,,,,,13 Patrol,G-21A Goose
+14051,,,,1,,,14 Transport,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,24 Transport,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14119,,,,0.5,,,54 Transport,,,,,,,,,,,,,14 Transport,C-60 Lodestar
+17136,,,,1,,,Almirante Grau,,,,,,,,,,,,,17 Cruiser,Alm. Grau
+2,,,,1,,,Coronel Bolognesi,,,,,,,,,,,,,,
+17049,,,,1,,,Alm. Guise,,,,,,,,,,,,,17 Destroyer,Alm. Guise
+17049,,,,1,,,Almirante Guise,,,,,,,,,,,,,,
+18060,,,,1,,FF-66,Ferre,,,,,,,,,,,,,17 Frigate,Canadian River
+18060,,,,1,,FF-65,Palacios,,,,,,,,,,,,,,
+18290,,,,1,,FF-01,Galvez,,,,,,,,,,,,,17 Frigate,Tacoma
+15110,,,,1,,H.1,H.1,,,,,,,,,,,,,15 Submarine,Holland H
+15110,,,,1,,H.2,H.2,,,,,,,,,,,,,,
+15110,,,,1,,H.3,H.3,,,,,,,,,,,,,,
+15110,,,,1,,H.4,H.4,,,,,,,,,,,,,,
+19350,,,,1,,,CS.1,,,,,,,,,,,,,19 Patrol Boat,83300 83-ft PB
+19350,,,,1,,,CS.2,,,,,,,,,,,,,,
+19350,,,,1,,,CS.3,,,,,,,,,,,,,,
+19350,,,,1,,,CS.4,,,,,,,,,,,,,,
+19350,,,,1,,,CS.5,,,,,,,,,,,,,,
+19350,,,,1,,,CS.6,,,,,,,,,,,,,,
+6,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineers
+6,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineers
+6,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineers
+6,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineers
+2,,,,3,,,Naval Infantry Bn.,,,,,,,,,,,,,0 Infantry,Marines
+2,,,,1,,,Indep. Marine Bn.,,,,,,,,,,,,,0 Infantry,Marines
+2,,,,1,,,Indep. Marine Bn.,,,,,,,,,,,,,0 Infantry,Marines
+1,,,,4,,,Lima Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,Iquitos Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,Moquegua Militia Bn.,,,,,,,,,,,,,0 infantry,Militia
+1,,,,2,,,Trujillo Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,3,,,Lamba Yeque Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,7,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,4,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineers
+3,,,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Light"
+8,,,,2,,,Paratropp Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+8,,,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+2,,,,2,,,Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+2,,,,2,,,Infantry (Mountain) Bn.,,,,,,,,,,,,,0 Infantry,Mountain Bn.
+2,,,,1,,,Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+2,,,,1,,,Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+1005,,,,2,,,Cavalry-Dragoons Bn.,,,,,,,,,,,,,0 Infantry,Cavalry (Motor) Dragoodns
+1005,,,,1,,,Cavalry (Recon) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1005,,,,1,,,Cavalry (Recon) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Reccon)
+1005,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1005,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1020,,,,2,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M2A1 White Scout Car
+1020,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M2A1 White Scout Car
+1021,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M6 Staghound II A/C
+1024,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+1022,,,,2,,,Cavalry (MG) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (MG)
+1022,,,,1,,,Cavalry (MG) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (MG)
+1022,,,,1,,,Cavalry (MG) Bn.,,,,,,,,,,,,,0 Infantry,Cavalry (MG)
+2585,,,,0.5,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,M4/M4A1 Sherman
+2122,,,,1,,,Tank (Light) Bn.,,,,,,,,,,,,,2 Light Tank,M3A2 Stuart light tank
+2122,,,,1,,,Tank (Light) Bn.,,,,,,,,,,,,,2 Tank,M3A1 Stuart
+3035,,,,0.5,,,Anti-Tank (SP) Bn.,,,,,,,,,,,,,3 Anti-Tank,M6 37mm SP Anti-Tank
+4028,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm Ansaldo Mod. 13 Mtn. How
+4029,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm Schneider mle 13
+4034,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,77mm Model 1915 field gun
+4042,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm mle M1897A2/A4
+4043,,,,1,,,Indep. Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn Gun
+4072,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,"75mm/18 Mod.85 Mtn How,"
+4072,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,"75mm/18 Mod.85 Mtn How,"
+4043,,,,3,,,Indep. Artillery Bn.,,,,,,,,,,,,,4 Artillery,75mm Ansaldo M.37 field gun
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm Ansaldo M.37 field gun
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M37 Ansaldo
+4012,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm M101 How towed
+4220,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 field gun
+5025,,,,2,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M1929 AA
+5029,,,,3,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm/L65 Breda M.35 AA towed
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mmL65 Breda AA towed
+5029,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,Breda 20/L65 mod. 35 AA
+5029,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,Breda 20/L65 mod. 35 AA
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,Breda 20/L65 mod. 35 AA
+5030,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935 AA
+5061,,,,1,,,Marine Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider Mod.36 AA towed
+5106,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA
+5285,,,,1,,,Indep. Anti-Aircraft (Light) SP Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm M15A1 HT SPAAG
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x2 Fiat Mil.Col CGO
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x2 Fiat 618 Mil.Col CGO
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton Fiat 618 Mil.Col CGO
+6505,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,2.5-t. 4x2 Fiat SpA 38R Autocarro
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton Dodge T223-WC62

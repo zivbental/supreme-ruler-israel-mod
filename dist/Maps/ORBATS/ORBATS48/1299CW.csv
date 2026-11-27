@@ -1,0 +1,101 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1299,// Ported from 1299CW.csv
+9774,,,,0.5,,,No. 336 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Vampire F. Mk.3
+9977,,,,1,,,No. 331 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,"Spitfire F, Mk.IXe (Mk.9e)"
+9977,,,,1,,,No. 334 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF Mk.IXe
+10038,,,,1,,,No. 338 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito F.B.VI (FB.6)
+10105,,,,1,,,No. 336 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Vampire FB.Mk.52
+13027,,,,1,,,No. 333 Squadron,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+14051,,,,1,,,No. 335 Sdn - Dakota,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14119,,,,0.5,,,No. 335 Sdn. - Lodestar,,,,,,,,,,,,,14 Transport,Lockheed 18 Lodestar
+15212,,,,1,,,Uthaug,,,,,,,,,,,,,15 Submarine,British U
+15212,,,,1,,,Ula,,,,,,,,,,,,,15 Submarine,British U
+15212,,,,1,,,Utsira,,,,,,,,,,,,,15 Submarine,British U
+15212,,,,1,,,Utstein,,,,,,,,,,,,,15 Submarine,British U
+15212,,,,1,,,Utvaer,,,,,,,,,,,,,15 Submarine,British U
+17122,,,,1,,,Stord,,,,,,,,,,,,,17 Destroyer,S/Savage
+17133,,,,1,,,Bergen  (JO-3),,,,,,,,,,,,,17 Destroyer,C/Cavendish
+17133,,,,1,,,Oslo  (JO-2),,,,,,,,,,,,,17 Destroyer,C/Cavendish
+17133,,,,1,,,Stavanger  (JO-1),,,,,,,,,,,,,17 Destroyer,C/Cavendish
+17133,,,,1,,,Trodheim  (JO-4),,,,,,,,,,,,,17 Destroyer,C/Cavendish
+18060,,,,1,,,Andenes,,,,,,,,,,,,,18 Corvette,Flower
+18060,,,,1,,,Soroy,,,,,,,,,,,,,18 Corvette,Flower
+18060,,,,1,,,Nordkyn,,,,,,,,,,,,,18 Corvette,Flower
+18063,,,,1,,,Arendal,,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Tromso  (F 311),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Haugesund  (F 312),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Narvik,,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18048,,,,1,,,Sleipner,,,,,,,,,,,,,17 Destroyer,Sleipner
+18048,,,,1,,,Gylier,,,,,,,,,,,,,17 Destroyer,Sleipner
+18048,,,,1,,,Odin,,,,,,,,,,,,,17 Destroyer,Sleipner
+18048,,,,1,,,Balder,,,,,,,,,,,,,17 Destroyer,Sleipner
+18048,,,,1,,,Tor,,,,,,,,,,,,,17 Destroyer,Sleipner
+19061,,,,1,,,Faulk,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Hauk,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Jo,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Lom,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Ravn,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Skarv,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Stegg,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Teist,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19061,,,,1,,,Tjeld,,,,,,,,,,,,,18 Motor Torpedo Boat,Fairmile D (MTB)
+19350,,,,1,,,Kong Haakon VII,,,,,,,,,,,,,18 Patrol Craft,PC-173
+2,,,,6,,,Indep. Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,6,,,Indep. Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+25,,,,1,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,T.16 Mk. 1 Bren Carrier
+180,,,,1,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Half-Track, Personnel"
+180,,,,3,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+180,,,,1,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Mech)
+180,,,,3,,,Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+8,,,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroop
+2,,,,3,,,Mountain Infantry Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,3,,,Mountain Infantry,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,3,,,Mountain Infantry,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,6,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Leg)
+2,,,,1,,,Royal Footgurads Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1122,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Light Mk.1 A/C
+1123,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+1123,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+1123,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+2124,,,,3,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A3(75)W Sherman
+2136,,,,1,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+2136,,,,1,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+2138,,,,3,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Cromwell VII (A.27M)
+2158,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M24 Chafee
+2158,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M24 Chafee
+3105,,,,1,,,Indep. Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+3085,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,Infantry Airborne AT
+3085,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,Infantry Airborne AT
+3085,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,Infantry Airborne AT
+3119,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank towed
+3119,,,,1,,,Indep. Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank Gun towed
+3280,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,84mm Carl Gustav
+4043,,,,3,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.1 towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.1 towed
+4086,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+4086,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+4152,,,,2,,,Artillery (Heavy) (SP) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 SPG
+4152,,,,2,,,Artillery (Heavy) (SP) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 SPG
+4158,,,,2,,,Artillery (Medium) SP Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Sexton SPH
+5030,,,,3,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm M1935 Madsen AA towed
+5045,,,,2,,,Indep. Anti-Aircraft (Med.) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36 AA towed
+5045,,,,2,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36 AA towed
+5045,,,,2,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36 AA towed
+5045,,,,1,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36 AA towed
+5105,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L50 Bofors Mk.1 towed
+5106,,,,3,,,Indep. Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+5106,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+5107,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7mm M55 Quad AA towed
+5107,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7mm M55 Quad AA towed
+5287,,,,1,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm M19A1 HT SPAAG
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,"M3 Half-Track, Personnel"
+6002,,,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+6002,,,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+6002,,,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+6552,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,"M8 (T42) High Speed Tractor, CGO"
+6552,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,"M8 (T42) High Speed Tractor, CGO"

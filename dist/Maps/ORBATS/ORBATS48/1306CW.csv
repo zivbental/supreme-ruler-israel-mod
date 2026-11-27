@@ -1,0 +1,18 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1306,// Ported from 1306CW.csv
+18060,,,,1,,,Cliona,,,,,,,,,,,,,18 Corvette,Flower
+18060,,,,1,,,Macha,,,,,,,,,,,,,,
+18060,,,,1,,,Maev,,,,,,,,,,,,,,
+9712,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.Mk.1
+10070,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Hurricane IIc
+13021,,,,0.75,,,,,,,,,,,,,,,,13 Recon,Anson Mk. 1
+13021,,,,0.25,,,,,,,,,,,,,,,,13 Recon,Lysander II
+3,,,,3,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light"
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+1123,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+4089,,,,0.5,,,,,,,,,,,,,,,,4 Artillery,"114mm (4.5"") Mk. 2 towed"
+4299,,,,1,,,,,,,,,,,,,,,,4 Artillery,"114mm/L15.6 (4.5"") M17 towed"
+4027,,,,1,,,,,,,,,,,,,,,,4 Artillery,83.8mm/18-pdr. Mk. V towed
+5030,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935
+6540,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 Cargo

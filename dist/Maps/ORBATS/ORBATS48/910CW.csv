@@ -1,0 +1,158 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 910,// Ported from 910CW.csv
+17125,,,,1,,,Tariq  (i)  (D 21),,,,,,,,,,,,,17 Destroyer,British O
+17125,,,,1,,,Tippu Sultan (i)  (D 260),,,,,,,,,,,,,,
+17125,,,,1,,,Tughril  (i)  (D 261),,,,,,,,,,,,,,
+18060,,,,1,,,Zulfiquar  (i)  (F 265),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,Shamsher  (i)  (F 392),,,,,,,,,,,,,,
+17136,,,,1,,,Jhelum  (F 40),,,,,,,,,,,,,18 Sloop,Mod. Bittern
+2,,,,1,,,Sind  (F 32),,,,,,,,,,,,,,(Black Swan)
+17136,,,,1,,,Bahawalpur  (P 149),,,,,,,,,,,,,18 Corvette,Bassett (Isles)
+2,,,,1,,,Lahore  (i)  (P 12),,,,,,,,,,,,,,
+17136,,,,1,,,Dacca   (P 245),,,,,,,,,,,,,18 Corvette,Bangor
+2,,,,1,,,Peshawar  (P 55),,,,,,,,,,,,,,
+2,,,,1,,,Bahuchistan  (P 182),,,,,,,,,,,,,,
+2,,,,1,,,Chittagong,,,,,,,,,,,,,,
+19061,,,,1,,,SDML 3517,,,,,,,,,,,,,19 Patrol Craft,Fairmile B
+19061,,,,1,,,SDML 3518,,,,,,,,,,,,,,
+19061,,,,1,,,SDML 3519,,,,,,,,,,,,,,
+19061,,,,1,,,SDML 2520,,,,,,,,,,,,,,
+10097,,,,1,,,No. 5 (Fighter) Sdn,,,,,,,,,,,,,9 Ftr-Interceptor,Tempest II F.Mk.2
+10097,,,,1,,,No. 9 (Fighter) Sdn,,,,,,,,,,,,,9 Ftr-Interceptor,Tempest II F. Mk.2
+10167,,,,0.5,,,No. 11 (Ftr-Bmb) Sdn.,,,,,,,,,,,,,12 Bomber,Brigand B.Mk.1
+13021,,,,0.5,,,No. 1 AOP Flight,,,,,,,,,,,,,13 Recon,Auster AOP Mk.5-6
+14051,,,,0.5,,,No.5 (Transport) Sdn - Flt 1,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,0.5,,,No. 5 (Transport) Sdn- Flt 2,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+6,,,,1,,80th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,,,,1,,80th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,,,,1,,80th/III,Infantry II,,,,,,,,,,,,,0 Infantry,
+4089,,,,1,,80th,Medium Artillery II,,,,,,,,,,,,,4 Artillery,"4.5""(114mm) Mk 2 Gun"
+4043,,,,1,,80th,Light Field Artillery II,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+1,,,,1,,,Gilgit Militia,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,8th,Azad Kashmir II,,,,,,,,,,,,,0 Guerrillas,
+2,,,,1,,62nd/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,,,,1,,62nd/III,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,,,,1,,62nd/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+4027,,,,1,,62nd,Light Artillery II,,,,,,,,,,,,,4 Artillery,18-pdr. Field Gun
+1064,,,,1,,62nd,"Cavalry, MG II",,,,,,,,,,,,,1 Recon,
+1,,,,1,,,Skardu Militia,,,,,,,,,,,,,0 Infantry,
+1005,,,,1,,3rd,Azad Kashmir II,,,,,,,,,,,,,1 Recon,Cavalry
+1005,,,,1,,5th,Azad Kashmir II,,,,,,,,,,,,,1 Recon,Cavalry
+1005,,,,1,,7th,Azad Kashmir II,,,,,,,,,,,,,1 Recon,Cavalry
+23,,,,1,,475th,Engineer II,,,,,,,,,,,,,0 Infantry,
+4091,,,,0.5,,10th,Medium Artillery II,,,,,,,,,,,,,4 Artillery,"5.5"" (139mm) Mk.III Gun"
+5037,,,,1,,3rd,Heavy Anti-Aircraft II,,,,,,,,,,,,,4 Artillery,"3.7"" (94mm) QF Mk.6 AA"
+6002,,,,1,,10th,Transportation II,,,,,,,,,,,,,6 Supply,3-t. 4x2 Bedford OYD
+6,,,,1,,12th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,,,,1,,12th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+1022,,,,1,,12th,Recon II,,,,,,,,,,,,,1 Recon,T 17 Staghound I
+3085,,,,1,,12th,Light Anti-Tank II,,,,,,,,,,,,,3 Anti-Tank,6-pdr (57mm) SP AT
+2,,,,1,,7th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,7th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,7th/III,Infantry II,,,,,,,,,,,,,0 Infantry,
+1064,,,,1,,7th,Cavalry MG II,,,,,,,,,,,,,1 Recon,
+3043,,,,1,,7th,Archer Anti-Tank II,,,,,,,,,,,,,3,17-pdr. Archer SP AT
+4027,,,,1,,7th,Light Artillery II,,,,,,,,,,,,,4 Artillery,18-pdr. Field Gun
+5037,,,,1,,7th,Heavy Anti-Aircraft II,,,,,,,,,,,,,4 Artillery,"3.7"" (94mm) QF Mk.6 AA"
+6002,,,,1,,7th,Transportation II,,,,,,,,,,,,,6 Supply,1.5-t. 6x6 Dodge T223
+2,,,,1,,19th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,19th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+1064,,,,1,,19th,"Cavalry, MG II",,,,,,,,,,,,,1 Recon,
+1064,,,,1,,,Mangla Scout II,,,,,,,,,,,,,1 Recon,Humber Mk.1 4x4
+1,,,,1,,,Mangla Militia II,,,,,,,,,,,,,0 Infantry,
+2136,,,,1,,6th,Armored II,,,,,,,,,,,,,2 Tank,M4A2 HVSS
+1064,,,,1,,11th,"Cavalry, Motorized II",,,,,,,,,,,,,1 Recon,
+1123,,,,1,,1st,Light Recon II,,,,,,,,,,,,,1 Recon,Humber Mk.IV A/C
+3045,,,,1,,1st,Heavy SP Anti-Tank II,,,,,,,,,,,,,3 Anti-Tank,M10 (76mm) Achilles
+5105,,,,1,,1st/I,Light Anti-Aircraft II,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5031,,,,1,,1st/II,Light Anti-Aircraft II,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.IV
+6002,,,,1,,1st,Bridgelayer II,,,,,,,,,,,,,6 Bridging,Churchill Bridgelayer
+2106,,,,1,,9th,Armored II,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2,,,,1,,8th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,8th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,,,,1,,15th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,,,,1,,15th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+1005,,,,1,,31st,Cavalry (-),,,,,,,,,,,,,1 Recon,
+25,,,,1,,,Sailkot Militia,,,,,,,,,,,,,0 Infantry,
+2106,,,,1,,3rd/I,Armored II,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2109,,,,1,,3rd/II,Armored II,,,,,,,,,,,,,2 Tank,M3 Lee/Grant
+1064,,,,1,,22nd,Baluch Light A/C II,,,,,,,,,,,,,1 Recon,Humber Mk.1 4x4 A/C
+1064,,,,1,,4th,"Cavalry, Motorized",,,,,,,,,,,,,1 Recon,Motorized Dragoons
+5037,,,,1,,4th,Heavy Anti-Aircraft II,,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) QF Mk.III"
+5106,,,,1,,4th/I,Light Anti-Air II,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5031,,,,1,,4th//II,Light Anti-Aircraft II,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.IV
+2,,,,1,,10th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,10th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,10th/III,Infantry II,,,,,,,,,,,,,0 Infantry,
+26,,,,1,,10th,Engineer II,,,,,,,,,,,,,0 Infantry,Engineer
+3085,,,,1,,10th,Anti-Tank SP II,,,,,,,,,,,,,3 Anti-Tank,T48 GMC 6-pdr. AT
+4043,,,,1,,10th/I,Light Howitzer II,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. 1 Towed
+4043,,,,1,,10th/II,Light Howitzer II,,,,,,,,,,,,,4 Artillery,"25-pdr, Mk. 1 Towed"
+6002,,,,1,,10th,Transportation II,,,,,,,,,,,,,6 Supply,1.5-t. 6x6 Dodge T223
+2,,,,1,,11th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,11th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,11th/III,Infantry II,,,,,,,,,,,,,0 Infantry,
+1,,,,1,,,Lahore Militia II,,,,,,,,,,,,,0 Infantry,
+2124,,,,1,,1st,Armored II,,,,,,,,,,,,,2 Tank,M4A3 (75) W
+1238,,,,1,,2nd,Light A/C II,,,,,,,,,,,,,1 Recon,Daimler 4x4 Scout Car
+5105,,,,1,,2nd,Light Anti-Air II,,,,,,,,,,,,,4 Artillery,40-mm Bofors Mk. 1 AA
+2,,,,1,,15th,Lancer Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,35th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,35th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+2098,,,,1,,35th,Frontier Force II,,,,,,,,,,,,,1 Recon,M-H Mk.1 4x4 A/C
+1,,,,1,,,Bahawalpur Militia II,,,,,,,,,,,,,0 Infantry,
+349,,,,1,,SIS,Intelligence,,,,,,,,,,,,,,
+4143,,,,1,,,Punjab Parachute Artillery,,,,,,,,,,,,,4 Artillery,
+1064,,,,1,,5th,"Cavalry, MG II",,,,,,,,,,,,,1 Recon,"Cavalry, MG"
+1005,,,,1,,5th/I,Cavalry (-),,,,,,,,,,,,,1 Recon,Cavalry
+1248,,,,1,,5th/III,Cavalry AEC Scouts,,,,,,,,,,,,,1 Recon,A.E.C. Mk.IV 4x4
+2,,,,1,,16th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,16th/II,Infantry II,,,,,,,,,,,,,0 infantry,
+4027,,,,1,,16th/I,Light Artillery II,,,,,,,,,,,,,4 Artillery,18-pdr. Field Gun
+4027,,,,1,,16th/II,Light Artillery II,,,,,,,,,,,,,4 Artillery,18-pdr. Field Gun
+2,,,,1,,31st/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,31st/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,31st,Engineers (Motorized),,,,,,,,,,,,,0 Infantry,
+2098,,,,1,,31st,Light Recon A/C II,,,,,,,,,,,,,1 Recon,M-H Mk.1 4x4 A/C
+3043,,,,1,,31st,Archer Anti-Tank II,,,,,,,,,,,,,3,17-pdr. Archer SP AT
+4158,,,,1,,31st,Light Artillery SP II,,,,,,,,,,,,,4 Artillery,Sexton 25-pdr. SP How
+4043,,,,1,,31st,Light Artillery II,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.I Towed
+2,,,,1,,38th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,38th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,38th/III,Infantry II,,,,,,,,,,,,,0 Infantry,
+23,,,,1,,5th,Engineers,,,,,,,,,,,,,0 Infantry,
+2097,,,,1,,5th,Armored II,,,,,,,,,,,,,2 Tank,Valentine I/III
+1,,,,1,,5th,Karachi Militia,,,,,,,,,,,,,0 Infantry,
+5037,,,,1,,5th,Heavy Anti-Air II,,,,,,,,,,,,,4 Artillery,"3.7"" (94mm) Mk. 6 AA"
+4091,,,,1,,5th,Medium Artillery II,,,,,,,,,,,,,4 Artillery,"5.5"" (139mm) Mk.III Gun"
+5105,,,,1,,5th/I,Light Anti-Air II,,,,,,,,,,,,,4 Artillery,40-mm Bofors Mk. 1 AA
+6002,,,,1,,5th/II,Transportation II,,,,,,,,,,,,,6 Supply,1.5-t. 6x6 Dodge T223
+1005,,,,1,,3rd,Baluch II,,,,,,,,,,,,,1 Recon,Cavalry
+1005,,,,1,,49th,Baluch II,,,,,,,,,,,,,1 Recon,Cavalry
+2,,,,1,,,Gwadar Militia,,,,,,,,,,,,,0 Infantry,
+2,1387,297,,1,,36th,Infantry II,,,,,,,,,,,,,0 Infantry,
+1005,1387,297,,1,,36th,Cavalry (-),,,,,,,,,,,,,1 Recon,
+1,1387,297,,1,,,Dacca Militia,,,,,,,,,,,,,0 Infantry,
+5105,1387,297,,1,,,Light Anti-Aircraft II,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+4043,1387,297,,1,,,Light Artillery II,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.1 Towed
+6,1387,297,,1,,20th,Infantry II,,,,,,,,,,,,,0 Infantry,
+1,1387,297,,1,,,Balurghat Militia,,,,,,,,,,,,,0 Infantry,
+2,1394,292,,1,,202nd/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+6,1394,292,,1,,202nd/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+5031,1394,292,,1,,,Light Anti-Aircraft II,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.IV AA
+2,1387,297,,1,,,Infantry,,,,,,,,,,,,,0 Infantry,
+4043,1387,297,,1,,,Light Artillery II,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How.
+2,1397,303,,1,,57th,Infantry II,,,,,,,,,,,,,0 Infantry,
+5105,1397,303,,1,,57th,Light Anti-Aircraft II,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+2,1382,300,,1,,9th,Infantry II,,,,,,,,,,,,,0 Infantry,
+1,1382,300,,1,,,Jessore Militia,,,,,,,,,,,,,0 Infantry,
+2,1383,301,,1,,313th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,1383,301,,1,,313th/II,Infantry II,,,,,,,,,,,,,0 Infantry,
+1,1383,301,,1,,,Khulna Militia,,,,,,,,,,,,,0 Infantry,
+4027,1383,301,,1,,,Light Field Gun II,,,,,,,,,,,,,4 Artillery,
+2,1387,297,,1,,57th/I,Infantry II,,,,,,,,,,,,,0 Infantry,
+1005,1387,297,,1,,57th,Cavalry (-),,,,,,,,,,,,,1 Recon,
+4043,1387,297,,1,,57th,Light Artillery II,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+2,1387,297,,1,,53rd,Infantry II,,,,,,,,,,,,,0 Infantry,
+2,1387,297,,1,,91st,Infantry II,,,,,,,,,,,,,0 Infantry,
+1005,1387,297,,1,,91st,Cavalry (-),,,,,,,,,,,,,1 Recon,

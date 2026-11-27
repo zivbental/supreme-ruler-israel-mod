@@ -1,0 +1,102 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1204,// Ported from 1204CW.csv
+17738,,,,1,,,Tre Kroner,,,,,,,,,,,,,17 Cruiser,Tre Kroner
+17738,,,,1,,,Gota Lejon,,,,,,,,,,,,,17 Cruiser,
+17136,,,,1,,,Gotland,,,,,,,,,,,,,17 Cruiser,Gotland
+17203,,,,1,,,Sverige,,,,,,,,,,,,,17 CDS,Sverige
+17203,,,,1,,,Drottning Victoria,,,,,,,,,,,,,17 CDS,"D. Victoria, Sverige Class"
+17203,,,,1,,,Gustav V,,,,,,,,,,,,,17 CDS,Sverige Class
+17049,,,,1,,,Fylgia,,,,,,,,,,,,,17 Cruiser,Fylgia
+17134,,,,1,,,Oland,,,,,,,,,,,,,17 Destroyer,Oland
+17134,,,,1,,,Uppland,,,,,,,,,,,,,17 Destroyer,Oland
+17129,,,,1,,,Visby,,,,,,,,,,,,,17 Destrooyer,Visby
+17129,,,,1,,,Halsingborg,,,,,,,,,,,,,17 Destroyer,Visby
+17129,,,,1,,,Sundsvall,,,,,,,,,,,,,17 Destroyer,Visby
+17129,,,,1,,,Kaimar,,,,,,,,,,,,,17 Destroyer,Visby
+17082,,,,1,,,Goteberg,,,,,,,,,,,,,17 Destroyer,Goteberg
+17082,,,,1,,,Gavle,,,,,,,,,,,,,17 Destroyer,Goteberg
+17082,,,,1,,,Malmo,,,,,,,,,,,,,17 Destroyer,Goteberg
+17082,,,,1,,,Norrkoping,,,,,,,,,,,,,17 Destroyer,Goteberg
+17082,,,,1,,,Stockholm,,,,,,,,,,,,,17 Destroyer,Goteberg
+17082,,,,1,,,Karlskrona,,,,,,,,,,,,,17 Destroyer,Goteberg
+17052,,,,1,,,Ehrenskold,,,,,,,,,,,,,17 Destroyer,Ehrenskold
+17052,,,,1,,,Nordenskjold,,,,,,,,,,,,,17 Destroyer,Ehrenskold
+17052,,,,1,,,Klas Horn,,,,,,,,,,,,,17 Destroyer,Ehrenskold
+17136,,,,1,,,Romulus,,,,,,,,,,,,,18 DE,Romulus
+17136,,,,1,,,Remus,,,,,,,,,,,,,18 DE,Romulus
+17078,,,,1,,,Mode,,,,,,,,,,,,,17 Destroyer,Mode
+17078,,,,1,,,Magne,,,,,,,,,,,,,17 Destroyer,http://en.wikipedia.org/wiki/HMS_Magne_%2830%29
+17078,,,,1,,,Mjolner,,,,,,,,,,,,,17 Destroyer,
+17078,,,,1,,,Munin,,,,,,,,,,,,,17 Destroyer,
+15141,,,,1,,,Neptun,,,,,,,,,,,,,15 Submarine,Neptun
+15141,,,,1,,,Nacken,,,,,,,,,,,,,15 Submarine,http://en.wikipedia.org/wiki/Neptun_class_submarine
+15141,,,,1,,,Najad,,,,,,,,,,,,,15 Submarine,
+15142,,,,1,,,Sjolejonet,,,,,,,,,,,,,15 Submarine,Sjolejonet
+15142,,,,1,,,Sjobjornen,,,,,,,,,,,,,15 Submarine,http://oceania.pbworks.com/w/page/8472216/Swedish-Submarines
+15142,,,,1,,,Sjohunden,,,,,,,,,,,,,15 Submarine,http://www.navypedia.org/ships/sweden/sw_ss_sjolejonet.htm
+15142,,,,1,,,Svardfisken,,,,,,,,,,,,,15 Submarine,
+15142,,,,1,,,Tumlaren,,,,,,,,,,,,,15 Submarine,
+15142,,,,1,,,Dykaren,,,,,,,,,,,,,15 Submarine,
+15142,,,,1,,,Sjohasten,,,,,,,,,,,,,15 Submarine,
+15142,,,,1,,,Sjoormen,,,,,,,,,,,,,15 Submarine,
+15142,,,,1,,,Sjoborren,,,,,,,,,,,,,15 Submarine,
+19350,,,,1,,,Bremon,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Bredskar,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Holmon,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Gronskar,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Ven,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Vinga,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Orskar,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Ramskar,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Sandon,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Ulvon,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Koster,,,,,,,,,,,,,19 Patrol Ship,
+19350,,,,1,,,Kullen,,,,,,,,,,,,,19 Patrol Ship,
+20318,,,,1,,,Eldaren,,,,,,,,,,,,,14 Tanker,
+20318,,,,1,,,Oljaren,,,,,,,,,,,,,14 Tanker,
+20318,,,,1,,,Brannaren,,,,,,,,,,,,,14 Tanker,
+9049,,,,2,,,F 1 Night Fighter Wing,,,,,,,,,,,,,9 Ftr-Interceptor,Mosquito NF Mk.19
+9049,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Mosquito NF Mk.19
+9143,,,,2,,,F 4 Wing,,,,,,,,,,,,,9 Ftr-Interceptor,Saab J-21A-1/2
+9143,,,,2,,,F6 Attack Wing,,,,,,,,,,,,,10 Ftr-Bomber,Saab J-21A-3
+9143,,,,2,,,F-7 Attack Wing,,,,,,,,,,,,,12 Ftr-Bomber,Saab J-21A-3
+9143,,,,2,,,F 8 Day Fighter Wing,,,,,,,,,,,,,10 Ftr-Bomber,Saab J-21A-3
+9143,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Saab J-21A-1/2
+9143,,,,1,,,F 9 Day Fighter Wing,,,,,,,,,,,,,,J-21A-1
+9143,,,,2,,,F 10 Day Fighter Wing,,,,,,,,,,,,,9 Ftr-Interceptor,Saab J-21A-2
+9143,,,,2,,,F 12 Day Fighter Wing,,,,,,,,,,,,,9 Ftr-Interceptor,Saab-21A-2
+9143,,,,2,,,F 15 Day Fighter Wing,,,,,,,,,,,,,12 Bomber,Saab J-21A-1/2
+9756,,,,2,,,F 3 Day Fighter Wing,,,,,,,,,,,,,9 Ftr-Interceptor,P-51D-20 Mustang
+9756,,,,1,,,F 9 Day Fighter Wing,,,,,,,,,,,,,9 Ftr-Interceptor,P-51D Mustang
+9774,,,,2,,,F 13 Day Fighter Wing,,,,,,,,,,,,,9 Ftr-Interceptor,Vampire F.Mk..1
+9977,,,,2,,,F 14 Bomber Wing,,,,,,,,,,,,,9 Ftr-Interceptor,Seversky EP-106
+10040,,,,2,,,,,,,,,,,,,,,,12 Bomber,Saab-17B
+10040,,,,2,,,F 18 Wing,,,,,,,,,,,,,12 Bomber,Saab-17A
+10040,,,,2,,,F 20 Wing,,,,,,,,,,,,,12 Bomber,Saab-17A
+10117,,,,2,,,F 14 Bomber Wing,,,,,,,,,,,,,12 Bomber,Saab 18B
+10117,,,,1.5,,,F-17 Attack Wing,,,,,,,,,,,,,12 Bomber,Saab 18TB
+10117,,,,1,,,,,,,,,,,,,,,,,Saab 18A
+10117,,,,2,,,F 22 Reconnaissance Wing,,,,,,,,,,,,,13 Recon,Saab 18A
+10626,,,,4,,,F 5 Wing,,,,,,,,,,,,,12 Bomber,B 5 (DB-8A-1)
+13027,,,,0.5,,,F 2 Sea Wing,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+13277,,,,1,,,,,,,,,,,,,,,,13 MPA,Donier Do-24  (Tp 24)
+13279,,,,1,,,,,,,,,,,,,,,,12 Bomber,Saab-17BS
+13279,,,,1,,,,,,,,,,,,,,,,12 Bomber,Saab-17BS
+13353,,,,1,,,,,,,,,,,,,,,,13 MPA,He-115   (T 2)
+13405,,,,1,,,F 21 Reconnaissance Wing,,,,,,,,,,,,,13 Recon,Spitfire PR.19
+13405,,,,1,,,,,,,,,,,,,,,,,Spitfire PR.19
+14051,,,,0.5,,,,,,,,,,,,,,,,,C-47A/B Skytrain
+14104,,,,1,,,F 11 Transport Wing,,,,,,,,,,,,,14 Transport,B 3D (Ju-86K-13)
+14104,,,,1,,,,,,,,,,,,,,,,,B 3D (Ju-86K-12)
+2165,,,,1,,,,,,,,,,,,,,,,2,Centurion Mk.1
+4222,,,,3,,,,,,,,,,,,,,,,4,Haubits m/40 105mm
+4043,,,,5,,,,,,,,,,,,,,,,4,15 cm haubits m/1939
+2244,,,,6,,,,,,,,,,,,,,,,2,Stridsvagan M/41
+3058,,,,0.5,,,,,,,,,,,,,,,,3,Stridsvagan M/43
+5106,,,,15,,,,,,,,,,,,,,,,5,40mm Bofors AA
+2,,,,10,,,,,,,,,,,,,,,,0,Infantry
+6,,,,2,,,,,,,,,,,,,,,,0,Engineers
+1005,,,,2,,,,,,,,,,,,,,,,1,Cavalry
+1019,,,,3,,,,,,,,,,,,,,,,1,motorcycle
+180,,,,4,,,,,,,,,,,,,,,,,Half Tracks
+2344,,,,2,,,,,,,,,,,,,,,,,AH-IV

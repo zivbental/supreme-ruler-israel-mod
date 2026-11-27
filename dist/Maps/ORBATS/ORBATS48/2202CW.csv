@@ -1,0 +1,50 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2202,// Ported from 2202CW.csv
+17720,,,,1,,,Black Prince  (C.81),,,,,,,,,,,,,17 Cruiser,Bellona (Imp. Dido)
+17720,,,,1,,,Bellona  (C.83),,,,,,,,,,,,,,
+18110,,,,1,,,Hawea  (F 422),,,,,,,,,,,,,18 Frigate,Loch
+18110,,,,1,,,Kaniere  (F 426),,,,,,,,,,,,,,
+18110,,,,1,,,Pukaki  (F 424),,,,,,,,,,,,,,
+18110,,,,1,,,Rotoiti  (F 625),,,,,,,,,,,,,,
+18110,,,,1,,,Taupo  (F 421),,,,,,,,,,,,,,
+18110,,,,1,,,Tutira  (F 517),,,,,,,,,,,,,,
+18060,,,,1,,,Arabis,,,,,,,,,,,,,18 Corvette,Mod. Flower
+18060,,,,1,,,Arbutus,,,,,,,,,,,,,,
+19350,,,,1,,,Ichkeith,,,,,,,,,,,,,18 Patrol Ship,Isles
+19350,,,,1,,,Killegray,,,,,,,,,,,,,,
+19350,,,,1,,,Sanda,,,,,,,,,,,,,,
+19350,,,,1,,,Scarba,,,,,,,,,,,,,,
+19350,,,,1,,,Hinau,,,,,,,,,,,,,18 Patrol Ship,Hinau Castle
+19350,,,,1,,,Hautapu,,,,,,,,,,,,,,
+19350,,,,1,,,Manuka,,,,,,,,,,,,,,
+19350,,,,1,,,Rimu,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1183,,,,,,,,,,,,,19 Patrol Craft,Fairmile HDML
+19103,,,,1,,,HDML 1184,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1191,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1192,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1193,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1194,,,,,,,,,,,,,,
+9756,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,F4U-1A (FG-1D) Corsair
+9756,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,F4U-1A (FG-1D) Corsair
+9756,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+10038,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito VI (FB Mk. 6)
+10038,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomer,Mosquito VI (FB Mk.6)
+10038,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito VI (FB. Mk.6)
+10163,,,,1,,,,,,,,,,,,,,,,12 Bomber,TBM-3 Avenger
+10163,,,,1,,,,,,,,,,,,,,,,12 Bomber,TBM-3 Avenger
+13739,,,,1,,,No. 5 Squadron,,,,,,,,,,,,,13 MPA,Sunderland GR Mk.III
+13739,,,,1,,,No. 6 Squadron,,,,,,,,,,,,,13 MPA,Sunderland GR. Mk.III
+13027,,,,1,,,,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14119,,,,0.5,,,,,,,,,,,,,,,,14 Transport,Lockheed 18 (C.60A)
+25,,,,1,,,,,,,,,,,,,,,,,T.17 Bren Carrier Mk.1
+7,,,,1,,,,,,,,,,,,,,,,,Engineer Motorized
+180,,,,1,,,,,,,,,,,,,,,,,"Infantry, Half-Track"
+180,,,,1,,,,,,,,,,,,,,,,,Motorized Infantry
+2,,,,1,,,,,,,,,,,,,,,,,Infantry
+3105,,,,1,,,,,,,,,,,,,,,,,37mm M1A1 AT towed
+4025,,,,1,,,,,,,,,,,,,,,,,M8 6x6 Greyhound A/C
+4084,,,,1,,,,,,,,,,,,,,,,,75mm M1A1 Mtn. How towed
+4085,,,,1,,,,,,,,,,,,,,,,,155mm M1 Upgrade Gun towed
+5105,,,,1,,,,,,,,,,,,,,,,,40mm/L60 Bofors Mk.1 AA towed

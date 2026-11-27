@@ -1,0 +1,4 @@
+// World Market Data - Israel 1948 (1940s global pricing and unit scale)
+&&WMDATA, 1
+// This comment is required
+#include "_SR1942.WMDATA"

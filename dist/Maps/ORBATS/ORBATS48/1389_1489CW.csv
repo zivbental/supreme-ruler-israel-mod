@@ -1,0 +1,114 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1499,// Ported from 1389_1489CW.csv
+10097,868,131,,1,,,No. 16 Sdn,,,,,,,,,,,,,9 Ftr-Interceptor,Tempest II
+10097,868,131,,1,,,No.26 Sdn,,,,,,,,,,,,,9 Ftr-Interceptor,Tempest II
+10097,868,131,,1,,,No. 33 Sdn,,,,,,,,,,,,,9 Ftr-Interceptor,Tempest II
+10097,868,131,,1,,,No. 80 Sdn,,,,,,,,,,,,,9 Ftr-Interceptor,Tempest II
+13405,868,131,,1,,,No. 2 Sdn.,,,,,,,,,,,,,13 Recon,Spitfire Mk.19
+13739,868,131,,1,,,No. 201 Sdn,,,,,,,,,,,,,13 Recon,Sunderland GR.5
+13739,868,131,,1,,,No. 230 Sdn,,,,,,,,,,,,,13 Recon,Sunderland GR.5
+14140,868,131,,1,,,No. 47 Sdn,,,,,,,,,,,,,14 Transport,Hastings C.1
+14140,868,131,,1,,,No. 297 Sdn,,,,,,,,,,,,,14 Transport,Hastings C.1
+180,868,131,,1,,,"1st Bn., The Rifle Brigade",,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+4158,868,131,,1,,,"3rd Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,Sexton 25-pdr. SPH
+2138,868,131,,4,,,7th Hussars Armored Regiment,,,,,,,,,,,,,2 Tank,Cromwell
+2209,868,131,,2,,,7th Hussars Armored Regiment,,,,,,,,,,,,,2 Tank,Centurion Mk. 3
+2165,868,131,,2,,,7th Hussars Armored Regiment,,,,,,,,,,,,,2 Tank,Centurion Mk. 1
+2153,868,131,,1,,,,,,,,,,,,,,,,2 Tank,Comet (A.34)
+1123,868,131,,1,,,7th Hussars Armored Regiment,,,,,,,,,,,,,1 Recon,Humber Mk. IV
+2209,868,131,,3,,,11th Hussars Armored Regiment,,,,,,,,,,,,,2 Tank,Centurion Mk. 3
+2138,868,131,,3,,,11th Hussars Armored Regiment,,,,,,,,,,,,,2 Tank,Cromwell
+2153,868,131,,3,,,11th Hussars Armored Regiment,,,,,,,,,,,,,2 Tank,Comet (A.34)
+1248,868,131,,1,,,11th Hussars Armored Regiment,,,,,,,,,,,,,1 Recon,A.E.C. Mk. III
+1123,868,131,,1,,,11th Hussars Armored Regiment,,,,,,,,,,,,,1 Recon,Humber Mk. IV
+2209,868,131,,3,,,1st Royal Tank Regiment,,,,,,,,,,,,,2 Tank,Centurion Mk. 3
+2138,868,131,,3,,,1st Royal Tank Regiment,,,,,,,,,,,,,2 Tank,Cromwell
+2153,868,131,,3,,,1st Royal Tank Regiment,,,,,,,,,,,,,2 Tank,Comet (A.34)
+1248,868,131,,1,,,1st Royal Tank Regiment,,,,,,,,,,,,,1 Recon,A.E.C. Mk. III
+1237,868,131,,1,,,1st Royal Tank Regiment,,,,,,,,,,,,,1 Recon,A.E.C. Light A/C
+2138,868,131,,6,,,5th Royal Tank Regiment,,,,,,,,,,,,,2 Tank,Cromwell
+2153,868,131,,3,,,5th Royal Tank Regiment,,,,,,,,,,,,,2 Tank,Comet (A.34)
+1248,868,131,,1,,,5th Royal Tank Regiment,,,,,,,,,,,,,1 Recon,A.E.C. Mk. III
+1237,868,131,,1,,,5th Royal Tank Regiment,,,,,,,,,,,,,1 Recon,A.E.C. Light A/C
+4091,868,131,,1,,,"15th Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,"5.5"" Field Gun"
+4091,868,131,,2,,,Queens Bays III,,,,,,,,,,,,,4 Artillery,"5.5"" Field Gun"
+5037,868,131,,1,,,Queens Bays III,,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III Anti-Air towed"
+6002,868,131,,3,,,Queens Bays III,,,,,,,,,,,,,6 Supply,10-ton 6x4 Albion CX23N Prime Mover
+4091,868,131,,2,,,Royal Scots Greys III,,,,,,,,,,,,,4 Artillery,"5.5"" (140mm) Gun-Howitzer"
+5037,868,131,,1,,,Royal Scots Greys III,,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III Anti-Air towed"
+6002,868,131,,3,,,Royal Scots Greys III,,,,,,,,,,,,,6 Supply,10-ton 6x4 Albion CX23N Prime Mover
+3119,868,131,,1,,,"10th Regiment, Royal Artillery",,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+5037,868,131,,1,,,"74th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III Anti-Air Towed"
+7,868,131,,1,,,14 Field Engineer Squadron,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+2,868,131,,1,,,1st Bn./Worchestershire Regiment,,,,,,,,,,,,,0 Infantry,Infantry
+2,868,131,,1,,,"1st Bn., York and Lancaster Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,868,131,,1,,,"1st Bn., East Yorkshires",,,,,,,,,,,,,0 Infantry,Motorized Infantry
+2,868,131,,1,,,"1st. Bn., The Sherwood Foresters",,,,,,,,,,,,,0 Infantry,Infantry
+2152,868,131,,1,,,3rd Hussars Armored,,,,,,,,,,,,,2 Tank,Cromwell CS
+4091,868,131,,1,,,,,,,,,,,,,,,,4 Artillery,"5.5"" (140mm) Mk. III towed gun"
+4091,868,131,,1,,,,,,,,,,,,,,,,4 Artillery,"5.5"" (140mm) Mk. III towed gun"
+6002,868,131,,2,,,,,,,,,,,,,,,,6 Supply,10-ton 6x4 Albion CX23N Prime Mover
+4434,868,131,,3,,,"19th Regiment, Royal Artillery",,,,,,,,,,,,,4 Arty,25-pdr. Mk. II Towed
+4434,868,131,,1,,,"40th Regiment, Royal Artillery",,,,,,,,,,,,,4 Arty,25-pdr. Mk. II Towed
+4158,868,131,,2,,,"40th Regiment, Royal Artillery",,,,,,,,,,,,,4 Arty,Sexton 25-pdr. SPH
+4434,868,131,,2,,,"42nd Regiment, Royal Artillery",,,,,,,,,,,,,4 Arty,25-pdr. Mk. II Towed
+4158,868,131,,1,,,"42nd Regiment, Royal Artillery",,,,,,,,,,,,,4 Arty,Sexton 25-pdr. SPH
+3119,868,131,,2,,,"10th Anti-Tank Regiment, RA",,,,,,,,,,,,,3 Anti-Tank,17-pdr. Towed AT
+5106,868,131,,3,,,"22nd Light Anti-Air Regiment, RA",,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk. 1 Towed
+5106,868,131,,1,,,"22nd Regiment, Royal Artillery",,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA Towed
+4434,868,131,,1,,,"29th Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II towed
+6,868,131,,2,,,23rd Field Engineer Regiment,,,,,,,,,,,,,0 Engineer,Engineer
+7,868,131,,1,,,23rd Field Engineer Regiment,,,,,,,,,,,,,0 Engineer,Engineer (Heavy Pontoon)
+7,868,131,,1,,,23rd Field Engineer Regiment,,,,,,,,,,,,,0 Engineer,Engineer (Construction)
+2,868,131,,1,,,"1st Bn., Wiltshire Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+3085,868,131,,1,,,,,,,,,,,,,,,,3 Anti-Tank,120mm L4 Mobat RR AT
+6467,868,131,,2,,,,,,,,,,,,,,,,6 Supply,3-ton 4x4 GS Bedford QLD Supply Truck
+2,868,131,,1,,,"1st Bn., Royal Norfolk Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+3085,868,131,,1,,,,,,,,,,,,,,,,3 Anti-Tank,120mm L4 Mobat RR AT
+25,868,131,,1,,,"1st Bn., Manchester Regiment",,,,,,,,,,,,,0 Infantry,Bren Carriers
+3085,868,131,,1,,,,,,,,,,,,,,,,3 Anti-Tank,120mm L4 Mobat RR AT
+2,868,131,,1,,,"1st. Bn., Durham Light Infantry",,,,,,,,,,,,,0 Infantry,Infantry
+2,868,131,,1,,,"1st Bn., King's Regiment (Liverpool)",,,,,,,,,,,,,0 Infantry,Infantry
+7,868,131,,1,,,,,,,,,,,,,,,,0 Engineer,Engineer (Motorized)
+2159,868,131,,1,,,,,,,,,,,,,,,,2 Tank,Churchchill AVRE
+3119,868,131,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT towed
+4434,868,131,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk II towed
+5106,868,131,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk. 1 towed
+6002,868,131,,1,,,,,,,,,,,,,,,,6 Bridging,Churchchill Bridgelayer
+6467,868,131,,2,,,,,,,,,,,,,,,,6 Supply,3-ton 4x4 Bedford QLD Supply Truck
+6002,868,131,,1,,,,,,,,,,,,,,,,6 Supply,10-ton 6x4 Albion CX23N Prime Mover
+7,868,131,,1,,,"2nd Squadron, Royal Engineers",,,,,,,,,,,,,0 Infantry,Engineers (Motorized)
+7,868,131,,1,,,"5th Squadron, Royal Engineers",,,,,,,,,,,,,0 Infantry,Engineers (Motorized)
+7,868,131,,1,,,"7th Squadron, Royal Engineers",,,,,,,,,,,,,0 Infantry,Engineers (Motorized)
+6,868,131,,1,,,"21st Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineers
+6,868,131,,1,,,"27th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineers
+7,868,131,,1,,,"45th Field Engineer Park, RE",,,,,,,,,,,,,0 Infantry,Engineers (Motorized)
+6,868,131,,1,,,"31st Assault Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+6,868,131,,1,,,"38th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+2,868,131,,1,,,"1st Bn., Queens Royal Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,868,131,,1,,,1st Royal Fussiliers,,,,,,,,,,,,,0 Infantry,Infantry
+7,868,131,,1,,,"4th Squadron, Royal Engineers",,,,,,,,,,,,,0 Infantry,Engineers
+2,868,131,,1,,,"1st B., The Black Watch",,,,,,,,,,,,,0 Infantry,Infantry
+2,868,131,,1,,,"2nd Bn., The Royal Guards",,,,,,,,,,,,,0 Infantry,Infantry
+2,868,131,,1,,,"1st Bn., Royal Scots Fussiliers",,,,,,,,,,,,,0 Infantry,Infantry
+7,868,131,,1,,,,,,,,,,,,,,,,0 Engineer,Engineer (Motorized)
+2159,868,131,,1,,,,,,,,,,,,,,,,2 Tank,Churchchill AVRE
+3119,868,131,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT towed
+4434,868,131,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk II towed
+5106,868,131,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk. 1 towed
+6002,868,131,,1,,,,,,,,,,,,,,,,6 Bridging,Churchchill Bridgelayer
+6467,868,131,,2,,,,,,,,,,,,,,,,6 Supply,3-ton 4x4 Bedford QLD Supply Truck
+2,868,131,,1,,,2nd Grenadier Guards Watch Regiment,,,,,,,,,,,,,0 Infantry,Infantry
+2,868,131,,1,,,1sst Royal Scottish Fussilliers Regiment,,,,,,,,,,,,,0 Infantry,Infantry
+8,868,131,,1,,,1st Bn/Parachute Regiment,,,,,,,,,,,,,0 Infantry,Paratroops
+8,868,131,,1,,,2nd Bn/Parachute Regiment,,,,,,,,,,,,,0 Infantry,Paratroops
+8,868,131,,1,,,3rd Bn/Parachute Regiment,,,,,,,,,,,,,0 Infantry,Paratroops
+6,868,131,,1,,,9th Indep Airborne Engineer Squadron,,,,,,,,,,,,,0 Infantry,Airborne Engineer
+2,868,131,,1,,,"1st Bn., The Royal Fusiliers",,,,,,,,,,,,,0 Infantry,Infantry (Motorcycle)
+180,868,131,,1,,,1st Bn. Royal Welch Fusiliers,,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+2,868,131,,1,,,"1st Bn., The Gordon Highlanders",,,,,,,,,,,,,0 Infantry,Infantry
+6,868,131,,1,,,"29th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineers
+2153,868,131,,1,,,,,,,,,,,,,,,,2 Tank,Comet
+2138,868,131,,2,,,,,,,,,,,,,,,,2 Tank,Cromwell IV/VII
+1123,868,131,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mik IV A/C
+1122,868,131,,1,,,,,,,,,,,,,,,,1 Recon,Daimler Light A/C

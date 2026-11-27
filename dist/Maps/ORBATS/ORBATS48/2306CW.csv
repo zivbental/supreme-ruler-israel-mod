@@ -1,0 +1,49 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2306,// Ported from 2306CW.csv
+11016,,,,0.5,,,Ecaudron de Caza,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 (-40)
+10068,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-39Q Airacobra
+13027,,,,0.5,,,,,,,,,,,,,,,,13 Recon (MPA),PBY-5A Catalina
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+18290,,,,1,,,Guayas  (E-01),,,,,,,,,,,,,18 Frigate,Tacoma
+17136,,,,1,,,Diez de Agosto,,,,,,,,,,,,,18 Corvette,Agosto
+17136,,,,1,,,Neuve de Octobre,,,,,,,,,,,,,18 Corvette,de Octubre
+19350,,,,1,,,Abdon Calderon,,,,,,,,,,,,,19 Patrol Vessel,Calderon
+19350,,,,1,,,83200-1,,,,,,,,,,,,,19 Patrol Craft,83200
+19350,,,,1,,,83200-2,,,,,,,,,,,,,19 Patrol Craft,83200
+6,,,,1,,,,,,,,,,,,,,,,0 Engineer,Engineers
+1,,,,2,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Militia
+1,336,420,,1,,,Galapagos Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,Laja Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,3,,,El Oro Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,Portete Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry-25
+2,,,,4,,,Pinchincha (Quito) Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,Guayas Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,Guayaquill Bn.,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+7,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Engineer,Engineer
+180,,,,1,,,Loja Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1005,,,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry (Dragoons)
+1005,,,,1,,,Cavalry (Recon) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1005,,,,1,,,Cavalry (Recon) Bn.,,,,,,,,,,,,,3 Recon,Cavalry (Recon)
+1005,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,3 Recon,Cavalry (Recon)
+1025,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,3 Recon,M8 8x8 A/C
+2122,,,,0.5,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart Lt Tank
+3035,,,,1,,,,,,,,,,,,,,,,4 Anti-Tank,37mm M6 GMC
+3105,,,,0.5,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,4 Anti-Tank,37mm M1A1 AT towed
+4042,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm Schneider mle75 How towed
+4043,,,,3,,,Artillery (Mtn.) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn. Gun
+4072,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Mod.1934 field gun
+4072,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm 75/18 M.1934
+4084,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How towed
+4085,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 How
+4086,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm M2A1 How towed
+4155,,,,1,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm T19 How SPG
+5029,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/65 M.35 AA towed
+5031,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.1
+5061,,,,1,,,Indep. Anti-Air (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider Mod. 1935 AA towed
+5061,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,75mm Schneider Mod. 1936 AA towed
+5285,,,,1,,,Indep. Anti-Air (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,M15/M15A1 HT AA
+14051,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,14 Transport,1.5-t. Fiat 618 Col 4x2
+14051,,,,0.5,,,,,,,,,,,,,,,,14 Transport,1.5-t. Fiat 618 Col 4x2
+6505,,,,2,,,Supply-Transport Bn.,,,,,,,,,,,,,14 Transport,2.5-t. Fiat Spa.38R
+6002,,,,1,,,Indep. Supply-Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half Track Personnel

@@ -1,0 +1,42 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 401,// Ported from 401CW.csv
+17122,,,,1,,,D-278 Jan van Riebeeck,,,,,,,,,,,,,17 Destroyer,British W
+17122,,,,1,,,D-237 Simon Van der Stel,,,,,,,,,,,,,,
+18110,,,,1,,,F-432 Good Hope,,,,,,,,,,,,,18 Frigate,Loch
+18110,,,,1,,,F-10 Natal,,,,,,,,,,,,,,
+18110,,,,1,,,F-602 Transvaal,,,,,,,,,,,,,,
+19061,,,,1,,,HDML 1197,,,,,,,,,,,,,19 Patrol Craft,Fairmile HDML
+19061,,,,1,,,HDML 1198,,,,,,,,,,,,,,
+19061,,,,1,,,HDML 1199,,,,,,,,,,,,,,
+19061,,,,1,,,HDML 1200,,,,,,,,,,,,,,
+19061,,,,1,,,HDML 1201,,,,,,,,,,,,,,
+19061,,,,1,,,HDML 1202,,,,,,,,,,,,,,
+12120,,,,1,,,No. 25 Squadron,,,,,,,,,,,,,12 Bomber,B-26G Marauder
+12120,,,,1,,,No. 30 Squadron,,,,,,,,,,,,,12 Bomber,B-26G Marauder
+12120,,,,1,,,No. 31 Squadron,,,,,,,,,,,,,12 Bomber,B-24J Liberator
+12120,,,,1,,,No. 34 Squadron,,,,,,,,,,,,,12 Bomber,B-24J Liberator
+9951,,,,1,,,No. 2 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F.Mk.9e
+9951,,,,1,,,No. 3 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F.Mk.9e
+9951,,,,1,,,No. 4 Squadron,,,,,,,,,,,,,9 Ftr-interceptor,Spitfire F.Mk.9e
+9951,,,,1,,,No. 5 Squadron,,,,,,,,,,,,,9 Ftr-Inteceptor,Spitfire F.Mk.9e
+9951,,,,1,,,No. 6 Squadron,,,,,,,,,,,,,9 Ftr-interceptor,Spitfire F.Mk.9e
+9951,,,,1,,,No. 40 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F.Mk.9e
+13739,,,,1,,,No. 35 Squadron,,,,,,,,,,,,,13 MPA,Sunderland GR. Mk.V
+13739,,,,1,,,No. 10 Squadron,,,,,,,,,,,,,13 MPA,Sunderland GR. Mk. V
+13030,,,,1,,,No. 21 Squadron,,,,,,,,,,,,,12 Bomber,PV-2 Ventura
+13030,,,,1,,,No. 24 Squadron,,,,,,,,,,,,,12 Bomber,PV-2 Ventura
+13030,,,,1,,,No. 60 Squadron,,,,,,,,,,,,,12 Bomber,PV-2 Ventura
+14051,,,,1,,,No. 28 Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,No. 44 Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+1042,,,,3,,,,,,,,,,,,,,,,1,M-H Mark 1 A/C
+6,,,,2,,,,,,,,,,,,,,,,0,Engineer
+7,,,,1,,,,,,,,,,,,,,,,,"Engineer, mounted"
+2122,,,,2,,,,,,,,,,,,,,,,2,Stuart
+2137,,,,4,,,,,,,,,,,,,,,,2,Sherman
+4158,,,,1.5,,,,,,,,,,,,,,,,4,sexton
+25,,,,8,,,,,,,,,,,,,,,,,Bren Carrier
+3,,,,5,,,,,,,,,,,,,,,,,mounted inf
+2,,,,20,,,,,,,,,,,,,,,,,inf
+3085,,,,5,,,,,,,,,,,,,,,,,QF 6 pdr
+4043,,,,12,,,,,,,,,,,,,,,,,QF 25 pdr
+5106,,,,8,,,,,,,,,,,,,,,,,40mm bofor

@@ -1,0 +1,19 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 501,// Israel (Haganah & Palmach - Nov 1947)
+871,1046,255,Tel Aviv,2,A,,Kiryati Brigade (Hish),,,,,,,,,,,,,,Kiryati Brigade (Hish)
+870,1046,255,Tel Aviv,2,A,,Tel Aviv Guard (Him),,,,,,,,,,,,,,Tel Aviv Guard (Him)
+878,1046,255,Tel Aviv,1,A,,Bab el-Wad Sandwich Convoy,,,,,,,,,,,,,,Bab el-Wad Sandwich Convoy
+4873,1046,255,Tel Aviv,1,A,,TAAS Davidka Mortar Section,,,,,,,,,,,,,,TAAS Davidka Mortar Section
+13911,1046,255,Sde Dov,1,A,,1st Squadron Sherut Avir (Auster),,,,,,,,,,,,,,1st Squadron Sherut Avir (Auster)
+871,1046,254,Netanya,2,A,,Alexandroni Brigade (Hish),,,,,,,,,,,,,,Alexandroni Brigade (Hish)
+871,1046,256,Rehovot,2,A,,Givati Brigade (Hish),,,,,,,,,,,,,,Givati Brigade (Hish)
+871,1046,251,Haifa,2,A,,Carmeli Brigade (Hish),,,,,,,,,,,,,,Carmeli Brigade (Hish)
+870,1046,251,Haifa,2,A,,Haifa Settlement Guard,,,,,,,,,,,,,,Haifa Settlement Guard
+19863,1045,251,Haifa,1,A,,INS Eilat (A-16 Gunboat),,,,,,,,,,,,,,INS Eilat (A-16 Gunboat)
+872,1047,252,Jezreel,1,A,,Golani Brigade (Levanoni),,,,,,,,,,,,,,Golani Brigade (Levanoni)
+872,1048,251,Tiberias,1,A,,Yiftach Palmach 1st Bn,,,,,,,,,,,,,,Yiftach Palmach 1st Bn
+870,1048,250,Safed,1,A,,Upper Galilee Guard,,,,,,,,,,,,,,Upper Galilee Guard
+871,1048,257,West Jerusalem,2,A,,Etzioni Brigade (Hish),,,,,,,,,,,,,,Etzioni Brigade (Hish)
+872,1048,257,West Jerusalem,1,A,,Harel Palmach 4th Bn,,,,,,,,,,,,,,Harel Palmach 4th Bn
+872,1049,261,Negev,1,A,,Negev Palmach 2nd Bn,,,,,,,,,,,,,,Negev Palmach 2nd Bn
+870,1049,268,Umm Rashrash,1,A,,Southern Negev Guard,,,,,,,,,,,,,,Southern Negev Guard

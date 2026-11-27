@@ -1,0 +1,10 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2113,// Ported from 1389_2113CW.csv
+13405,1469,407,,1,,,No.81 (PR) Squadron - Spitfire PR,,,,,,,,,,,,,13 Recon,Spitfire F.R. 19
+13283,1469,407,,1,,,No.81 (PR) Squadron - Mosquito PR,,,,,,,,,,,,,13 Recon,Mosquito P.R. 34
+13739,1469,407,,1,,,No. 205 (G.R.) Squadron,,,,,,,,,,,,,13 MPA,Sunderland G.R. Mk. 5
+14051,1469,407,,1,,,No. 209 (Transport) Squadron,,,,,,,,,,,,,14 Transport,C-47B Dakota IV
+1019,1470,407,,1,,,"1st. Bn., Seaforth Highlanders",,,,,,,,,,,,,0 Infantry,Infantry
+6,1470,407,,2,,,Singapore Engineer Regiment,,,,,,,,,,,,,0 Infantry,Engineers
+4434,1470,407,,1,,,"26th Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II towed
+2,1470,407,,1,,,"42nd Commando, Royal Marines",,,,,,,,,,,,,0 Infantry,Marines

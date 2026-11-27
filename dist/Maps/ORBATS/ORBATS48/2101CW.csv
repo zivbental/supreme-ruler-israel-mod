@@ -1,0 +1,154 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2101,// Ported from 2101CW.csv
+9977,,,,1,,,Foong Bin 51 (F),,,,,,,,,,,,,9 Fighter-Interceptor,Spitfire F.R. XIV  (FR.14)
+9977,,,,1,,,Foong Bin 52 (F),,,,,,,,,,,,,9 Fighter-Interceptor,Spitfire F.R. XIV  (FR.14)
+11017,,,,1,,,Foong Bin 53 (O),,,,,,,,,,,,,13 Recon,Vought V.93SA Corsair (Type 23)
+9977,,,,1,,,Foong Bin 41 (F),,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire FR.XIV  (FR.14)
+9977,,,,1,,,Foong Bin 41 (F),,,,,,,,,,,,,9 Ftr-Interceptor,P-36 Hawk 75O/N (Type 17)
+9977,,,,1,,,Foong Bin 42 (F),,,,,,,,,,,,,9 Ftr-Interceptor,P-36 Hawk 750/N (Type 17)
+11017,,,,1,,,Foong Bin 23 (O),,,,,,,,,,,,,13 Recon,Vought V.93SA Corsair (Type 23)
+9977,,,,1,,,Foong Bin 16 (F),,,,,,,,,,,,,9 Ftr-Interceptor,P-36 Hawk 75O/N (type 17)
+11017,,,,1,,,Foong Bin 31 (A),,,,,,,,,,,,,13 Recon,Vought V.93SA Corsair (Type 23)
+11017,,,,1,,,Foong Bin 32 (A),,,,,,,,,,,,,13 Recon,Vought V.93SA Corsair (Type 23)
+11017,,,,1,,,Foong Bin 33 (A),,,,,,,,,,,,,13 Recon,Vought V.93SA Corsair (Type 23)
+11017,,,,1,,,Foong Bin 22 (O),,,,,,,,,,,,,13 Recon,Vought V.93SA Corsair (Type 23)
+9977,,,,0.5,,,Foong Bin 22 Det 1 (O),,,,,,,,,,,,,13 Recon,Spitfire XIX (PR.19)
+14051,,,,1,,,Transport Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+11017,,,,1,,,Foong Bin 20 (O),,,,,,,,,,,,,13 Recon,Vought V.93SA Corsair (Type 23)
+9618,,,,1,,,Foong Bin 15 (F),,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire XIVe  (F.14e)
+9665,,,,1,,,Foong Bin 15 (F),,,,,,,,,,,,,10 Ftr-Bomber,P-40N Warhawk
+12111,,,,1,,,Foong Bin 63 (MB),,,,,,,,,,,,,12 Bomber,Baltimore IV
+12111,,,,1,,,Foong Bin 62 (MB),,,,,,,,,,,,,12 Bomber,Baltimore IV
+15123,,,,1,,,Sinsamudar,,,,,,,,,,,,,15 Submarine,Sinsamudar/Majchanu
+15123,,,,1,,,Plai Chumpol,,,,,,,,,,,,,15 Submarine,
+15123,,,,1,,,Majchanu,,,,,,,,,,,,,15 Submarine,
+15123,,,,1,,,Wirun,,,,,,,,,,,,,15 Submarine,
+19350,,,,1,,,Sri Ayuthia,,,,,,,,,,,,,18 Gunboat,Sri Ayuthia
+19350,,,,1,,,Dhonburi,,,,,,,,,,,,,18 Gunboat,
+19350,,,,1,,,Ratanakosindra,,,,,,,,,,,,,18 Gunboat,Ratanakosindra
+19350,,,,1,,,Sukhothai,,,,,,,,,,,,,18 Gunboat,
+17123,,,,1,,,Phra Ruang,,,,,,,,,,,,,17 Destroyer,British R  (1917)
+18060,,,,1,,,Bangpakong (PF-4),,,,,,,,,,,,,18 Corvette,Mod. Flower
+18060,,,,1,,,Prasae  (PF-5),,,,,,,,,,,,,18 Corvette,
+18087,,,,1,,,Phosamton,,,,,,,,,,,,,18 Corvette,Algerine
+7,,,,1,,1st,Engineer Bn,,,,,,,,,,,,,0 Engineer,Engineer Bn.
+7,,,,1,,5th,Engineer Bn,,,,,,,,,,,,,0 Engineer,Engineer Bn.
+2,,,,1,,2nd,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,7th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,8th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,28th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,29th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,54th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,38th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,39th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+2,,,,1,,40th,Infantry Bn,,,,,,,,,,,,,0 Infantry,0 Infantry
+7,,,,1,,55th,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer - 1940
+7,,,,1,,56th,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer - 1940
+7,,,,1,,1st,Engineer (Sapper) Bn,,,,,,,,,,,,,0 Infantry,Engineers
+7,,,,1,,4th,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineers Bn.
+2,,,,1,,3rd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,9th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,2nd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,7th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,8th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,28th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,29th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,54th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,22md,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,10th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,11th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,12th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,18th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,19th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,20th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,17th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,21st,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,52nd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,25th,Infantry Bn,,,,,,,,,,,,,0 infantry,Infantry
+2,,,,1,,26th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,27th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,33rd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,66th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,67th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,60th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,61st,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,63rd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,62nd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,64th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,65th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,4th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,6th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,8th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,31st,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,56th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,30th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,32nd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,34th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,5th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,41st,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,42nd,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,19th,Infantry Bn's,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,37th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry (Light)
+2,,,,1,,44th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry (Light)
+2,,,,1,,45th,Infantry Bn,,,,,,,,,,,,,0 Infantry,Infantry (Light)
+27,,,,1,,1st,AMTRAC Landing Bn.,,,,,,,,,,,,,0 Infantry,LVT-4 AMTRAC
+2,,,,1,,1st,Marine Infantry Bn,,,,,,,,,,,,,0 Infantry,Marines SNLF
+2,,,,1,,2nd,Marine Infantry Bn,,,,,,,,,,,,,0 Infantry,Marines SNLF
+2,,,,1,,3rd,Marine Infantry Bn,,,,,,,,,,,,,0 Infantry,Marines SNLF
+8,,,,1,,6th,Paratroop Infantry Bn.,,,,,,,,,,,,,0 Infantry,Paratroop Infantry
+2,,,,0.5,,11th,Ranger Bn.,,,,,,,,,,,,,0 Infantry,Ranger Bn.
+2,,,,1,,41st,Ranger Bn.,,,,,,,,,,,,,0 Infantry,Ranger Bn.
+1005,,,,1,,3rd,Cavalry Bn,,,,,,,,,,,,,1 Recon,Cavalry Recon (Horse) Bn.
+1005,,,,1,,4th,Cavalry Recon Bn.,,,,,,,,,,,,,1 Recon,Cavalry Recon (Horse) Bn.
+1005,,,,1,,6th,Cavalry Bn,,,,,,,,,,,,,1 Recon,Cavalry Recon (Horse) Bn.
+25,,,,1,,2nd,Armored Recon Bn.,,,,,,,,,,,,,1 Recon,CV-33 Universal Carrier
+1024,,,,1,,4th,Armored Recon Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Armored Car
+1065,,,,1,,5th,Cavalry Bn,,,,,,,,,,,,,1 Recon,Morris Mk.1 4x4 Light Recon
+1065,,,,1,,8th,Cavalry Bn,,,,,,,,,,,,,1 Recon,Morris Mk.1 4x4 Light Recon
+1065,,,,1,,2nd,Cavalry Bn,,,,,,,,,,,,,1 Recon,Morris Mk.1 4x4 Light Recon
+1064,,,,1,,7th,Armored Recon Bn.,,,,,,,,,,,,,1Recon,Humber Mk. IV 4x4 A/C
+2122,,,,1,,3rd,Light Tank Bn.,,,,,,,,,,,,,2 Tank,M3 Stuart Lt. Tank Bn.
+2056,,,,1,,1st,Light Tank Bn.,,,,,,,,,,,,,2 Tank,Vickers Medium C
+4086,,,,0.5,,1st/1,Royal Guards Arty (Motor) Bn,,,,,,,,,,,,,4 Artillery,105mm M2A1 towed How
+4156,,,,1,,2nd,Royal Guards Arty (Motor) Bn,,,,,,,,,,,,,4 Artillery,105mm M7 Priest SPH
+4042,,,,1,,1st/3,Royal Guards Arty (Motor) Bn,,,,,,,,,,,,,4 Artillery,75mm Krupp M.05 towed How
+4042,,,,1,,1st,Marine Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm Krupp M.05 towed How
+4042,,,,1,,2nd,Marine Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm Krupp M.05 towed How
+4042,,,,1,,13th,Artillery (Mtn) Bn,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Mule)
+4042,,,,1,,15th,Artillery (Mtn) Bn,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Mule)
+4042,,,,1,,18th,Artillery (Mtn) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Mule)
+4084,,,,1,,19th,Artillery (Mtn) Bn.(Mule),,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Mule)
+4042,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm mle 1897/A2 towed How
+4042,,,,1,,4th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,5th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,6th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,7th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,14th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,4th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,5th,Artillery (Light) (Bn),,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,6th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,7th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,14th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,10th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,12th,Artillery (Light) Bn,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4042,,,,1,,19th,Artillery (Light) Bn's,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+5033,,,,1,,1st,Anti-Aircraft (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm J-96 twin AA
+5033,,,,1,,12th,Anti-Aircraft (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm J-96 twin AA
+5033,,,,0.5,,4th,Anti-Aircraft (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm J-96 twin AA
+5033,,,,0.5,,5th,Anti-Aircraft (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm J-96 twin AA
+5033,,,,1,,3rd,Anti-Aircraft (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm J-96 twin AA
+5106,,,,1,,44th,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1
+5105,,,,1,,55th,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1
+5105,,,,1,,11th,Marine Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1
+5025,,,,1,,1st,Royal Guards AA Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 AA
+5025,,,,1,,2nd,Royal Guards AA Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 AA
+5025,,,,1,,5th,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 AA
+5025,,,,1,,3rd,Anti-Aircraft (Med.) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 AA
+5025,,,,1,,4th,Anti-Aircraft (Med.) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 AA
+5025,,,,1,,5th,Anti-Aircraft (Med.) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 AA
+5025,,,,1,,1st,Marine Anti-Air (Med) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 AA
+5025,,,,1,,7th,Anti-Aircraft (Med.) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29AA
+5285,,,,1,,1st,Royal Guards SPAAG AA Bn,,,,,,,,,,,,,5 Anti-Air,M15A1 37/12.7 Combi HT SPAAG
+6540,,,,1,,101st,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 Trucks
+6002,,,,1,,100th,Transporation Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track

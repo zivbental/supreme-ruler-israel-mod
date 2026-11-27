@@ -1,0 +1,7 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 503,// Transjordan (Arab Legion - Nov 1947)
+886,1052,256,Amman,3,A,,Arab Legion 1st & 2nd Regiments,,,,,,,,,,,,,,Arab Legion 1st & 2nd Regiments
+886,1053,255,Zarqa,2,A,,Arab Legion 3rd & 4th Regiments,,,,,,,,,,,,,,Arab Legion 3rd & 4th Regiments
+1863,1052,256,Amman,2,A,,Arab Legion Armored Car Sqn,,,,,,,,,,,,,,Arab Legion Armored Car Sqn
+4043,1052,256,Amman,2,A,,Arab Legion 25-pdr Battery,,,,,,,,,,,,,,Arab Legion 25-pdr Battery
+6467,1052,256,Amman,1,A,,Arab Legion Supply Column,,,,,,,,,,,,,,Arab Legion Supply Column

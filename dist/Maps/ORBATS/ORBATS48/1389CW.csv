@@ -1,0 +1,817 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1399,// Ported from 1389CW.csv
+12189,,,,1,,,No. 12 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+12189,,,,1,,,No. 15 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+12189,,,,1,,,No. 35 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+12189,,,,1,,,No. 44 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+12189,,,,1,,,No. 97 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+12189,,,,1,,,No 101 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+10038,,,,1,,,No. 109 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Mosquito B. 35
+12189,,,,1,,,No. 115 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B.Mk.2
+12189,,,,1,,,No. 207 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+12189,,,,1,,,No. 138 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+12189,,,,1,,,No. 148 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B. Mk.2
+10039,,,,1,,,No. 36 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB.6
+13283,,,,1,,,No. 58 Squadron,,,,,,,,,,,,,13 Recon,Mosquito PR.34
+13283,,,,1,,,No. 540 Squadron,,,,,,,,,,,,,13 Recon,Mosquito PR.34
+10038,,,,1,,,No. 29 Squadron,,,,,,,,,,,,,9 Ftr-Night,Mosquito NF Mk.36
+10095,,,,0.05,,,No. 81 Squadron - Hornet,,,,,,,,,,,,,13 Recon,Hornet F.R. 4
+10095,,,,1,,,No. 19 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Hornet F. Mk.1
+10038,,,,1,,,No. 25 Squadron,,,,,,,,,,,,,9 Ftr-Night,Mosquito NF Mk.36
+10095,,,,1,,,No. 41 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Hornet F. Mk. 3
+9781,,,,1,,,No. 43 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+10105,,,,1,,,No. 54 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Vampire FB. Mk.5
+9781,,,,1,,,No. 56 Squadron,,,,,,,,,,,,,9 Ftr-interceptor,Meteor F. Mk. 4
+9781,,,,1,,,No. 63 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,No.66 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+10105,,,,1,,,No. 72 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Vampire FB.Mk.5
+9781,,,,1,,,No.74 Squadron,,,,,,,,,,,,,10 Ftr-Interceptor,Meteor F. Mk.4
+10038,,,,1,,,No. 85 Squadron,,,,,,,,,,,,,9 Ftr-Night,Mosquito NF Mk.36
+9781,,,,1,,,No. 92 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+10038,,,,1,,,No. 141 Squadron,,,,,,,,,,,,,9 Ftr-Night,Mosquito NF.Mk.36
+10038,,,,1,,,No. 151 Squadron,,,,,,,,,,,,,9 Ftr-Night,Mosquito NF Mk.36
+9781,,,,1,,,No. 222 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,No. 245 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,No. 247 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk. 3
+9781,,,,1,,,No. 257 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,No. 263 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,No.500 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.3
+9781,,,,1,,,No. 504 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9059,,,,1,,,No. 541 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire FR XVIII (FR.18)
+9050,,,,1,,,No. 600 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire FR XVIII (FR.18)
+10105,,,,1,,,No. 601 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Vampire F. Mk.3
+10105,,,,1,,,No. 604 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Vampire F. Mk.3
+9061,,,,1,,,No. 610 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.22
+9061,,,,1,,,No. 611 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.22
+9061,,,,1,,,No. 615 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.22
+9781,,,,1,,,No. 616 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.3
+13405,,,,1,,,No. 2 Squadron,,,,,,,,,,,,,13 Recon,Spitfire PR Mk.19
+10039,,,,1,,,No. 11 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB Mk. 6
+9756,,,,1,,,No. 14 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB Mk.35
+10105,,,,1,,,No. 16 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Vampire FB Mk.5
+10105,,,,1,,,No. 26 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Vampire FB Mk.5
+9059,,,,1,,,No. 60 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.18
+10038,,,,1,,,No. 23 Squadron,,,,,,,,,,,,,9 Ftr-Night,Mosquito NF Mk 35
+10038,,,,1,,,No. 25 Squadron,,,,,,,,,,,,,9 Ftr-Night,Mosquito NF Mk.35
+9800,,,,1,,,No. 702 NAS Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Sea Vampire F.20
+10084,,,,1,,,No. 813 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firebrand TF. Mk.5
+10084,,,,1,,,No. 827 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firebrand TF Mk. 5
+10093,,,,1,,,No. 703 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Hornet F.20
+10084,,,,1,,,No. 736 Squadron,,,,,,,,,,,,,10 Ftr-Bombert,Firebrand T.F. Mk. 4
+10084,,,,1,,,No. 759 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firebrand T.F. Mk. 4
+9737,,,,1,,,No. 778 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Seafire F. Mk.46
+10084,,,,1,,,No. 799 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firebrand T.F. Mk. 4
+9051,,,,1,,,No. 810 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.5
+9051,,,,1,,,No. 812 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.5
+9051,,,,1,,,No. 825 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.4
+9712,,,,1,,,No. 821 Squadron,,,,,,,,,,,,,13 ASW,Firefly A.S. Mk.5
+9051,,,,1,,,No. 817 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.5
+9051,,,,1,,,No. 816 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly FR. Mk.4
+9051,,,,1,,,No. 880 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.5
+9051,,,,1,,,No. 1830 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.5
+9051,,,,1,,,No. 1844 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.5
+9051,,,,1,,,No. 727 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.4
+9051,,,,1,,,No. 767 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.4
+9712,,,,1,,,No. 781 Squadron,,,,,,,,,,,,,9 Fighter - Night,Firefly N.F. Mk.4
+9051,,,,1,,,No. 782 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.4
+9051,,,,1,,,No. 787 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. Mk.4
+10711,,,,1,,,No. 800 Squadron,,,,,,,,,,,,,9 Ftr-interceptor,Seafire F. Mk.47
+10711,,,,1,,,No. 804 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Seafire F. Mk.47
+10711,,,,1,,,No. 1832 Squadron,,,,,,,,,,,,,9 Fighter-Interceptor,Seafire F. Mk.46
+13411,,,,1,,,No. 1800 Squadron,,,,,,,,,,,,,13 Recon,Sea Hornet P.R. 22
+10103,,,,1,,,No. 1834 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+9737,,,,1,,,No. 1831 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Seafire F. Mk. XVII (F.17)
+13411,,,,1,,,No. 1833 Squadron,,,,,,,,,,,,,9 Fighter-interceptor,Sea Hornet P.R. 22
+9737,,,,1,,,No. 879 Squadron,,,,,,,,,,,,,9 Fighter-Interceptor,Seafire F. Mk.XVII (F.17)
+10093,,,,1,,,No. 801 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Hornet F. Mk.20
+10103,,,,1,,,No. 802 Squadron,,,,,,,,,,,,,9 Fighter-Interceptor,Sea Fury F.10
+10103,,,,1,,,No. 803 Squadron,,,,,,,,,,,,,9 Fighter-interceptor,Sea Fury F.10
+10103,,,,1,,,No. 805 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10103,,,,1,,,No. 806 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10103,,,,1,,,No. 807 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10103,,,,1,,,No. 808 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10093,,,,1,,,No. 809 Squadron,,,,,,,,,,,,,9 Fighter - Night,Sea Nornet N.F. 21
+10103,,,,1,,,No. 810 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10103,,,,1,,,No. 811 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10093,,,,1,,,No. 738 Squadron,,,,,,,,,,,,,9 Fighter-Interceptor,Sea Hornet F.20
+10103,,,,1,,,No. 850 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10103,,,,1,,,No. 870 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Sea Fury F.B. 11
+10038,,,,1,,,No. 771 Squadron,,,,,,,,,,,,,12 Bomber,Sea Mosquito  T.R. 37
+10093,,,,1,,,No. 792 Squadron,,,,,,,,,,,,,9 Fighter - Night,Sea Hornet NF.21
+10093,,,,1,,,No. 728 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Sea Hornet F.20
+10093,,,,1,,,No. 739 Squadron,,,,,,,,,,,,,9 Ftr-interceptor,Sea Hornet F.20
+12119,,,,1,,,No. 815 Squadron,,,,,,,,,,,,,12 Bomber,Barracuda T.R. III
+13739,,,,1,,,No.209 Squadron,,,,,,,,,,,,,13 MPA,Sunderland GR.Mk.5
+13739,,,,1,,,No. 201 Squadron,,,,,,,,,,,,,13 MPA,Sunderland GR Mk.5
+13739,,,,1,,,No. 230 Squadron,,,,,,,,,,,,,13 MPA,Sunderland GR Mk.5
+13021,,,,1,,,No. 120 (GR) Squadron,,,,,,,,,,,,,13 MPA,Lancaster M.R. Mk.3
+13021,,,,1,,,No. 203 (GR) Squadron,,,,,,,,,,,,,13 MPA,Lancaster M.R. Mk.3
+13021,,,,1,,,No. 210 (GR) Squadron,,,,,,,,,,,,,13 MPA,Lancaster M.R.Mk.3
+12083,,,,1,,,No. 224 (GR) Squadron,,,,,,,,,,,,,13 MPA,Halifax GR.6
+14140,,,,1,,,No. 99 (Transport) Squadron,,,,,,,,,,,,,,Hastings C.1
+14051,,,,1,,,No. 10 (Transport) Squadron,,,,,,,,,,,,,14 Transport,C-47B Dakota IV
+14051,,,,1,,,No. 18 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 27 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 30 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 46 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 53 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 62 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 77 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 238 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 96 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14051,,,,1,,,No. 204 (Transport) Squadron,,,,,,,,,,,,,,C-47B Dakota IV
+14135,,,,1,,,No. 47 (Transport) Squadron,,,,,,,,,,,,,,Halifax A.IX
+14135,,,,1,,,No. 295 (Transport) Squadron,,,,,,,,,,,,,,Halifax A.IX
+14140,,,,1,,,No. 297 (Transport) Squadron,,,,,,,,,,,,,,Hastings C.1
+16029,,,,1,,,Implacable  (R  86),,,,,,,,,,,,,16 Carriers,Implacable Class
+16029,,,,1,,,Indefatigable  (R 10),,,,,,,,,,,,,16 Carriers,Implacable Class
+16030,,,,1,,,Perseus,,,,,,,,,,,,,16 Carriers,Perseus
+16030,,,,1,,,Pioneer,,,,,,,,,,,,,16 Carriers,Perseus
+16030,,,,1,,,Glory  (R 62),,,,,,,,,,,,,16 Carriers,Colossus class
+16030,,,,1,,,Ocean  (R 68),,,,,,,,,,,,,16 Carriers,Colossus class
+16030,,,,1,,,Vengeance  (R 81),,,,,,,,,,,,,16 Carriers,Colossus class
+16030,,,,1,,,Theseus   (R 64),,,,,,,,,,,,,16 Carriers,Colossus class
+16030,,,,1,,,Triumph  (R 16),,,,,,,,,,,,,16 Carriers,Colossus class
+16030,,,,1,,,Warrior   (R 31),,,,,,,,,,,,,16 Carriers,Warrior / Majestic
+16031,,,,1,,,Powerful  (R 95),,,,,,,,,,,,,16 Carriers,Majestic Class
+16031,,,,1,,,Leviathan  (R 97),,,,,,,,,,,,,16 Carriers,Majestic Class
+16031,,,,1,,,Hercules   (R 49),,,,,,,,,,,,,16 Carriers,Majestic Class
+17872,919,232,,1,,,Vanguard,,,,,,,,,,,,,17 Battleship,Vanguard
+17832,,,,1,,,King George V,,,,,,,,,,,,,17 Battleship,King George V
+17832,,,,1,,,Duke of York,,,,,,,,,,,,,17 Battleship,
+17832,,,,1,,,Anson,,,,,,,,,,,,,17 Battleship,
+17832,,,,1,,,Howe,,,,,,,,,,,,,17 Battleship,
+17675,,,,1,,,London  (C 69),,,,,,,,,,,,,17 Cruiser,Mod. London
+17675,,,,1,,,Devonshire  (C 39),,,,,,,,,,,,,17 Cruiser,London
+17675,,,,1,,,Sussex  (C.96),,,,,,,,,,,,,17 Cruiser,London
+17675,,,,1,,,Cumberland  (C 57),,,,,,,,,,,,,17 Cruiser,Kent/County
+17675,,,,1,,,Kent  (C.54),,,,,,,,,,,,,17 Cruiser,Kent/County
+17675,,,,1,,,Berwick  (C.65),,,,,,,,,,,,,17 Cruiser,Kent/County
+17675,,,,1,,,Suffolk  (C.55),,,,,,,,,,,,,17 Cruiser,Kent/County
+17675,,,,1,,,Norfolk  (C 78),,,,,,,,,,,,,17 Cruiser,Norfolk/County
+17686,,,,1,,,Leander,,,,,,,,,,,,,17 Cruiser,Leander
+17686,,,,1,,,Achilles   (C 70),,,,,,,,,,,,,17 Cruiser,Leander
+17686,,,,1,,,Orion,,,,,,,,,,,,,17 Cruiser,Leander
+17686,,,,1,,,Ajax,,,,,,,,,,,,,17 Cruiser,Leander
+17705,,,,1,,,Arethusa,,,,,,,,,,,,,17 Cruiser,Arethusa Class
+17709,,,,1,,,Belfast  (C 35),,,,,,,,,,,,,17 Cruiser,"Belfast, Town Class"
+17709,,,,1,,,Newcastle  (C 76),,,,,,,,,,,,,17 Cruiser,"Southampton, Town Class"
+17709,,,,1,,,Sheffield  (C 24),,,,,,,,,,,,,17 Cruiser,"Southampton, Town Class"
+17709,,,,1,,,Birmingham  (C.39),,,,,,,,,,,,,17 Cruiser,"Southampton, Town Class"
+17709,,,,1,,,Glascow  (C 21),,,,,,,,,,,,,17 Cruiser,"Southampton, Town Class"
+17709,,,,1,,,Liverpool  (C 11),,,,,,,,,,,,,17 Cruiser,"Southampton, Town Class"
+17716,,,,1,,,Ceylon  (C 30),,,,,,,,,,,,,17 Cruiser,"Uganda, Ceylon Class"
+17716,,,,1,,,Newfoundland  (C 59),,,,,,,,,,,,,17 Cruiser,"Uganda, Ceylon Class"
+17716,,,,1,,,Kenya  (C 14),,,,,,,,,,,,,17 Cruiser,"Fiji-Kenya, Fiji Class"
+17716,,,,1,,,Mauritius  (C 80),,,,,,,,,,,,,17 Cruiser,"Fiji-Kenya, Fiji Class"
+17716,,,,1,,,Nigeria  (C 60),,,,,,,,,,,,,17 Cruiser,"Fiji-Kenya, Fiji Class"
+17716,,,,1,,,Gambia  (C 48),,,,,,,,,,,,,17 Cruiser,"Fiji-Gambia, Fiji Class"
+17716,,,,1,,,Jamaica  (C 44),,,,,,,,,,,,,17 Cruiser,"Fiji-Gambia, Fiji Class"
+17716,,,,1,,,Bermuda  (C 52),,,,,,,,,,,,,17 Cruiser,"Fiji-Gambia, Fiji Class"
+17720,,,,1,,,Royalist   (C 89),,,,,,,,,,,,,17 Cruiser (CLAA),"Bellona, Dido Class"
+17720,,,,1,,,Diadem  (C 84),,,,,,,,,,,,,17 Cruiser (CLAA),"Bellona, Dido Class"
+17720,,,,1,,,Argonaut  (C 61),,,,,,,,,,,,,17 Cruiser (CLAA),"Dido, Class"
+17720,,,,1,,,Cleopatra   (C 33),,,,,,,,,,,,,17 Cruiser (CLAA),"Dido, Class"
+17720,,,,1,,,Dido   (C 37),,,,,,,,,,,,,17 Cruiser (CLAA),"Dido, Class"
+17720,,,,1,,,Euryalus  (C 42),,,,,,,,,,,,,17 Cruiser (CLAA),"Dido, Class"
+17720,,,,1,,,Phoeve  (C 43),,,,,,,,,,,,,17 Cruiser (CLAA),"Dido, Class"
+17720,,,,1,,,Sirius   (C 82),,,,,,,,,,,,,17 Cruiser (CLAA),"Dido, Class"
+17733,,,,1,,,Superb  (C 25),,,,,,,,,,,,,17 Cruiser,"Superb, Minotaur Class"
+17733,,,,1,,,Tiger  (C 20),,,,,,,,,,,,,17 Cruiser,"Superb, Minotaur Class"
+17733,,,,1,,,Lion  (C 34),,,,,,,,,,,,,17 Cruiser,"Superb, Minotaur Class"
+17733,,,,1,,,Blake  (C 99),,,,,,,,,,,,,17 Cruiser,"Superb, Minotaur Class"
+17733,,,,1,,,Swiftsure   (C 08),,,,,,,,,,,,,17 Cruiser,Swiftsure
+17088,,,,1,,,Nubian,,,,,,,,,,,,,17 Destroyer,Tribal/Cossack
+17088,,,,1,,,Ashanti,,,,,,,,,,,,,17 Destroyer,Tribal/Cossack
+17088,,,,1,,,Eskimo,,,,,,,,,,,,,17 Destroyer,Tribal/Cossack
+17088,,,,1,,,Tartar,,,,,,,,,,,,,17 Destroyer,Tribal/Cossack
+17092,,,,1,,,Javelin,,,,,,,,,,,,,17 Destroyer,J/Javelin
+17092,,,,1,,,Jervis,,,,,,,,,,,,,17 Destroyer,J/Javelin
+17092,,,,1,,,Kimberley,,,,,,,,,,,,,17 Destroyer,J/Javelin
+17092,,,,1,,,Kelvin,,,,,,,,,,,,,17 Destroyer,J/Javelin
+17120,,,,1,,,Napier  (D 297),,,,,,,,,,,,,17 Destroyer,N/Napier
+17120,,,,1,,,Nepal  (D 125),,,,,,,,,,,,,17 Destroyer,N/Napier
+17120,,,,1,,,Nizam  (D 38),,,,,,,,,,,,,17 Destroyer,N/Napier
+17120,,,,1,,,Noble  (D 165),,,,,,,,,,,,,17 Destroyer,N/Napier
+17120,,,,1,,,Norman  (D 149),,,,,,,,,,,,,17 Destroyer,N/Napier
+17120,,,,1,,,Lookout,,,,,,,,,,,,,17 Destroyer,L/Laforey
+17120,,,,1,,,Loyal,,,,,,,,,,,,,17 Destroyer,L/Laforey
+17120,,,,1,,,Milne  (D 58),,,,,,,,,,,,,17 Destroyer,M/Milne
+17120,,,,1,,,Marne  (D 135),,,,,,,,,,,,,17 Destroyer,M/Milne
+17120,,,,1,,,Matchless  (D 252),,,,,,,,,,,,,17 Destroyer,M/Milne
+17120,,,,1,,,Meteor  (D 273),,,,,,,,,,,,,17 Destroyer,M/Milne
+17120,,,,1,,,Musketeer  (D 186),,,,,,,,,,,,,17 Destroyer,M/Milne
+17122,,,,1,,,Troubridge,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Teazer,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Tenacious,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Tumult,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Terpsichore,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Termagant,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Tuscan,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Tyrian,,,,,,,,,,,,,17 Destroyer,T/Troubridge
+17122,,,,1,,,Savage  (D 27),,,,,,,,,,,,,17 Destroyer,Mod. S/Savage
+17122,,,,1,,,Saumarez   (D 12),,,,,,,,,,,,,17 Destroyer,S/Saumarez
+17122,,,,1,,,Ulster,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Ulysses,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Undaunted,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Undine,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Urania,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Urchin,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Ursa,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Grenville,,,,,,,,,,,,,17 Destroyer,U/Ulster
+17122,,,,1,,,Valentine,,,,,,,,,,,,,17 Destroyer,V/Valentine
+17122,,,,1,,,Venus,,,,,,,,,,,,,17 Destroyer,V/Valentine
+17122,,,,1,,,Verulam,,,,,,,,,,,,,17 Destroyer,V/Valentine
+17122,,,,1,,,Vigilant,,,,,,,,,,,,,17 Destroyer,V/Valentine
+17122,,,,1,,,Virago,,,,,,,,,,,,,17 Destroyer,V/Valentine
+17122,,,,1,,,Volage,,,,,,,,,,,,,17 Destroyer,V/Valentine
+17122,,,,1,,,Kempenfelt   (D 103),,,,,,,,,,,,,17 Destroyer,V/Valentine
+17122,,,,1,,,Wagner  (D 298),,,,,,,,,,,,,17 Destroyer,W/Wagner
+17122,,,,1,,,Wakeful,,,,,,,,,,,,,17 Destroyer,W/Wagner
+17122,,,,1,,,Wessex,,,,,,,,,,,,,17 Destroyer,W/Wagner
+17122,,,,1,,,Whirlwind,,,,,,,,,,,,,17 Destroyer,W/Wagner
+17122,,,,1,,,Wizard,,,,,,,,,,,,,17 Destroyer,W/Wagner
+17122,,,,1,,,Wrangler,,,,,,,,,,,,,17 Destroyer,W/Wagner
+17123,,,,1,,,Relentless,,,,,,,,,,,,,17 Destroyer,R/Rotterdam
+17123,,,,1,,,Rocket,,,,,,,,,,,,,17 Destroyer,R/Rotterdam
+17123,,,,1,,,Roebuck,,,,,,,,,,,,,17 Destroyer,R/Rotterdam
+17123,,,,1,,,Rapid,,,,,,,,,,,,,17 Destroyer,R/Rotterdam
+17125,,,,0,,,Onslow,,,,,,,,,,,,,17 Destroyer,O/Onslow
+17125,,,,1,,,Obdurant  (D 139),,,,,,,,,,,,,17 Destroyer,O/Onslow
+17125,,,,1,,,Obedient  (D 248),,,,,,,,,,,,,17 Destroyer,O/Onslow
+17125,,,,1,,,Offa   (D 29),,,,,,,,,,,,,17 Destroyer,O/Onslow
+17125,,,,1,,,Onslaught  (D 04),,,,,,,,,,,,,17 Destroyer,O/Onslow
+17125,,,,1,,,Opportune   (D 180),,,,,,,,,,,,,17 Destroyer,O/Onslow
+17125,,,,1,,,Orwell,,,,,,,,,,,,,17 Destroyer,O/Onslow
+17125,,,,1,,,Petard,,,,,,,,,,,,,17 Destroyer,P/Pakenham
+17125,,,,1,,,Paladin,,,,,,,,,,,,,17 Destroyer,P/Pakenham
+17125,,,,1,,,Penn,,,,,,,,,,,,,17 Destroyer,P/Pakenham
+17128,,,,1,,,Armada  (D 14),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Barfleur  (D 80),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Cadiz  (D 79),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Camperdown  (D 32),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Gabbard   (D 49),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Cravelines  (D 24),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Hogue  (D 74),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Lagos  (D 44),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,St. James  (D 65),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,St. Kitts   (D 18),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Saintes  (D 84),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Solebay   (D 70),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Sluys  (D 60),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Trafalgar  (D 77),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Vigo  (D 231),,,,,,,,,,,,,17 Destroyer,Battle (Group 1)
+17128,,,,1,,,Agincourt  (D 86),,,,,,,,,,,,,17 Destroyer,Battle (Group 2)
+17128,,,,1,,,Aisne   (D 22),,,,,,,,,,,,,17 Destroyer,Battle (Group 2)
+17128,,,,1,,,Barrosa  (D 68),,,,,,,,,,,,,17 Destroyer,Battle (Group 2)
+17128,,,,1,,,Corunna  (D 97),,,,,,,,,,,,,17 Destroyer,Battle (Group 2)
+17128,,,,1,,,Dunkirk   (D 09),,,,,,,,,,,,,17 Destroyer,Battle (Group 2)
+17128,,,,1,,,Jutland  (D 62),,,,,,,,,,,,,17 Destroyer,Battle (Group 2)
+17128,,,,1,,,Matapan  (D 43),,,,,,,,,,,,,17 Destroyer,Battle (Group 2)
+17133,,,,1,,,Zambesi   (D 66),,,,,,,,,,,,,17 Destroyer,Z/Zambesi
+17133,,,,1,,,Zealous  (D 39),,,,,,,,,,,,,17 Destroyer,Z/Zambesi
+17133,,,,1,,,Zebra   (D 81),,,,,,,,,,,,,17 Destroyer,Z/Zambesi
+17133,,,,1,,,Zenith  (D 95),,,,,,,,,,,,,17 Destroyer,Z/Zambesi
+17133,,,,1,,,Zephyr   (D 19),,,,,,,,,,,,,17 Destroyer,Z/Zambesi
+17133,,,,1,,,Zest,,,,,,,,,,,,,17 Destroyer,Z/Zambesi
+17133,,,,1,,,Zodiac  (D 54),,,,,,,,,,,,,17 Destroyer,Z/Zambesi
+17133,,,,1,,,Cavendish   (D 15),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17133,,,,1,,,Carron   (D 30),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17133,,,,1,,,Ceasar  (D 07),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17133,,,,1,,,Cambrian  (D 85),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17133,,,,1,,,Caprice   (D 01),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17133,,,,1,,,Cassandra  (D 10),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17133,,,,1,,,Carysfort   (D 25),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17133,,,,1,,,Cavalier  (D 73),,,,,,,,,,,,,17 Destroyer,Ca/Cavendish
+17135,,,,1,,,Charity   (D 29),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,,,,1,,,Chaplet   (D 52),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,,,,1,,,Chequers  (D 61),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,802,232,,1,,,Cheviot  (D 90),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,,,,1,,,Chevron  (D 51),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,,,,1,,,Chieftain  (D 36),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,,,,1,,,Childers  (D 91),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,,,,1,,,Chivalrous  (D 21),,,,,,,,,,,,,17 Destroyer,Cr/Charity
+17135,,,,1,,,Consort  (D 76),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Cockade  (D 34),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Comet  (D 26),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Concord  (D 03),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Comus  (D 20),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Constance  (D 71),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Contest  (D 48),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Cossack  (D 57),,,,,,,,,,,,,17 Destroyer,Co/Consort
+17135,,,,1,,,Creole  (D 82),,,,,,,,,,,,,17 Destroyer,Cr/Creole
+17135,,,,1,,,Crispin  (D 168),,,,,,,,,,,,,17 Destroyer,Cr/Creole
+17147,,,,1,,,Battleaxe  (D 118),,,,,,,,,,,,,17 Destroyer,Weapon DDE
+17147,,,,1,,,Broadsword  (D 31),,,,,,,,,,,,,17 Destroyer,Weapon DDE
+17147,,,,1,,,Crossbow  (D 96),,,,,,,,,,,,,17 Destroyer,Weapon DDE
+17147,,,,1,,,Scorpion  (D 64),,,,,,,,,,,,,17 Destroyer,Weapon DDE
+18063,,,,1,,,Brecon  (F 176),,,,,,,,,,,,,18 Frigate,Hunt  (Type 3)
+18063,,,,1,,,Brissenden  (F 79),,,,,,,,,,,,,18 Frigate,Hunt  (Type 3)
+18063,,,,1,,,Atherstone  (F 05),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Mendip  (F 160),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Meynell   (F 182),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Quantock  (F 158),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Brocklesby  (F 142),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Garth  (F 120),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Pytchley   (F 192),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Whaddon   (F 145),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Holderness   (F 148),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Hambledon  (F 137),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Eglinton  (F 87),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Liddesdale,,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Southdown  (F 25),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Cattistock  (F 135),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Cleveland  (F 146),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Corswold   (F 154),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Cottesmore  (F 178),,,,,,,,,,,,,18 Frigate,Hunt (Type 1)
+18063,,,,1,,,Blankney  (F 130),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Avon Vale  (F 206),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Beaufort  (F 14),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Bedale  (F 126),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Bicester  (F 134),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Blackmore   (F 143),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Calpe   (F 171),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Chiddingford  (F 131),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Cowdray  (F 153),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Croome  (F 162),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Eridge,,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Exmoor  (F 08),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Farndale   (F 70),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Lamerton    (F 88),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Ledbury   (F 190),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Middleton  (F 174),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Oakley   (F 198),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Silverton  (F 55),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Tetcott  (F 199),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Wheatland  (F 22),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Wilton   (F 128),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Zetland  (F 59),,,,,,,,,,,,,18 Frigate,Hunt (Type 2)
+18063,,,,1,,,Albrighton  (F 112),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Belvoir  (F 132),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Bleeasdale  (F 150),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Easton  (F 109),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Eggesford  (F 15),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Haydon  (F 75),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Melbreak  (F 173),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Steenstone  (F 16),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+18063,,,,1,,,Talybont  (F 118),,,,,,,,,,,,,18 Frigate,Hunt (Type 3)
+15133,,,,1,,,Satyr  (S 84),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Seraph  (S 89),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Sirdar  (S 76),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Sportsman,,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Spiteful,,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Stoic,,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Scythian  (S 137),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Scotsman  (S 143),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Sea Devil  (S 44),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Statesman  (S 46),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Sturdy  (S 48),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Sea Scout   (S 153),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Selene  (S 154),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Seneschal  (S 75),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Sentinel  (S 56),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Scorcher  (S 58),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Springer   (S 58),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Subtle  (S 51),,,,,,,,,,,,,15 Submarine,S/3rd Group
+15133,,,,1,,,Sanguine,,,,,,,,,,,,,15 Submarine,S/3rd Group
+15135,,,,1,,,Trespasser   (S 12),,,,,,,,,,,,,15 Submarines,T (2nd Group)
+15135,,,,1,,,Tactician  (S 14),,,,,,,,,,,,,15 Submarines,T (2nd Group)
+15135,,,,1,,,Templar,,,,,,,,,,,,,15 Submarines,T (3rd Group)
+15135,,,,1,,,Truculent,,,,,,,,,,,,,15 Submarines,T (3rd Group)
+15135,,,,1,,,Tally Ho   (S 87),,,,,,,,,,,,,15 Submarines,T (3rd Group)
+15135,,,,1,,,Tantalus,,,,,,,,,,,,,15 Submarines,T (3rd Group)
+15135,,,,1,,,Tantivy,,,,,,,,,,,,,15 Submarines,T (3rd Group)
+15135,,,,1,,,Taurus,,,,,,,,,,,,,15 Submarines,T (3rd Group)
+15135,,,,1,,,Telemachus,,,,,,,,,,,,,15 Submarines,T (3rd Group)
+15135,,,,1,,,Thule   (S 25),,,,,,,,,,,,,15 Submarines,T (4th Group)
+15135,,,,1,,,Tudor  (S 126),,,,,,,,,,,,,15 Submarines,T (4th Group)
+15135,,,,1,,,Tireless (S 77),,,,,,,,,,,,,15 Submarines,T (4th Group)
+15135,,,,1,,,Token   (S 28),,,,,,,,,,,,,15 Submarines,T (4th Group)
+15135,,,,1,,,Tradewind  (S 29),,,,,,,,,,,,,15 Submarines,T (4th Group)
+15135,,,,1,,,Trenchant  (S 31),,,,,,,,,,,,,15 Submarines,T (4th Group)
+15135,,,,1,,,Telemachus  (S 21),,,,,,,,,,,,,15 Submarines,T (5th Group)
+15135,,,,1,,,Thorough  (S 24),,,,,,,,,,,,,15 Submarines,T (5th Group)
+15135,,,,1,,,Tactiturn  (S 34),,,,,,,,,,,,,15 Submarines,T (6th Group)
+15135,,,,1,,,Thermopylae  (S 55),,,,,,,,,,,,,15 Submarines,T (6th Group)
+15135,,,,1,,,Turpin  (S 54),,,,,,,,,,,,,15 Submarines,T (6th Group)
+15135,,,,1,,,Totem  (S 52),,,,,,,,,,,,,15 Submarines,T (6th Group)
+15135,,,,1,,,Talent   (S 37),,,,,,,,,,,,,15 Submarines,T (6th Group)
+15135,,,,1,,,Teredo  (S 38),,,,,,,,,,,,,15 Submarines,T (6th Group)
+15135,,,,1,,,Tabard  (S 42),,,,,,,,,,,,,15 Submarines,T (6th Group)
+15140,,,,1,,,Virtue,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Visigoth,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Vigorous,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Vampire,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,P 57,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Vox,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Vagabond,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Varne,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Vivid,,,,,,,,,,,,,15 Submarine,V/Vivid
+15140,,,,1,,,Voracious,,,,,,,,,,,,,15 Submarine,V/Vivid
+15153,,,,1,,,Acheron  (S 61),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Aneas  (S 72),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Alaric  (S 41),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Alcide  (S 65),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Alderney  (S 66),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Alliance  (S 67),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Ambush  (S 68),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Amphion  (S 43),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Anchorite  (S 64),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Andrew  (S 63),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Artemis  (S 49),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Artful  (S 96),,,,,,,,,,,,,15 Submarines,A/Acheron
+15153,,,,1,,,Auriga  (S 69),,,,,,,,,,,,,15 Submarines,A/Acheron
+15212,,,,1,,,Una,,,,,,,,,,,,,15 Submarine,U/Umpire
+15212,,,,1,,,Ultimatum,,,,,,,,,,,,,15 Submarine,U/Umpire
+15212,,,,1,,,Unbending,,,,,,,,,,,,,15 Submarine,U/Umpire
+15212,,,,1,,,Upstart,,,,,,,,,,,,,15 Submarine,U/Umpire
+15212,,,,1,,,Untiring,,,,,,,,,,,,,15 Submarine,U/Umpire
+15212,,,,1,,,Imswervomg,,,,,,,,,,,,,15 Submarine,U/Umpire
+15212,,,,1,,,Uther,,,,,,,,,,,,,15 Submarine,U/Umpire
+15212,,,,1,,,Varagnian,,,,,,,,,,,,,15 Submarine,U/Umpire
+18059,,,,1,,,Actaeon  (F 07),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Alacrity  (F 60),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Crane  (F 123),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Modeste   (F 42),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Nereide  (F 64),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Opossum  (F 64),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Peacock  (F 96),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Pheasant  (F 49),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Redpole  (F 69),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Cygnet  (F 38),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Hart  (F 58),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Mermaid  (F 30),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Magpie  (F 82),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Hind   (F 39),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Snipe  (F 20),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Sparrow  (F 71),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Starling  (F 66),,,,,,,,,,,,,18 Frigates,Mod. Black Swan
+18059,,,,1,,,Black Swan,,,,,,,,,,,,,18 Frigates,Black Swan
+18059,,,,1,,,Falmingo,,,,,,,,,,,,,18 Frigates,Black Swan
+18059,,,,1,,,Whimbrel,,,,,,,,,,,,,18 Frigates,Black Swan
+18059,,,,1,,,Wild Goose,,,,,,,,,,,,,18 Frigates,Black Swan
+18059,802,232,,1,,,Erne,,,,,,,,,,,,,18 Frigates,Black Swan
+18059,,,,1,,,Wren,,,,,,,,,,,,,18 Frigates,Black Swan
+18059,,,,1,,,Woodcock,,,,,,,,,,,,,18 Frigates,Black Swan
+18060,,,,1,,,Ballinderry  (F 155),,,,,,,,,,,,,18 Frigates,River
+18060,,,,0,,,Avon  (F 97),,,,,,,,,,,,,18 Frigates,River
+18060,,,,0,,,Awe  (F 526),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Chelmer  (F 221),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Dart  (F 21),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Derg  (F 257),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Dovey  (F 523),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Ettrick  (F 254),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Exe  (F 92),,,,,,,,,,,,,18 Frigates,River
+18060,,,,0,,,Fal  (F 266),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Halladale  (F 417),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Helford  (F 252),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Helmsdale  (F 253),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Jed  (F 235),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Kale  (F 241),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Lochy  (F 365),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Meon  (F 369),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Nene  (F 270),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Ness (F 219),,,,,,,,,,,,,18 Frigates,River
+18060,,,,0,,,Nith  (F 215),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Odzani  (F 356),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Plym  (F 271),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Ribble  (F 525),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Spey  (F 246),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Swale  (F 217),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Taff  (F 367),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Tavy  (F 272),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Tay  (F 232),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Tess   (F 293),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Test  (F 56),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Teviot  (F 222),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Towy  (F 294),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Usk  (F 295),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Waveney   (F 248),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Wear  (F 230),,,,,,,,,,,,,18 Frigates,River
+18060,,,,1,,,Wye  (F 371),,,,,,,,,,,,,18 Frigates,River
+18092,,,,1,,,Hotham  (F 583),,,,,,,,,,,,,18 Frigate,Cannon [Captain]
+17136,,,,1,,,Arabis  (F 85),,,,,,,,,,,,,18 Corvette,Mod. Flower
+17136,,,,1,,,Arbutus  (F 103),,,,,,,,,,,,,18 Corvette,Mod. Flower
+17136,,,,1,,,Burnet,,,,,,,,,,,,,18 Corvette,Mod. Flower
+17136,,,,1,,,Betony,,,,,,,,,,,,,18 Corvette,Mod. Flower
+18100,,,,1,,,Arlington Castle  (F 89),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Alnwick Castle  (F 105),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Amberley Castle (F 286),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Bamborough Castle (F 387),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Caister Castle  (F 690),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Carisbrooke Castle  (F 379),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Dumbarton Castle  (F 388),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Farnham Castle  (F 413),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Flint Castle  (F 383),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Hadleigh Castle (F 355),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Hedingham Castle  (F 386),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Knaresborough Castle (F 389),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Kenilworth Castle  (F 420),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Lancaster Castle  (F 691),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Launceston Castle  (F 397),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Leeds Castle   (F 384),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Morpeth Castle  (F 693),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Oxford Castle  (F 692),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Oakham Castle  (F 530),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Pevensey Castle  (F 692),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Portchester Castle  (F 362),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Rushen Castle  (F 372),,,,,,,,,,,,,18 Frigate,Castle
+18100,,,,1,,,Tintagel Castle  (F 399),,,,,,,,,,,,,18 Frigate,Castle
+18110,,,,0,,,Loch Achanalt  (F 424),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,0,,,Loch Achray (F 426),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Alvie  (F 428),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Arkaig  (F 603),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Craggie  (F 609),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Dunvegan  (F 425),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,0,,,Loch Eck  (F 422),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Fyne  (F 429),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Glendhu  (F 619),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Gorm  (F 620),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Inish  (F 433),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,0,,,Loch Katrine  (F 625),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Killin   (F 391),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Killisport  (F 628),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Lomond  (F 437),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch More  (F 639),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,0,,,Loch Morlich  (F 517),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Quoich  (F 434),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Ruthven  (F 645),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Scavaig  (F 648),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Loch Veyatie  (F 658),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,0,,,Derby Haven (ex-Loch Assynet),,,,,,,,,,,,,18 Frigates,Loch
+18110,,,,1,,,Woodbridge Haven  (F 654),,,,,,,,,,,,,18 Frigates,Loch
+18112,,,,1,,,Bigbury Bay  (F 06),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Burghead Bay  (F 622),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Cardigan Bay  (F 630),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Carnarvon Bay  (F 636),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Cawsand Bay (F 644),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Enard Bay  (F 423),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Largo Bay  (F 423),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Morecambe Bay  (F 624),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Mounts Bay  (F 627),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Padstow Bay  (F 608,,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Porlock Bay  (F 650),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,St. Austell Bay  (F 634),,,,,,,,,,,,,18 Frigate,Bay
+18112,802,232,,1,,,St. Brides Bay  (F 600),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Tremadoc Bay  (F 605),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Veryan Bay  (F 651),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Whitesand Bay  (F 633),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Widemouth Bay  (F 615),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Wigtown Bay  (F 616),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Alert  (F 647),,,,,,,,,,,,,18 Frigate,Bay
+18112,,,,1,,,Surprise  (F 436),,,,,,,,,,,,,18 Frigate,Bay
+20087,,,,1,,,Wave Baron,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Emperor,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Goernor,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Liberation,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Regent,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Protector,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Ruler,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Sovereign,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave Victor,,,,,,,,,,,,,14 Tanker (AO),Wave AO
+20087,,,,1,,,Wave King,,,,,,,,,,,,,14 Tanker (AOR),Wave AOR
+20087,,,,1,,,Wave Monarch,,,,,,,,,,,,,14 Tanker (AOR),Wave AOR
+20087,,,,1,,,Wave Chief,,,,,,,,,,,,,14 Tanker (AOR),Wave AOR
+20087,,,,1,,,Wave Duke,,,,,,,,,,,,,14 Tanker (AOR),Wave AOR
+20087,,,,1,,,Wave Knight,,,,,,,,,,,,,14 Tanker (AOR),Wave AOR
+20087,,,,1,,,Wave Laird,,,,,,,,,,,,,14 Tanker (AOR),Wave AOR
+20087,,,,1,,,Wave Prince,,,,,,,,,,,,,14 Tanker (AOR),Wave AOR
+20088,,,,1,,,Cedardale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Dewdale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Eaglesdale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Easedale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Derwentdale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Dingledale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Echodale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Ennerdale,,,,,,,,,,,,,14 Tanker (AO),Dale
+20088,,,,1,,,Abbeydale,,,,,,,,,,,,,14 Tanker (AO),Abbeydale
+20088,,,,1,,,Arndale,,,,,,,,,,,,,14 Tanker (AO),Abbeydale
+20088,,,,1,,,Bishopdale,,,,,,,,,,,,,14 Tanker (AO),Abbeydale
+20088,,,,1,,,Broomdale,,,,,,,,,,,,,14 Tanker (AO),Abbeydale
+20089,,,,1,,,Green Ranger,,,,,,,,,,,,,14 Tanker (AO),Ranger
+20089,,,,1,,,Gold Ranger,,,,,,,,,,,,,14 Tanker (AO),Ranger
+20089,,,,1,,,Black Ranger,,,,,,,,,,,,,14 Tanker (AO),Ranger
+20089,,,,1,,,Brown Ranger,,,,,,,,,,,,,14 Tanker (AO),Ranger
+20089,,,,1,,,Blue Ranger,,,,,,,,,,,,,14 Tanker (AO),Ranger
+20090,,,,1,,,Frederick Clover (LST-3002),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Anzio  (LST-3003),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Tromso  (LST-3006),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3008,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Reginald Kerr  (LST-3009),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Avenger (LST-3001),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Ben Nevis  (LST-3012),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Battler  (LST-3015),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Ben Lomond  (LST-3013),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3014,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Dieppe  (LST-3016),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3017,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Vaagso  (LST-3019),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Charles McLeod (LST-3021),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3022,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Maxwell Brandner (LST-3024),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Bruizer (LST-3025),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Charger  (LST-3026),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Lofoten (LST-2027),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Snowden Smith (LST-3028),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Chaser  (LST-3029),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3031,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3033,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3035,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Puncher (LST-3036),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Evan Gibb  (LST-3037),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Fighter  (LST-3038),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3040),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3041,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Hunter (LST-3042),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Messina  (LST-3043),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Narvik  (LST-3044),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3501,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Pursuer (LST-3504),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Ravager  (LST-3505),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3507,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Scorcher  (LST-3508),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Humphrey Gale (LST-3509),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Slinger  (LST-3514),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Reggio  (LST-3511),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3512,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Salerno  (LST-3513),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Smiter  (LST-3514,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Stalker (LST-3515),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Striker  (LST-3516),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,St. Nazaire  (LST-3617),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Suvla   (LST-3518),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3519,,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Thruster  (LST-3520),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Tracker (LST-2522),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Trouncer  (LST-3523),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Trumpeter  (LST-3524),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Walcheren  (LST-3525),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,Zeebrugge  (LST-3532),,,,,,,,,,,,,20 Amphibious,UK LST-2
+20090,,,,1,,,LST-3524,,,,,,,,,,,,,20 Amphibious,UK LST-2
+25,,,,5,,,,,,,,,,,,,,,,0 Infantry,Bren Carriers
+1019,,,,1,,,,,,,,,,,,,,,,0 Infantry,Motorcycle Infantry
+1123,,,,2,,,,,,,,,,,,,,,,1 Recon,Humber IV
+3119,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+4434,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II Towed
+5105,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40-mm/L60 Bofors AA
+6467,,,,4,,,,,,,,,,,,,,,,6 Supply,3-ton 4x4 Bedford QLD CGO
+6002,,,,2,,,,,,,,,,,,,,,,6 Prime Movers,10-ton 6x4 Albion CX23N P.M.
+25,,,,6,,,,,,,,,,,,,,,,0 Infantry,Bren Carriers
+1123,,,,2,,,,,,,,,,,,,,,,1 Recon,Humber IV
+3119,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+4434,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II Towed
+5105,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40-mm/L60 Bofors AA
+6467,,,,4,,,,,,,,,,,,,,,,6 Supply,3-ton 4x4 Bedford QLD CGO
+6002,,,,2,,,,,,,,,,,,,,,,6 Prime Movers,10-ton 6x4 Albion CX23N P.M.
+2,,,,6,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1123,,,,2,,,,,,,,,,,,,,,,1 Recon,Humber IV
+3119,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+4434,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II Towed
+5105,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40-mm/L60 Bofors AA
+6467,,,,4,,,,,,,,,,,,,,,,6 Supply,3-ton 4x4 Bedford QLD CGO
+2,,,,6,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1034,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry Recon
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. 1
+1122,,,,1,,,,,,,,,,,,,,,,1 Recon,Daimler Light A/C
+3119,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+4434,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II Towed
+5105,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40-mm/L60 Bofors AA
+6467,,,,2,,,,,,,,,,,,,,,,6 Supply,3-ton 4x4 Bedford QLD CGO
+2,892,141,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1019,,,,1,,,,,,,,,,,,,,,,0 Infantry,Motorcycle Infantry
+1248,,,,2,,,,,,,,,,,,,,,,1 Recon,AEC Mk. III 4x4 A/C
+1122,,,,1,,,,,,,,,,,,,,,,1 Recon,Daimler Light A/C
+3119,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+4073,,,,1,,,,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) How Towed Upgrade"
+5106,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA Towed
+6002,,,,2,,,,,,,,,,,,,,,,6 Prime Mover,10-ton 6x4 Bedford CX23N P.M.
+2209,,,,1,,,,,,,,,,,,,,,,2 Tank,Centurion 3
+1123,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. IV
+2138,,,,1,,,,,,,,,,,,,,,,2 Tank,Cromwell IV/VII
+1123,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. IV
+2209,,,,1,,,,,,,,,,,,,,,,2 tank,Centurion 3
+1237,,,,1,,,,,,,,,,,,,,,,1 Recon,A.E.C. Light A/C
+7,,,,1,,,"39th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineers (Motorized)
+7,,,,1,,,"26th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineers (Motorized)
+6,,,,1,,,"55th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,1,,,"59th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+7,,,,1,,,"44th Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1123,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. IV
+2165,,,,1,,,,,,,,,,,,,,,,2 Tank,Centurion I
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. 1
+2138,,,,1,,,,,,,,,,,,,,,,2 Tank,Cromwell IV/VII
+1237,,,,1,,,,,,,,,,,,,,,,1 Recon,A.E.C. Light A/C
+2138,,,,0.5,,,14th/20th King's Hussars,,,,,,,,,,,,,2 Tank,Cromwell IV/VII
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. 1
+2153,,,,0.5,,,,,,,,,,,,,,,,2 Tank,Comet (A.34)
+2153,,,,0.5,,,1st/2nd Royal Tank III,,,,,,,,,,,,,2 Tank,Comet (A.34)
+2153,,,,4,,,,,,,,,,,,,,,,2 Tank,Comet (A.34)
+2138,,,,4,,,,,,,,,,,,,,,,2 Tank,Cromwell IV/VII
+3080,,,,0.5,,,,,,,,,,,,,,,,3 Anti-Tank,FV.4101 Charrioteer
+25,,,,3,,,,,,,,,,,,,,,,0 Infantry,Bren Carrier
+1248,,,,2,,,,,,,,,,,,,,,,1 Recon,A.E.C. Mk. III A/C
+2153,,,,4,,,,,,,,,,,,,,,,2 Tank,Comet (A.34)
+2138,,,,4,,,,,,,,,,,,,,,,2 Tank,Cromwell IV/VII
+2159,,,,1,,,,,,,,,,,,,,,,2 Tank,Churchill AVRE
+1248,,,,2,,,,,,,,,,,,,,,,1 Recon,A.E.C. Mk. III A/C
+3080,,,,0.5,,,,,,,,,,,,,,,,3 Anti-Tank,FV.4101 Charrioteer
+2138,,,,10,,,,,,,,,,,,,,,,2 Tank,Cromwell IV/VII
+2152,,,,6,,,,,,,,,,,,,,,,2 Tank,Cromwell VIII CS
+2153,,,,4,,,,,,,,,,,,,,,,2 Tank,Comet (A.34)
+4158,,,,3,,,"1sst Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,Sexton 105mm SPH
+4158,,,,3,,,"2nd Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,Sexton 105mm SPH
+4158,,,,3,,,"4th Regiment, Royal Artillery",,,,,,,,,,,,,,Sexton 105mm SPH
+4158,,,,1,,,"5th Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,Sexton 105mm SPH
+4434,,,,1,,,"5th Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II Towed
+5037,,,,1,,,"16th Regiment, Royal Artillery",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+6002,,,,1,,,"16th Regiment, Royal Artillery",,,,,,,,,,,,,6 Prime Mover,10-ton 6x4 Albion CX23N P.M.
+4073,,,,3,,,"17th Field Artillery Regiment, RA",,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) Mk. 2 How towed"
+4089,,,,1,,,"67th Field Artillery Regiment, RA",,,,,,,,,,,,,4 Artillery,"4.5"" Mk. 1 Gun Upgrade"
+4089,,,,1,,,"68th Field Artillery Regiment, RA",,,,,,,,,,,,,4 Artillery,"4.5"" Mk. 1 Gun Upgrade"
+4091,,,,1,,,"18th Regiment, RA",,,,,,,,,,,,,,"5.5"" Mk. III Field Gun"
+4073,,,,1,,,"18th Regiment, RA",,,,,,,,,,,,,,"4.5"" (114mm) Towed How Upgrade"
+4434,,,,1,,,"18th Regiment, RA",,,,,,,,,,,,,,25-pdr. Mk. 2 Towed
+5037,,,,1,,,"21st Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+6002,,,,0.5,,,"21st Heavy AA Regiment, RA",,,,,,,,,,,,,6 Prime Mover,10-ton 6x4 Albion CX23N P.M.
+5037,,,,1,,,"24th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"30th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+4031,,,,1,,,"84th Heavy Gun Regiment, RA",,,,,,,,,,,,,4 Artillery,"6"" (152mm) M1917 Mk. VIII Gun"
+5037,,,,1,,,"82nd Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+4089,,,,1,,,"69th Medium Regiment, RA",,,,,,,,,,,,,4 Artillery,"4.5"" Mk. 1 Gun Upgrade"
+5106,,,,1,,,"83rd Light AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA Towed
+5037,,,,1,,,"70th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"78th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+4073,,,,0.5,,,"31st Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) Towed How Upgrade"
+4091,,,,1,,,"32nd Regiment, Royal Artillery",,,,,,,,,,,,,5 Anti-Air,"5.5"" Mk. III Field Gun"
+5037,,,,1,,,"101st Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+4043,,,,1,,,"33rd Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,75mm M1A1 Pack How
+2,,,,1,,,"1st. Bn., Kings Royal Rifle Corps",,,,,,,,,,,,,0 Infantry,Infantry
+4089,,,,1,,,"38th Regiment, Royal Artillery",,,,,,,,,,,,,4 Artillery,"4.5"" Gun Mk.1 Upgarde"
+5037,,,,1,,,"57th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"100th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"44th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"58th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+4434,,,,1,,,"45th Field Regiment, RA",,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II Towed
+5037,,,,1,,,"75th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"46th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5106,,,,1,,,"35th Light AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+4031,,,,1,,,"47th Regiment, RA",,,,,,,,,,,,,4 Artillery,"6"" (152mm) M1917 Mk.VIII Gun"
+3119,,,,1,,,"49th Regiment, RA",,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+5037,,,,1,,,"50th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"62nd Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"63rd Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+4043,,,,1,,,"64th Regiment, RA",,,,,,,,,,,,,4 Artillery,25-pdr. Mk. 1 Towed
+3119,,,,1,,,"53rd Regiment, Royal Artillery",,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT Towed
+5037,,,,1,,,"77th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"56th Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"76th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5106,,,,1,,,"61st Light AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+5037,,,,1,,,"65th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+5037,,,,1,,,"95th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III AA Towed"
+4073,,,,1,,,"66th Light Airborne Regiment, RA",,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) QF Mk. 2 How"
+4073,,,,6,,,,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) QF Mk. 2 How"
+2,,,,3,,,,,,,,,,,,,,,,,75mm M1A1 Pack How
+4089,,,,3,,,,,,,,,,,,,,,,,"4.5"" Gun Mk.1 Upgarde"
+4073,,,,5,,,,,,,,,,,,,,,,,"4.5"" (114mm) Mk. 2 How towed"
+4091,,,,12,,,,,,,,,,,,,,,,,"5.5"" Mk. III Field Gun"
+4030,,,,10,,,,,,,,,,,,,,,,,"6"" (152mm)/L14.6 How Mark 1"
+4031,,,,4,,,,,,,,,,,,,,,,,"6"" (152mm) M1917 Mk.VIII Gun"
+2,,,,1,,,"1st. Bn, The Royal Scots Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,8th Railway Engineer Squadron,,,,,,,,,,,,,0 Infantry,Engineers
+6,,,,1,,,"58th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,1,,,"61st Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,1,,,"57th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineers
+6,,,,1,,,"20th Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,1,,,"66th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+7,,,,1,,,"19th Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+6,1102,433,,1,,,"28th Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+2,,,,1,,,"1st Bn., Welch Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., Welsh Guards Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., West Yorkshire Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., Royal Hampshire Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn.,Bedfordshire & Hertfordshire",,,,,,,,,,,,,0 Infantry,Infantry
+180,1134,405,,1,,,"1st Bn., The Border Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., Royal Lancashire Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., The Cheshire Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+1019,,,,1,,,"1st Bn., Royal Lincolnshire Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"3rd Bn., Coldsteam Guards",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., The Irish Guards",,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,1,,,"1st Bn., Royal Northumberland Fusiliers",,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+2,,,,1,,,"1st Bn, Warwichshire Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., East Surrey Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+180,1047,336,,1,,,"1st. Bn., South Wales Borderers",,,,,,,,,,,,,0 Infantry,Infantry
+2,1047,336,,1,,,"1at Bn., East Lancashier Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., Queens Own Royal West Kent",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st. Bn., Colchester Regiment",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., Royal Ulster Rifles",,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,1,,,"1st.Bn., Doresetshire Regiment",,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+2,1085,338,,1,,,"1st. Bn., Oxfordshire & Buckinghamshire",,,,,,,,,,,,,0 Infantry,Infantry
+2,1085,338,,1,,,"1st Bn, The Royal Berkshire",,,,,,,,,,,,,0 Infantry,Infantry
+2,1134,405,,1,,,"1st. Bn, Duke of Cornwall's Light Infantry",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,,,,1,,,"1st Bn., Scots Guards",,,,,,,,,,,,,0 infantry,Infantry
+2,,,,1,,,1st Bn. Duke of Wellington (East Riding),,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., Somerset Light Infantry",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,,,,1,,,"1st Bn., Royal Inniskilling Fusiliers",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,"1st Bn., The Highland Light Infantry",,,,,,,,,,,,,0 Infantry,Infantry
+2,802,231,,1,,,"1st Bn., Royal Irish Fusiliers",,,,,,,,,,,,,0 Infantry,Infantry

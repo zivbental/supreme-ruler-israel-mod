@@ -1,0 +1,4 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 608,// Lebanon (1947)
+2,1047,245,Beirut,2,A,,Lebanese Army Regiment,,,,,,,,,,,,,,Lebanese Army Regiment
+4043,1046,248,Tyre,1,A,,Lebanese Artillery Battery,,,,,,,,,,,,,,Lebanese Artillery Battery

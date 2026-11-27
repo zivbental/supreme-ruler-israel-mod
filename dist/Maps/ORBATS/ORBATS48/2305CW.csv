@@ -1,0 +1,90 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2305,// Ported from 2305CW.csv
+17059,,,,1,,,Antiquia  (A),,,,,,,,,,,,,17 Destroyer,Douro
+17059,,,,1,,,Caldis  (C),,,,,,,,,,,,,,
+18290,,,,1,,,Almirante Padilla  (FF 11),,,,,,,,,,,,,18 Frigate,Tacoma
+18290,,,,1,,,Almirante Brion (FF-14),,,,,,,,,,,,,,
+18290,,,,1,,,Captain Tono  (FF-12),,,,,,,,,,,,,,
+19350,,,,1,,,Junin,,,,,,,,,,,,,19 Patrol Vessel,Junin
+19350,,,,1,,,Carabobo,,,,,,,,,,,,,,
+19350,,,,1,,,Pichincha,,,,,,,,,,,,,,
+19350,,,,1,,,Boyaca  (CG 489),,,,,,,,,,,,,19 Patrol Boat,83300 83-ft.
+19350,,,,1,,,Ayacucho  (GC 600),,,,,,,,,,,,,,
+11016,,,,1,,,Esc. de Bombardero.1,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-30 Thunderbolt
+11016,,,,1,,,Esc. de Bombardero.2,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-30 Thunderbolt
+12119,,,,0.5,,,,,,,,,,,,,,,,12 Bomber,B-17G Fortress
+12127,,,,0.5,,,,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+13027,,,,1,,,,,,,,,,,,,,,,13 Recon,PBY-5A Catalina
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14049,,,,0.5,,,,,,,,,,,,,,,,14 Transport,Ju-52/3m
+14119,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-60A Lodestar
+6,,,,1,,,Engineer Bn,,,,,,,,,,,,,0 Infantry,Infantry
+6,,,,1,,,Engineer Bn,,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,1,,,Engineer Bn,,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,1,,,Engineer,,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,0.5,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer
+2,,,,5,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,6,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,5,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,4,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,6,,,Inf Bn,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,6,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,5,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+3,,,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+180,,,,1,,,Palace Guards Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,1,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,3,,,Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+8,,,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+2,,,,1,,,Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,Infantry (Mountain) Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,1,,,Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+1005,,,,1,,,"Cavalry (Recon) Bn,",,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1005,,,,1,,,Cavalry (Recon) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1005,,,,1,,,Cavalry (Recon) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1005,,,,1,,,Reconnaissance,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1005,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Cavalry (Recon)
+1020,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M2A1 White Scout Car
+1024,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+1025,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+1025,,,,1,,,Reconnaissance,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+1025,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+1022,,,,1,,,Cavalry (MG) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (MG)
+1022,,,,1,,,Cavalry (MG) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (MG)
+1022,,,,1,,,Cavalry (MG) Bn.,,,,,,,,,,,,,1 Recon,Cavalry (MG)
+1022,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Cavalry (MG)
+1022,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,0 Infantry,Cavalry (MG)
+2585,,,,0.5,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,M4/M4A1 Sherman
+2122,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart light tank
+4043,,,,1,,,25-pdr./87.2mm Mk.1,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm Mk.1 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm Mk. 1 How towed
+4043,,,,0.5,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm Mk. 1 How towed
+4072,,,,3,,,Indep. Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L.18 M.1934 towed
+4072,,,,3,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 M.1935 Mtn How towed
+4072,,,,2,,,Artillery (Mountain) Bn.,,,,,,,,,,,,,4 Artillery,75mm/18 Mod 35 Mtn How
+4072,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Mod. 35 Mtn How towed
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm Ansaldo M.37 field gun
+4084,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How towed
+4084,,,,1,,,Artillery (Mountain) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+4086,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm M2A1 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm Feldkanone 38 field gun
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artilery,75mm Feldkanone 38 field gun
+4043,,,,1,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,"107mm (4.2"") Chemical Mortar"
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm/65 Breda AA towed
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm/65 Breda AA towed
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm/65 Breda AA towed
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm/65 Breda AA towed
+5029,,,,0.5,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm/65 Breda Mod 35 AA towed
+5031,,,,3,,,Indep. Anti-Aircraft (Lt.) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk. 1 AA towed
+5031,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.1 AA towd
+5106,,,,0.5,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+5107,,,,0.5,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7mm M55 AA towed
+5107,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7mm M55 AA towed
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x2 Fiat 618 MilCol Supply
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x2 Fiat 618 MilCol Supply
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x2 Fiat 618 MilCol Supply
+6505,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,2.5-t. 4x2 Fiat SpA 38R Supply
+6002,,,,0.5,,,Supply-Support Bn.,,,,,,,,,,,,,6 Supply,"M3 Half-Track, Personnel"
+6002,,,,0.5,,,Supply-Support Bn.,,,,,,,,,,,,,6 Supply,"M3 Half-Track, Personnel"
+6002,,,,0.5,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,2.5-ton 6x6 M34 Cargo Truck
+6002,,,,1,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,2.5-ton 6x6 M34 Supply Truck

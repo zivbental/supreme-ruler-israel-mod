@@ -1,0 +1,37 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1203,// Ported from 1203CW.csv
+9960,,,,2,,,LeR 1,,,,,,,,,,,,,,Me-109G-2/4
+9941,,,,1,,,,,,,,,,,,,,,,,Myrsky II
+9960,,,,2,,,LeR 2,,,,,,,,,,,,,,Me-109G-2/4
+9941,,,,1,,,,,,,,,,,,,,,,,Myrsky II
+9960,,,,0,,,Le R 3,,,,,,,,,,,,,,Me-109G-6
+9960,,,,1,,,HLeLv 33,,,,,,,,,,,,,,
+9960,,,,1,,,HLeLv 31,,,,,,,,,,,,,,
+9960,,,,1,,,PLeLv 41,,,,,,,,,,,,,13 Recon,Me-109G-9
+12082,,,,0.75,,,,,,,,,,,,,,,,12 Bomber,Ju-88A-4
+12082,,,,0.75,,,,,,,,,,,,,,,,12 Bomber,Ju-88A-4
+12058,,,,1,,,,,,,,,,,,,,,,12 Bomber,Blenheim IV
+12058,,,,1,,,,,,,,,,,,,,,,12 Bomber,Blenheim IV
+12058,,,,1,,,,,,,,,,,,,,,,12 Bomber,Blenheim IV
+12058,,,,0.75,,,,,,,,,,,,,,,,12 Bomber,Blenheim IV
+17073,,,,1,,,Vainamoinen,,,,,,,,,,,,,17 CDS,Vainamoinen
+19074,,,,1,,,Uusimaa,,,,,,,,,,,,,18 Sloop,Beo
+19074,,,,1,,,Hameenmaa,,,,,,,,,,,,,,
+15113,,,,1,,,Vesikko,,,,,,,,,,,,,15 Submarine,Vesikko
+15111,,,,1,,,Vetehinen,,,,,,,,,,,,,15 Submarine,Vetehinen
+15111,,,,1,,,Vesihisi,,,,,,,,,,,,,,
+15111,,,,1,,,Iku-Turso,,,,,,,,,,,,,,
+19350,,,,1,,,Skoksy,,,,,,,,,,,,,18 Motor Torpedo Boat,MAS (MTV.4)
+19350,,,,1,,,Nuoli,,,,,,,,,,,,,,
+19350,,,,1,,,Vinha,,,,,,,,,,,,,,
+19350,,,,1,,,Raju,,,,,,,,,,,,,,
+2,,,,12,,,,,,,,,,,,,,,,,Infantry
+180,,,,4,,,,,,,,,,,,,,,,,motorized infantry
+2057,,,,3,,,,,,,,,,,,,,,,,T-26 tank
+3138,,,,6,,,,,,,,,,,,,,,,,PAK 40 75mm
+4199,,,,5,,,,,,,,,,,,,,,,,M10/M1938 152mm
+4222,,,,3,,,,,,,,,,,,,,,,,Haubits M/40
+180,,,,8,,,,,,,,,,,,,,,,,Halftrack
+1042,,,,2,,,,,,,,,,,,,,,,,BA-64
+5044,,,,3,,,,,,,,,,,,,,,,,
+5025,,,,6,,,,,,,,,,,,,,,,,

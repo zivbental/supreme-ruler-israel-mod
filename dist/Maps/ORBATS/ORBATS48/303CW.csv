@@ -1,0 +1,65 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 303,// Ported from 303CW.csv
+9712,,,,0.5,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Firefly F. Mk.1
+10040,,,,1,,,,,,,,,,,,,,,,12 Bomber,Saab-17A
+10040,,,,1,,,,,,,,,,,,,,,,12 Bomber,Saab-17A
+10074,,,,1,,,,,,,,,,,,,,,,13 Reconnaissance,Saab-17BS
+10040,,,,1,,,,,,,,,,,,,,,,12 Bomber,Saab-17A
+9712,,,,0.5,,,,,,,,,,,,,,,,10 Ftr-Bomber,Firefly FR. Mk.1
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+1,1090,370,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,1090,370,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+7,1090,370,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+3,1090,370,,2,,,,,,,,,,,,,,,,0 Infantry,Light Infantry
+1005,1090,370,,1,,,,,,,,,,,,,,,,1 Recon,"Cavalry, Machine Gun"
+1064,1090,370,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-H. 4x4 Mk.1 A/C
+1022,1090,370,,1,,,,,,,,,,,,,,,,1 Recon,T17 Staghound I
+1005,1090,370,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry
+4026,1090,370,,1,,,,,,,,,,,,,,,,4 Artillery,70mm Arsenal
+4043,1090,370,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M1909 Mtn How
+4247,1090,370,,1,,,,,,,,,,,,,,,,4 Artillery,75mm Krupp T.R. 18 How
+5030,1090,370,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935
+5106,1090,370,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1
+6002,1090,370,,2,,,,,,,,,,,,,,,,6 Supply,1.5-t. 4x2 Fiat 618 Cargo
+6505,1090,370,,1,,,,,,,,,,,,,,,,6 Supply,2.5-ton 4x2 Fiat Spa.38R
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+6,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+4220,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm Krupp M.05
+4247,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm Krupp T.R. M.18 How
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-t. 6x6 Dodge T223 WC
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+4417,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo M.35
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1005,,,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry
+4263,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M13 Mtn How
+4417,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo M.35
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+4263,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M13 Mtn How
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-H. 4x4 Mk.1
+4089,,,,1,,,,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) Mk.II How"
+5030,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935
+1042,,,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-H. 4x4 Mk.2
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1005,,,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry
+4220,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm/L14 Krupp M.05 IG
+4263,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M13 Mtn How
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1005,,,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry
+4263,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M13 Mtn How
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1123,,,,1,,,,,,,,,,,,,,,,1Recon,Humber Mk. 4 4x4 A/C
+4263,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M13 Mtn How
+1042,,,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-H. 4x4 Mk.2
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-H. 4x4 Mk.1
+4247,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm Krupp T.R. M18 How
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer

@@ -1,0 +1,101 @@
+// SCENARIO DEFINITION - Israel 1948: Partition to Statehood
+// ifset key: 0x01: Load CVP; 0x02: Load Rest of Source; 0x03: Load all; 0x04: Load Cache
+
+#ifset 0x01
+#include "Israel1948.CVP", "MAPS\"
+#include "Israel1948.REGIONINCL", "MAPS\"
+#include "Theatres.csv", "MAPS\"
+#endifset
+
+#ifset 0x02
+#include "DEFAULT.UNIT", "MAPS\DATA\"
+#include "Israel1948.UNIT", "MAPS\DATA\"
+#include "DEFAULT.PPLX", "MAPS\DATA\"
+#include "Israel1948.PPLX", "MAPS\DATA\"
+#include "DEFAULT.TTRX", "MAPS\DATA\"
+#include "Israel1948.TTRX", "MAPS\DATA\"
+#include "DEFAULT.TERX", "MAPS\DATA\"
+#include "Israel1948.WMDATA", "MAPS\DATA\"
+#include "DEFAULT.PRF", "MAPS\DATA\"
+#include "DEFAULT.NEWSITEMS", "MAPS\DATA\"
+#include "AllSourceLoad.INI", "MAPS\DATA\"
+#endifset
+
+#ifset 0x02
+&&MAP
+mapfile "World2030"
+&&END
+
+#include "Israel1948.OOF", "MAPS\"
+#include "Israel1948.OOB", "MAPS\ORBATS\"
+#include "AllLoad.INI", "INI\"
+// Re-include Israel1948.NEWSITEMS after AllLoad.INI so AllLoad's DEFAULT.NEWSITEMS does not override custom events
+#include "Israel1948.NEWSITEMS", "MAPS\DATA\"
+#include "Israel1948.csv"
+#endifset
+
+#ifset 0x04
+&&SAV
+savfile "Israel1948"
+&&END
+#endifset
+
+#ifset 0x04
+// Reload custom news items after &&SAV + AllLoad.ini (NEWSITEMS are not stored inside .SAV)
+#include "Israel1948.NEWSITEMS", "MAPS\DATA\"
+#endifset
+
+#include "Israel1948_Regions.csv"
+#include "LocalText-Regions.csv", "", Y
+#include "Israel1948-Text.csv", "", Y
+
+&&GMC
+startymd:       1947, 11, 29
+defaultregion:  501
+scenarioid:     ISR48
+difficulty:     2, 2, 2
+resources:      2
+initialfunds:   1
+reservelimit:   
+aistance:       
+startyear:      
+techtreedefault: 0
+nocapitalmove:  0
+regionequip:    1
+limitdareffect: 0
+limitmareffect: 0
+wminvolve:      1
+wmduse:         1
+fastbuild:      0
+govchoice:      1
+grouployaltymerge: 0
+groupresearchmerge: 1
+relationseffect: 2
+limitinscenario: 1
+mapmusic:       
+mapgui:         0
+mapsplash:      948
+campaigngame:   0
+victoryhex:     , 
+victorytech:    0
+regionallies:   
+regionaxis:     
+fastfwddays:    0.000
+svictorycond:   
+gamelength:     
+missilenolimit: 1
+alliedvictory:  1
+restricttechtrade: 0
+approvaleff:    2
+wmdeff:         1
+debtfree:       0
+noloypenalty:   0
+gamespeed:      0
+nosphere:       0
+spherenn:       3
+balliedrepairunit: 1
+bgreyscalephoto: 1
+regioncolkeepmil: 1
+infectionlevel: 0
+bzombies:       0
+&&END

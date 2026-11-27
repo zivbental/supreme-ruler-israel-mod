@@ -1,0 +1,53 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2003,// Ported from 2003CW.csv
+2,,,,1,,,Infantry School Bn,,,,,,,,,,,,,0 Elite,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineering Bn,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Engineer,
+7,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Engineer,
+2,,,,3,,,11th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,12th Int Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,13th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,1st Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,6,,,Infantry Regt. (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,9th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,21st Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,1,,,2/21st Inf II,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,10th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,17th,17th Indep Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,3/7th,3 III/7th XX,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,18/7th,18 III/7th XX,,,,,,,,,,,,,0 Infantry,
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,22nd Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,2/22nd Inf II,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,23 Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,20th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,2/20th Inf II,,,,,,,,,,,,,0 Infantry,
+2,,,,2,,,15th Inf Regt (-) (III),,,,,,,,,,,,,0 Infantry,
+2,,,,1,,,1/15th Inf II,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,,KMA Cadet II,,,,,,,,,,,,,0 Infantry,
+1020,,,,3,,,Indep. Cavalry Regt (III),,,,,,,,,,,,,1 Recon,M20 APC
+1025,,,,1,,,1st Armored Recon Bn.,,,,,,,,,,,,,1 Recon,M-8 A/C
+4099,,,,1,,,2nd Instruction Arty Bn,,,,,,,,,,,,,4 Artillery,105-mm M3
+4099,,,,1,,,Howitzer Bn.,,,,,,,,,,,,,4 Artillery,105mm M3
+4099,,,,1,,,Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm M3
+4099,,,,1,,,Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm M3
+4099,,,,1,,,Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm M3 How
+4099,,,,1,,,Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm M3 How
+4099,,,,1,,,Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm M3 HOw
+4099,,,,1,,,Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm M3 How
+3105,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm AT
+3105,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1 AT
+3105,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,57mm M1 AT
+3105,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,57mm M1 AT
+3105,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,57mm M1 AT
+3105,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,57mm M1 AT
+3105,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,57mm M1 AT
+3105,,,,1,,,1st Instruction AT Bn,,,,,,,,,,,,,4 Anti-Tank,57mm M1 AT
+6101,,,,1,,,Supply Vehicle Bn.,,,,,,,,,,,,,6 Supply,

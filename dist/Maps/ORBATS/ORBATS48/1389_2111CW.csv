@@ -1,0 +1,20 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2111,// Ported from 1389_2111CW.csv
+2,1456,399,Kuala Lumpur,1,,,"2nd Bn., Coldsteream Guards",,,,,,,,,,,,,0 Infantry,Infantry
+2,1456,399,Kuala Lumpur,1,,,1st Bn. Suffolk Regiment,,,,,,,,,,,,,0 Infantry,Infantry
+2,1456,399,Kuala Lumpur,1,,,"2nd. Bn., Duke of Edinburgh Gurkha Rifles",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1456,399,Kluang,1,,,"1st. Bn., Devonshire REgiment",,,,,,,,,,,,,0 Infantry,Infantry
+6,1456,399,Kluang,1,,,"67th Field Engineer Squadron, RE",,,,,,,,,,,,,0 Infantry,Engineer
+2,1456,399,Kluang,1,,,"1st Bn., Princess Mary's Own Gurkha",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1456,399,Johore Bharu,1,,,"1st Bn., King Edwards Own Gurkha",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1456,399,Johore Bharu,1,,,"1st Bn.,Duke of Edinburgh Gurkha Rifles",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1456,399,Johore Bharu,1,,,"1st Bn., Seaforth Highlanders",,,,,,,,,,,,,0 Infantry,Infantry
+2,1456,399,Butterworth,1,,,"2nd. Bn., Scots Guards",,,,,,,,,,,,,0 Infantry,Infantry
+2,1456,399,Butterworth,1,,,"2nd.Bn., King Edwards Own Gurkha",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1456,399,Sungei Patani,1,,,"1st Bn., Queen Elizabeth's Own Gurkha",,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1456,399,Sungei Patani,1,,,"1st. Bn., The Green Howards",,,,,,,,,,,,,0 Infantry,Infantry
+2,1456,399,Penang,1,,,"1st Bn., King's Own Yorkshire Light Infantry",,,,,,,,,,,,,0 Infantry,Infantry
+2,,,Penang,1,,,"40 Commando, Royal Marines",,,,,,,,,,,,,0 Infantry,Marines
+10167,1456,399,Kuala Lumpur,1,,,No. 84 (Bombing) Squadron,,,,,,,,,,,,,10 Attack,Brigand B.2
+10167,1456,399,Butterworth,1,,,No. 45 (Bombing) Squadron,,,,,,,,,,,,,10 Attack,Brigand B.2
+14051,1456,399,Butterworth,1,,,No. 52 (Transport) Squadron,,,,,,,,,,,,,14 Transport,C-47B Dakota IV

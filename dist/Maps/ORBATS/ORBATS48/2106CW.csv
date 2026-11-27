@@ -1,0 +1,63 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2106,// Ported from 2106CW.csv
+9756,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+9756,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+13027,,,,0.5,,,,,,,,,,,,,,,,13 MPA,PBY-5A
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,,,,,,,,,,,,,,,C-47A/B Skytrain
+14051,,,,1,,,,,,,,,,,,,,,,,C-47A/B Skytrain
+14051,,,,1,,,,,,,,,,,,,,,,,C-47A/B Skytrain
+14051,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-46A Commando
+19350,,,,1,,,Cebu  (PS 28),,,,,,,,,,,,,18 Patrol Ship,PCE 185-ft
+19350,,,,1,,,Negros Occidental (PS 29),,,,,,,,,,,,,,
+19350,,,,1,,,Leyte  (PS 30),,,,,,,,,,,,,,
+19350,,,,1,,,Pangassinan  (PS 31),,,,,,,,,,,,,,
+19350,,,,1,,,Iloilo  (PS 32),,,,,,,,,,,,,,
+19350,,,,1,,,Miguel Malvar  (PS 19),,,,,,,,,,,,,,
+19350,,,,1,,,Sultan Kundarat   (PS 22),,,,,,,,,,,,,,
+19350,,,,1,,,Datu Marikudo   (PS 23),,,,,,,,,,,,,,
+20091,,,,1,,,Cutabato   (LST-75),,,,,,,,,,,,,20 Amphibious,LST-1
+20091,,,,1,,,Pampanga  (LST-842),,,,,,,,,,,,,,
+20091,,,,1,,,Bulacan  (LST-843),,,,,,,,,,,,,,
+20091,,,,1,,,Albay  (LST 865),,,,,,,,,,,,,,
+20091,,,,1,,,Misamis Oriental  (LST-875),,,,,,,,,,,,,,
+26,1571,338,,2,A,,,,,,,,,,,,,,,0 Infantry,Engineer
+26,1596,359,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+26,1600,379,,2,A,,,,,,,,,,,,,,,0 Infantry,Engineer
+2,1571,338,,3.5,A,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1570,332,,4,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1589,349,,2,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1572,335,,1,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1588,354,,0.5,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1582,361,,1,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1584,362,,1,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1590,363,,0.5,A,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1590,367,,0.5,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1596,359,,3,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1600,379,,4,A,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1579,379,,2,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+2,1558,367,,1,,,,,,,,,,,,,,,,0 Infantry,Light Infantry (Jeep) Bn.
+1020,1571,338,,2,A,,,,,,,,,,,,,,,0 Infantry,M3 HT Armored Infantry Bn.
+1020,1600,379,,1,A,,,,,,,,,,,,,,,0 Infantry,M3 HT Armored Infantry Bn.
+2,1558,367,,1,,,,,,,,,,,,,,,,0 Infantry,Marine's
+2,1569,341,,1,,,,,,,,,,,,,,,,0 Infantry,Marines
+2,1600,379,,2,A,,,,,,,,,,,,,,,0 Infantry,Marines
+8,1570,332,,1,,,,,,,,,,,,,,,,0 Infantry,Paratroop Infantry Bn.
+1025,1571,338,,1,A,,,,,,,,,,,,,,,1 Recon,M8 Armored Recon Bn.
+1025,1600,379,,1,A,,,,,,,,,,,,,,,1 Recon,M8 Armored Recon Bn.
+2122,1571,338,,1,A,,,,,,,,,,,,,,,2 Light Tank,M3 Stuart Lt. Tank Bn.
+3035,1600,379,,1,A,,,,,,,,,,,,,,,3 Anti-Tank,37mm M6 AT
+3035,1571,338,,2,A,,,,,,,,,,,,,,,3 Anti-Tank,M6 37mm AT Bn.
+4082,1570,332,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 towed How
+4086,1600,379,,1,A,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 towed How.
+4084,1570,332,,2,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How (Mule)
+4084,1572,335,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How (Mule)
+4084,1569,341,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Mule)
+4084,1584,362,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Mule)
+4084,1579,379,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Mule)
+4084,1571,338,,2,A,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How (Multe)
+4086,1571,338,,1,A,,,,,,,,,,,,,,,4 Infantry,105mm M2A1 towed How
+5106,1571,338,,2,A,,,,,,,,,,,,,,,5 Anti-Air,40mm/60 Bofors Mk.1 AA
+5100,1571,338,,1,A,,,,,,,,,,,,,,,5 Anti-Air,M15 37/12.7mm SPAAG
+6002,1600,379,,1,A,,,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 M34 Truck
+6002,1571,338,,2,A,,,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 M34 Truck

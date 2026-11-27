@@ -1,0 +1,142 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1697,// Ported from 1604CW.csv
+9781,,,,1,,,No. 327 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteror F.Mk.4
+9781,,,,1,,,No. 322 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,No. 323 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F.Mk.4
+9977,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF Mk. IX (LF.9)
+12127,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-25D Mitchell
+12127,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+14055,,,,1,,,,,,,,,,,,,,,,14 Transport,C-54A Skymaster
+9756,1639,428,,1,,,No. 121 Squadron,,,,,,,,,,,,,10 Ftr-Bmber,P-51D Mustang
+9756,1639,428,,1,,,No. 122 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+9962,1639,428,,0.5,,,No. 120 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-40N Warhawk
+9962,1639,428,,0.5,,,,,,,,,,,,,,,,,P-40N Warhawk
+12127,1639,428,,0.5,,,No. 18 Squadron,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+12127,1639,428,,0.5,,,,,,,,,,,,,,,,,
+12127,1639,428,,1,,,No. 16 Squadron,,,,,,,,,,,,,12 Bomber,B-25D Mitchell
+13027,1672,454,,1,,,RNNAS Patrol Sdn.,,,,,,,,,,,,,13 MPA,PBY-5 Catalina
+13027,1672,454,,0.5,,,RNNAS Patrol - Flt A,,,,,,,,,,,,,,PBY-5 Catalina
+13027,1672,454,,0.5,,,RNNAS Patrol Flt B,,,,,,,,,,,,,,PBY-5 Catalina
+13021,1672,454,,1,,,No. 17 (AOP) Squadron,,,,,,,,,,,,,13 Recon,L-4J Piper Cub
+2,1672,454,,1,,,,,,,,,,,,,,,,,L-4
+2,1672,454,,1,,,,,,,,,,,,,,,,,L-4
+2,1672,454,,1,,,,,,,,,,,,,,,,,L-4
+2,1672,454,,1,,,,,,,,,,,,,,,,,L-4
+14051,1672,454,,1,,,No. 19 Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,1672,454,,1,,,No. 20 Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,1672,454,,1,,,8 Squadron  (MLD),,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+9977,1672,454,,1,,,322 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F.Mk.IX  (F. Mk.9)
+13021,,,,1,,,6 ARVA,,,,,,,,,,,,,13 Recon,Auster III
+13021,1672,454,,0.5,,,6 ARVA Flt A,,,,,,,,,,,,,,Auster III
+13021,1672,454,,0.5,,,6 ARVA Flt B,,,,,,,,,,,,,,Auster III
+9051,,,,1,,,RNNAS NF Flight,,,,,,,,,,,,,9 Ftr-Night,Firefly NF Mk.5
+9051,,,,2,,,No. 861 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. MK.4
+9712,,,,1,,,No. 860 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Firefly F. Mk.1
+10103,,,,0.5,,,RNNAS Fury Flt,,,,,,,,,,,,,9 Ftr-Interceptor,Sea Fury F. Mk. 10 (Mk.50)
+13027,,,,1,,,No. 333 Squadron,,,,,,,,,,,,,13 MPA,PBY-5 Catalina
+13382,,,,1,,,No. 331 Squadron,,,,,,,,,,,,,13 MPA,PBY-4B  (PB2B-1/2)
+13382,,,,1,,,No. 332 Squadron,,,,,,,,,,,,,13 MPA,PBY-4B (PB2B-1/2)
+13382,,,,2,,,No. 321 Squadron - Liberator Flt,,,,,,,,,,,,,13 MPA,PB4Y-1 Liberator (GR.VI)
+15127,,,,1,,,Tijgerhaai   (O-28),,,,,,,,,,,,,15 Submarines,British T (Group 3)
+15127,,,,1,,,Zwaardvis  (O-29),,,,,,,,,,,,,15 Submarines,
+15127,,,,1,,,Zeehond  (O-31),,,,,,,,,,,,,15 Submarines,
+15127,,,,1,,,Dolfijn  (O-30),,,,,,,,,,,,,15 Submarines,
+15137,,,,1,,,O-21,,,,,,,,,,,,,15 Submarines,O-21
+15137,,,,1,,,O-23,,,,,,,,,,,,,15 Submarines,
+15137,,,,1,,,O-24,,,,,,,,,,,,,15 Submarines,
+15137,,,,1,,,O-27,,,,,,,,,,,,,15 Submarines,
+16030,,,,1,,,Karel Doorman  (R 81),,,,,,,,,,,,,16 Carriers,Colossus
+17120,,,,1,,,Van Galen  (J-3),,,,,,,,,,,,,17 Destroyer,"British ""L/N"" class"
+17120,,,,1,,,Tjerk Hiddes  (J-5),,,,,,,,,,,,,17 Destroyer,
+17122,,,,1,,,Evertsen  (J-2),,,,,,,,,,,,,17 Destroyer,S/Savage
+17122,,,,1,,,Kortenaer  (J-6),,,,,,,,,,,,,17 Destroyer,
+17122,,,,1,,,Piet Hein  (J-4),,,,,,,,,,,,,17 Destroyer,
+17123,,,,1,,,Banckert  (J-1),,,,,,,,,,,,,17 Destroyer,Q/Quilliam
+17713,,,,1,,,Tromp,,,,,,,,,,,,,17 Destroyer,Tromp
+17713,,,,1,,,Jacob van Heemskerck,,,,,,,,,,,,,17 Destroyer,
+18045,,,,1,,,Ceram,,,,,,,,,,,,,18 Corvette,Bathurst
+18045,,,,1,,,Batjan,,,,,,,,,,,,,18 Corvette,
+18045,,,,1,,,Boeroe,,,,,,,,,,,,,18 Corvette,
+18045,,,,1,,,Ternate,,,,,,,,,,,,,18 Corvette,
+18045,,,,1,,,Banda,,,,,,,,,,,,,18 Corvette,
+18045,,,,1,,,Tidore,,,,,,,,,,,,,18 Corvette,
+18045,,,,1,,,Ambon,,,,,,,,,,,,,18 Corvette,
+18045,,,,1,,,Morotai,,,,,,,,,,,,,18 Corvette,
+18060,,,,1,,,Johan Maurits  (PF-1),,,,,,,,,,,,,18 Frigate,River
+19103,,,,1,,,RP 101,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 102,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 103,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 104,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 105,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 106,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 107,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 108,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 109,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 110,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 111,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,RP 112,,,,,,,,,,,,,19 Patrol Craft,HDML
+20303,,,,10,,,LT 1 - 10,,,,,,,,,,,,,20 Amphibious,LCT
+20090,,,,6,,,LT 101 - 106,,,,,,,,,,,,,20 Amphibious,LCT
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1122,,,,1,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,Daimler Light A/C
+1123,,,,1,,,Scout Car Bn.,,,,,,,,,,,,,1 Recon,Humber Mk.IV A/C
+3119,,,,1,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT gun towed
+4434,,,,3,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II field gun
+4043,,,,1,,,Support Weapons Bn.,,,,,,,,,,,,,4 Artillery,"4.2"" Chemical Mortar"
+5105,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+2136,,,,3,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75mm)HVSS Sherman
+180,,,,1,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+6002,,,,1,,,Half-Track Support Bn.,,,,,,,,,,,,,6 Supply,"M3 Half-Track, Personnel"
+180,,,,3,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+2159,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,Churchill AVRE
+1123,,,,0.5,,,Reconnaissance Troop,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+4073,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,"114mm (4.5"") Mk. 2 How"
+4012,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm M2A1
+5045,,,,2,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 AA towed
+5106,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+1,,,,3,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+2,,,,21,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1122,,,,1,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,Daimler Light A/C
+1123,,,,1,,,Scout Car Bn.,,,,,,,,,,,,,1 Recon,Humber Mk.IV A/C
+3119,,,,1,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT gun towed
+4434,,,,3,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II field gun
+4043,,,,1,,,Support Weapons Bn.,,,,,,,,,,,,,4 Artillery,"4.2"" Chemical Mortar"
+5105,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+2,,,,21,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1122,,,,1,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,Daimler Light A/C
+1123,,,,1,,,Scout Car Bn.,,,,,,,,,,,,,1 Recon,Humber Mk.IV A/C
+3119,,,,1,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT gun towed
+4434,,,,3,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. II field gun
+4043,,,,1,,,Support Weapons Bn.,,,,,,,,,,,,,4 Artillery,"4.2"" Chemical Mortar"
+5105,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+2,,,,2,,,Marines,,,,,,,,,,,,,0 Infantry,Marines
+4084,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How towed
+6467,,,,2,,,Transportation Bn.,,,,,,,,,,,,,6 Supply,3-ton 4x2 Bedford OYD Supply
+5045,,,,1,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 AA towed
+5031,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.1 AA towed
+5106,,,,4,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+2,,,,2,,,Independent Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Leg)
+7,,,,2,,,Independent Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+6467,,,,3,,,Transportation Bn.,,,,,,,,,,,,,6 Supply,3-ton 4x2 Bedford OYD Supply Truck
+2138,,,,1,,,Armored Recon Bn.,,,,,,,,,,,,,2 Tank,Cromwell IV
+1123,,,,0.5,,,Armored Recon Bn.,,,,,,,,,,,,,1 Recon,Humber IV A/C
+5045,,,,3,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 AA towed
+5106,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+7,,,,1,,,Independent Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+4152,,,,1,,,Independent Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 Gun Motor Carriage
+2,,,,2,,,Independent Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Leg)
+1,,,,3,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+25,,,,9,,,Bren Carrier Bn.,,,,,,,,,,,,,0 Infantry,Bren Carriers
+1122,,,,1,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,Daimler Light A/C
+1022,,,,1,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,T17 Staghound I A/C
+3045,,,,1,,,Tank Destroyer Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 (76mm) Achilles
+4158,,,,2,,,Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Sexton SPH
+5285,,,,2,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm M15A1 SPAAG
+2138,,,,1,,,Armored Recon Bn.,,,,,,,,,,,,,2 Tank,Cromwell IV
+1022,,,,0.5,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,T17 Staghound I A/C
+4152,,,,2,,,Independent Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 Gun Motor Carriage
+5044,,,,2,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm M1/M1A1 AA towed
+5045,,,,1,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 AA towed
+5031,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.1 AA towed
+5106,,,,4,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+6002,,,,3,,,Transportation Bn.,,,,,,,,,,,,,6 Supply,2.5-ton 6x6 M34 Cargo Truck

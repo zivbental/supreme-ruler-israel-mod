@@ -1,0 +1,52 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2601,// Ported from 2601CW.csv
+11016,,,,1,,,201 Escadron,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 (-40)
+10218,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-26B Invader
+10649,,,,1.25,,,,,,,,,,,,,,,,12 Bomber,A-24B Dauntless
+13027,,,,0.5,,,,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+13195,,,,0.5,,,,,,,,,,,,,,,,13 Recon,Vought OS2U-3 Kingfisher
+14119,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-60 Lodestar
+14051,,,,2,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+17136,,,,1,,,Golfo de California,,,,,,,,,,,,,18 Frigate,Tacoma Class
+2,,,,1,,,Rio Papaloapan,,,,,,,,,,,,,,
+2,,,,1,,,Golfo de Tehuantepec,,,,,,,,,,,,,,
+2,,,,1,,,Rio Usumacinta,,,,,,,,,,,,,,
+18047,,,,1,,,Guanajuato,,,,,,,,,,,,,18 Corvette,Guanajuato
+18047,,,,1,,,Potosi,,,,,,,,,,,,,,
+18047,,,,1,,,Queretaro,,,,,,,,,,,,,,
+19350,,,,1,,,Blas Godinez,,,,,,,,,,,,,18 Corvette,Admirable
+19350,,,,1,,,David Porter,,,,,,,,,,,,,,
+19350,,,,1,,,Pedro Sainz de Baranda,,,,,,,,,,,,,,
+19350,,,,1,,,Tomas Marin,,,,,,,,,,,,,,
+19350,,,,1,,,Virgilio Uribe,,,,,,,,,,,,,,
+19350,,,,1,,,G.20,,,,,,,,,,,,,19 Patrol Craft,G.20 PC
+19350,,,,1,,,G. 21,,,,,,,,,,,,,,
+19350,,,,1,,,G.22,,,,,,,,,,,,,,
+19350,,,,1,,,G.23,,,,,,,,,,,,,,
+19350,,,,1,,,G.25,,,,,,,,,,,,,,
+19350,,,,1,,,G.26,,,,,,,,,,,,,,
+19350,,,,1,,,G.27,,,,,,,,,,,,,,
+19350,,,,1,,,G.28,,,,,,,,,,,,,,
+19350,,,,1,,,G.29,,,,,,,,,,,,,,
+20300,,,,1,,,Veracruz-Cayo Mambi,,,,,,,,,,,,,20 Transport,Veracruz-C.M.
+20300,,,,1,,,Emancipacion,,,,,,,,,,,,,20 Transport,Lake
+20300,,,,1,,,Orizaba,,,,,,,,,,,,,20 Transport,Rover
+20300,,,,1,,,Progreso,,,,,,,,,,,,,20 Transport,Progreso
+180,,,,2,,,,,,,,,,,,,,,,0 Infantry,M3 HT Armored Infantry Bn.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+8,,,,2,,,,,,,,,,,,,,,,0 Infantry,Paratroop Infantry Bn.
+7,,,,12,,,,,,,,,,,,,,,,0 Infantry,Engineer
+1025,,,,3,,,,,,,,,,,,,,,,1 Recon,M8 Armored Recon Bn.
+1020,,,,4,,,,,,,,,,,,,,,,1 Recon,M2 Scout Car Bn.
+2124,,,,1,,,,,,,,,,,,,,,,2 Tank,M4A3(W) Sherman
+2106,,,,2,,,,,,,,,,,,,,,,2 Tank,M4/M4A1 Sherman
+2122,,,,3,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+3035,,,,2,,,,,,,,,,,,,,,,3 Anti-Tank,M6 37mm AT
+4156,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M7 Priest SPH
+4086,,,,2,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 How.
+4084,,,,4,,,,,,,,,,,,,,,,4 Artillery,75-mm M1A1 Mtn How (Mule)
+4042,,,,4,,,,,,,,,,,,,,,,4 Artillery,75mm mle 1897/33
+5285,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,M15/A1 37.12.7mm SPAAG
+5106,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA
+5030,,,,4,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod. 1935 AA
+6002,,,,4,,,,,,,,,,,,,,,,6 Supply,1.5-ton Dodge T223-WC62 PM

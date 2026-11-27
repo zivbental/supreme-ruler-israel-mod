@@ -1,0 +1,240 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1799,// Ported from 1789CW.csv
+15110,,,,1,,,C.1,,,,,,,,,,,,,15 Submarine,Holland
+15110,,,,1,,,C.2,,,,,,,,,,,,,15 Submarine,Holland
+15146,,,,1,,,G.7,,,,,,,,,,,,,15 Submarine,Type VIIC
+15194,,,,1,,,General Mola   (C.5),,,,,,,,,,,,,15 Submarine,General
+15194,,,,1,,,General Sanjurjo  (C.3),,,,,,,,,,,,,15 Submarine,General
+17054,,,,1,,,Churruca  (D-33),,,,,,,,,,,,,17 Destroyer,Churruca  (1st Group)
+17054,,,,1,,,Sanchez Barcaiztegui  (D-11,,,,,,,,,,,,,17 Destroyer,Churruca  (1st Group)
+17054,,,,1,,,Jose Luis Diez  (D-12),,,,,,,,,,,,,17 Destroyer,Churruca  (1st Group)
+17054,,,,1,,,Lepanto  (D-32),,,,,,,,,,,,,17 Destroyer,Churruca  (1st Group)
+17054,,,,1,,,Alcala Galiano,,,,,,,,,,,,,17 Destroyer,Churruca  (1st Group)
+17054,,,,1,,,Almirante Valdes  (D-42),,,,,,,,,,,,,17 Destroyer,Churruca  (1st Group)
+17054,,,,1,,,Almirante Antequera  (D-13),,,,,,,,,,,,,17 Destroyer,Churruca (2nd Group)
+17054,,,,1,,,Almirante Miranda  (D-31),,,,,,,,,,,,,17 Destroyer,Churruca (2nd Group)
+17054,,,,1,,,Gravina  (D-22),,,,,,,,,,,,,17 Destroyer,Churruca (2nd Group)
+17054,,,,1,,,Escano  (D-24),,,,,,,,,,,,,17 Destroyer,Churruca (2nd Group)
+17054,,,,1,,,Ulloa  (D-43),,,,,,,,,,,,,17 Destroyer,Churruca (2nd Group)
+17054,,,,1,,,Jorge Juan  (D-14),,,,,,,,,,,,,17 Destroyer,Churruca (2nd Group)
+17054,,,,1,,,Ciscar  (D-41),,,,,,,,,,,,,17 Destroyer,Churruca (2nd Group)
+17136,,,,1,,,Mendez Numez  (C 01),,,,,,,,,,,,,17 Cruiser (CLAA),Mendez Numez CLAA
+17136,,,,1,,,Alava  (D-23),,,,,,,,,,,,,17 Destroyer,Alava
+17136,,,,1,,,Liniers  (D-21),,,,,,,,,,,,,17 Destroyer,Alava
+17672,,,,1,,,Galicia  (C 11),,,,,,,,,,,,,17 Cruiser,Alfonso
+17672,,,,1,,,Almirante Cervera  (C 12),,,,,,,,,,,,,17 Cruiser,Alfonso
+17672,,,,1,,,Miguel Cervantes  (C 13),,,,,,,,,,,,,17 Cruiser,Alfonso
+17680,,,,1,,,Canarias   (C 21),,,,,,,,,,,,,17 Cruiser,Canarias
+19350,,,,1,,,MTB LT-12,,,,,,,,,,,,,19 MTB,S-38 [check class type]
+19350,,,,1,,,MTB LT-13,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-14,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-15,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-16,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-17,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-21,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-22,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-23,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-24,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-25,,,,,,,,,,,,,,
+19350,,,,1,,,MTB LT-26,,,,,,,,,,,,,,
+9198,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G
+9973,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109F
+9977,,,,0,,,,,,,,,,,,,,,,9 Ftr-Intereptor,HIspano HA-1109K1L
+12190,,,,1,,,,,,,,,,,,,,,,12 Bomber,CASA.2111H-16
+12190,,,,1,,,,,,,,,,,,,,,,12 Bomber,CASA.2111H-16
+12190,,,,1,,,,,,,,,,,,,,,,12 Bomber,CASA.2111H-16
+12190,,,,1,,,,,,,,,,,,,,,,12 Bomber,CASA.2111H-16
+12190,,,,1,,,,,,,,,,,,,,,,12 Bomber,CASA.2111H-16
+12190,,,,1,,,,,,,,,,,,,,,,12 Bomber,CASA.2111H-16
+180,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+3,,,,9,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2064,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-5 M.1933
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4043,,,,0.5,,,Artillery(Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,Sd.Kfz 165 105mm L.F.18/1
+4071,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm L.Feldhaubitze 18M
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-t. 4x2 Fiat 618 Mil Col Trucks
+180,,,,18,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2064,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-5 M.1933
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4039,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,85mm M.27 Schneider field gun
+4071,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm L.Feldhaubitze 18M
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-t. 4x2 Fiat 618 Mil Col Trucks
+2,,,,18,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2064,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-5 M.1933
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M.1938 Mtn Gun towed
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6002,,,,1,,,Prime Mover Bn.,,,,,,,,,,,,,6 Support,7-ton 6x6 KrAZ-214 Prime Mover
+6505,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,2.5-t. 4x2 Fiat Spa 38R Autocarro
+1,,,,2,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+2,,,,3,,,Indep. Mountain Infantry,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2092,,,,1,,,Indep. Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Panzer IV F1 / Sd.Kfz.161
+5045,,,,2,,,Indep. Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36 AA towed
+6537,,,,1,,,Heavy Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,7-ton 6x6 KrAz-214 Heavy Trucks
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+3,,,,9,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1066,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Autoblinda 40 4x4 A/C
+2048,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-7 Light Tank
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4043,,,,0.5,,,Artillery(Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,Sd.Kfz 165 105mm L.F.18/1
+4071,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm L.Feldhaubitze 18M
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA Supply
+2,,,,18,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2064,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-5 M.1933
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+1,,,,2,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+2,,,,2,,,Naval Infantry Bn.,,,,,,,,,,,,,0 Infantry,Naval Infantry
+1066,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Autoblinda 40 4x4 A/C
+2106,,,,1,,,Amphibious Tank Bn.,,,,,,,,,,,,,2 Tank,PT-1A (BT-5) Amphibious Tank
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,10.5cm L-Feldh. 18/1/Sd.Kfz 165
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn. Gun
+5063,,,,1,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm Schneider mle 39 AA towed
+5029,,,,2,,,Antiaircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/65 M.35 AA towed
+6505,,,,2,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,2.5t.4x2 Fiat Spa 38R Autocarro
+2,,,,9,,,Infantry (Mountain) Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2053,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,FT-17 Light tank
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,0.5,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn Gun
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+1,,,,2,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+2,,,,3,,,Indep. Mountain Infantry,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+1061,,,,2,,,Indep. Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-30 6x4 Armored Car
+5060,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider M.17/32 AA
+5061,,,,2,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider modele 36 AA
+5062,,,,3,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+6537,,,,1,,,Support-Transport Bn.,,,,,,,,,,,,,6 Support,STZ-5 M.1938 Military Tractor P.M.
+2,,,,18,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2048,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-7 Light Tank
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4071,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,10.5cm L-Feldhaubitze 18M
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+2,,,,18,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+2114,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Panzer IIB / Sd.Kfz. 141/2
+2048,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-7 Light Tank
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4071,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,10.5cm L-Feldhaubitze 18M
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+2,,,,3,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Leg)
+2,,,,1,,,Foreign Legion Bn.,,,,,,,,,,,,,0 Infantry,Foreign Legion
+2,,,,1,,,Naval Infantry Bn.,,,,,,,,,,,,,0 Infantry,Naval Infantry
+1,,,,2,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+4248,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L14 M.05 Infantry Gun
+5045,,,,0.5,,,Antiaircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36
+5029,,,,1,,,Antiaircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA towed
+6536,,,,0.5,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA Trucks
+2,,,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry (Leg)
+2,,,,1,,,Foreign Legion Bn.,,,,,,,,,,,,,0 Infantry,Foreign Legion
+2,,,,2,,,Naval Infantry Bn.,,,,,,,,,,,,,0 Infantry,Naval Infantry
+1,,,,2,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+4248,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L14 M.05 Infantry Gun
+5045,,,,0.5,,,Antiaircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36
+5029,,,,1,,,Antiaircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA towed
+6536,,,,0.5,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA Trucks
+2,,,,18,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2064,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-5 M.1933
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+2,,,,3,,,Indep. Mountain Infantry,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+1,,,,4,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+5060,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider M.17/32 AA
+5045,,,,2,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36 AA towed
+5062,,,,3,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+6537,,,,1,,,Support-Prime Mover Bn.,,,,,,,,,,,,,6 Support,STZ-5 M.1938 Military Tractor P.M.
+6536,,,,2,,,Supply Bn.,,,,,,,,,,,,,6 Support,1.5-t. 6x4 GAZ-AAA Supply Trucks
+2,,,,18,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1051,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-6 4x6 A/C
+2048,,,,1,,,Tank Bn. (Light),,,,,,,,,,,,,2 Tank,BT-7 Light Tank
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+2,,,,3,,,Naval Infantry Bn.,,,,,,,,,,,,,0 Infantry,Naval Infantry
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,10.5cm L-Feldh. 18/1/Sd.Kfz 165
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn. Gun
+5063,,,,1,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm Schneider mle 39 AA towed
+5029,,,,2,,,Antiaircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/65 M.35 AA towed
+6505,,,,2,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,2.5t.4x2 Fiat Spa 38R Autocarro
+2,,,,9,,,Infantry (Mountain) Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1059,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-20M A/C
+2064,,,,1,,,Tank (Light) Bn.,,,,,,,,,,,,,2 Tank,BT-7 Light Tank
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,0.5,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn Gun
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+2,,,,9,,,Infantry (Mountain) Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motirized Engineer
+1066,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Autoblinda 40 4x4 A/C
+2064,,,,1,,,Tank (Light) Bn.,,,,,,,,,,,,,2 Tank,BT-5 Light Tank
+4068,,,,0.5,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,120mm M.1938 (HM-38) Mortar
+4205,,,,0.5,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 M.1932 How towed
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn Gun
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+5029,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Breda 20/L65 M.35 AA
+6536,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA trucks
+2,,,,3,,,Indep. Mountain Infantry,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+1,,,,4,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+1051,,,,2,,,Indep. Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,BA-6 4x4 A/C
+4043,,,,2,,,Indep. Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn Gun towed
+4215,,,,1,,,Indep Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,152mm/L29 ML-20 M.1937 How
+5034,,,,1,,,Indep. Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36 AA towed
+5060,,,,2,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider M.17/34 AA towed
+2,846,211,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,846,211,,1,,,Infantry (Mountain) Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+1,846,211,,2,,,Indep. Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+4031,846,211,,1,,,Indep. Fortress Artillery Bn.,,,,,,,,,,,,,4 Artillery,"6"" (152mm) M1917 Upgrade"
+4043,846,211,,2,,,Indep. Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn. Gun
+5060,846,211,,2,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider M.17/34 AA towed
+5062,846,211,,3,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+2,743,273,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+4071,743,273,,1,,,Indep. Field Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm L-Feldhaubitze 18M
+4043,743,273,,1,,,Indep. Field Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm/L18 Ansaldo Mtn. Gun
+5060,743,273,,1,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider M.17/34 AA towed
+5062,743,273,,2,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+2,748,276,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+4071,748,276,,1,,,Indep. Field Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm L-Feldhaubitze 18M
+5060,748,276,,1,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Schneider M.17/34 AA towed
+5029,748,276,,1,,,Indep. Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm/L65 Breda M.35 AA towed

@@ -1,0 +1,6 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2606,// Ported from 2606CW.csv
+1,,,,6,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1005,,,,1,,,Cavalry (Recon) Bn.,,,,,,,,,,,,,1 Recon,Cavalry
+1020,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M2A1 White Scout Car
+4084,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How towed

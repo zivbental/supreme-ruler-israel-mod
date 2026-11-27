@@ -1,0 +1,25 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2309,// Ported from 2309CW.csv
+9713,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,F6F-3 Hellcat
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+2,,,,4,,,,,,,,,,,,,,,,0 Infantry,Infantry
+23,,,,2,,,,,,,,,,,,,,,,0 Infantry,Engineer
+1021,,,,1,,,,,,,,,,,,,,,,1 Recon,M6 Staghound II 6x6 A/C
+2106,,,,1,,,,,,,,,,,,,,,,2 Tank,M4/M4A1 Sherman
+4043,,,,2,,,,,,,,,,,,,,,,4 Artillery,75mm M.37 Ansaldo field gun
+4041,,,,2,,,,,,,,,,,,,,,,4 Artillery,Schneider 105mm M1927
+4050,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm mle 97/33
+5027,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkill M38/39 AA
+6505,,,,2,,,,,,,,,,,,,,,,6 Supply,2.5-ton Fiat Spa.38R Cargo
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+6,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+23,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+1021,,,,1,,,,,,,,,,,,,,,,1 Recon,M6 Staghound II 6x6 A/C
+1020,,,,1,,,,,,,,,,,,,,,,1 Recon,M2 HT Scout Car
+4041,,,,1,,,,,,,,,,,,,,,,4 Artillery,Schneider 85mm M27 How
+4043,,,,1,,,,,,,,,,,,,,,,4 Artillery,Schneider 85mm M27 field gun
+5027,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss M38/39
+6002,,,,2,,,,,,,,,,,,,,,,6 Supply,1.5-ton 4x2 Fiat 618 Mil.Col CGO
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Naval Infantry
+4042,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M1897A2/A4 mod.
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62

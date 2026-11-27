@@ -1,0 +1,146 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2002,// Ported from 2002CW.csv
+9693,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-7B/M-105PF
+9693,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-7B/M-105PF
+9693,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-7B/M-105PF
+9683,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Yak-1b (M-105PF)
+9683,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-1/M-105PF
+9683,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-1/M-105PF
+10071,,,,1,,,,,,,,,,,,,,,,12 Bomber,IL-10
+10071,,,,1,,,,,,,,,,,,,,,,12 Bomber,IL-10
+10071,,,,1,,,,,,,,,,,,,,,,12 Bomber,IL-10
+10071,,,,0.5,,,,,,,,,,,,,,,,12 Bomber,IL-10
+10774,,,,1,,,,,,,,,,,,,,,,12 Bomber,Tu-2S
+10774,,,,1,,,,,,,,,,,,,,,,12 Bomber,Tu-2S
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,Li-2  (Skytrain)
+14061,,,,1,,,,,,,,,,,,,,,,14 Transport,Yak-16
+19350,,,,5,,,1st MTB Sdn,,,,,,,,,,,,,19 Patrol Craft,G-5 Series 10
+19350,,,,5,,,2nd MTB Sdn,,,,,,,,,,,,,19 Patrol Craft,G-5 Series 10
+19350,,,,1,,,3rd MTB Sdn,,,,,,,,,,,,,19 Patrol Craft,Sh-4
+19350,,,,1,,,4th MTB Sdn,,,,,,,,,,,,,19 Patrol Craft,Sh-4
+19350,,,,1,,,11th Patrol Craft Sdn,,,,,,,,,,,,,19 Patrol Craft,MO type
+19350,,,,1,,,12th Patrol Craft Sdn,,,,,,,,,,,,,19 Patrol Craft,MO type
+6,,,,1,,,1/576th Eng Bn (II),,,,,,,,,,,,,0 Engineer,
+6,,,,1,,,2/576th Eng (Ferry) Bn (II),,,,,,,,,,,,,0 Engineer,
+6,,,,1,,,3/576th Eng (Ferry) Bn (II),,,,,,,,,,,,,0 Engineer,
+2,,,,3,,,1st Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,2nd Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,3rd Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,7th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,8th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,9th Inf REgt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,5th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,16th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,18th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,14th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,13th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,16th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,27th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,29th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,4th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,6th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,17th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,10th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,11th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,12th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,30th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,31st Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,32nd Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,19th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,21st Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,23rd Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,48th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,49th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,50th Inf Regt (III),,,,,,,,,,,,,0 Infantry,
+1,,,,1,,,1/956th Naval Inf Bn.,,,,,,,,,,,,,0 Elite,
+1,,,,1,,,II/956th Naval Inf Bn.,,,,,,,,,,,,,0 Elite,
+1,,,,1,,,III/956th Naval Inf. Bn.,,,,,,,,,,,,,0 Elite,
+1,,,,1,,,IV/956th Naval Inf. Bn.,,,,,,,,,,,,,0 Elite,
+1,,,,1,,,V/956th Naval Inf. Bn.,,,,,,,,,,,,,0 Elite,
+1,,,,1,,,Hoeryang Cadre II,,,,,,,,,,,,,0 Elite,
+2,,,,1,,,Ch'ongjin Naval Garrison II,,,,,,,,,,,,,0 Naval Infantry,
+2,,,,1,,,Wonson Naval Garrison II,,,,,,,,,,,,,0 Naval Infantry,
+2,,,,1,,,Chinnampo Naval Garrison II,,,,,,,,,,,,,0 Naval Infantry,
+2,,,,1,,549th,Indep. Naval Detachment,,,,,,,,,,,,,0 Naval Infantry,
+2,,,,1,,,1/945th Naval Inf. Bn.,,,,,,,,,,,,,0 Naval Infantry,
+2,,,,1,,,II/945th Naval Inf. Bn.,,,,,,,,,,,,,0 Naval Infantry,
+2,,,,1,,,III/945th Naval Inf. Bn.,,,,,,,,,,,,,0 Naval Infantry,
+1019,,,,3,,12th,Motorcycle Recon III,,,,,,,,,,,,,1 Recon,
+2143,,,,1,,,Independent Tank II (-),,,,,,,,,,,,,2 Tank,T-34 Model 1943
+2143,,,,1,,,Independent Tank II (-),,,,,,,,,,,,,2 Tank,T-34 Model 1943
+2143,,,,1,,,107th  Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,1,,,109th Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,1,,,203rd Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,1,,,206th Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,1,,,207th Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,1,,,208th Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,1,,,303rd Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,1,,,603rd Arm II,,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+2143,,,,2,,,Independent Tank II (-),,,,,,,,,,,,,2 Tank,T-34-85 Model 1944
+3053,,,,1,,,Infantry Support Bn.,,,,,,,,,,,,,4 Artillery,SU-76 SPG
+3053,,,,1,,,Infantry Support Bn.,,,,,,,,,,,,,4 Artillery,SU-76 SPG
+3053,,,,1,,,Infantry Support Bn.,,,,,,,,,,,,,4 Artillery,SU-76 SPG
+3053,,,,1,,,Infantry Support Bn.,,,,,,,,,,,,,4 Artillery,SU-76 SPG
+3053,,,,1,,,Infantry Support Bn.,,,,,,,,,,,,,4 Artillery,SU-76 SPG
+3053,,,,1,,,308th SP Gun Battalion,,,,,,,,,,,,,4 Artillery,SU-76 SPG
+3053,,,,1,,,Guards Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,SU-85
+3112,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,45mm M1937 AT
+3112,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,45mm M1937 AT
+3112,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,45mm M1937 AT
+3112,,,,1,,,Anti-Tank Bn (-),,,,,,,,,,,,,3 Anti-Tank,45mm M1937 AT
+3112,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,45mm M1937 AT
+3112,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,45mm M1937 AT
+3112,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,45mm M1937 AT
+3112,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm ZIS-3 How
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,76.2mm M1936 How
+4200,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm A-19 How
+4200,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm A-19 How
+4200,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm A-19 How
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 How
+4205,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 How
+4043,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,122mm M-30 How
+5100,,,,1,,,1/21st Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,III/21st Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,II/24th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,III/24th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,II/32nd Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,III/32nd Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,II/38th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,III/38th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,54th Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,55th Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,57th Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,II/19th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,III/19th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,II/20th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,III/20th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,I/23rd Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,II/23rd Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5100,,,,1,,,III/23rd Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,37mm M1939 towed AA
+5103,,,,1,,,II/21st Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,85mm M.1939 (KS-12)
+5103,,,,1,,,I/24th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,85mm M1939 (KS-12)
+5103,,,,1,,,I/32nd Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,85mm M1939 (KS-12)
+5103,,,,1,,,I/38th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,85mm M1939 (KS-12)
+5103,,,,1,,,I/19th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,85mm M1939 (KS-12)
+5103,,,,1,,,I/20th Anti-Air Bn.,,,,,,,,,,,,,5 Anti-Air,85mm M1939 (KS-12)
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-1
+5108,,,,1,,,Anti-Aircraft Bn.,,,,,,,,,,,,,5Anti-Air,14.5mm ZPU-1

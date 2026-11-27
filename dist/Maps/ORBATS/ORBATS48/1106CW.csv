@@ -1,0 +1,37 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1106,// Ported from 1106CW.csv
+17140,,,,1,,,Blyskawica (Lightning),,,,,,,,,,,,,17 Destroyer,Grom
+17141,,,,1,,,Burza  (Squall),,,,,,,,,,,,,17 Destroyer,Burza
+15107,,,,1,,,Sep  (Vulture),,,,,,,,,,,,,15 Submarine,Orzel (Eagle)
+19350,,,,1,,,Mewa,,,,,,,,,,,,,19 Patrol Craft,Bird
+19350,,,,1,,,Czajka,,,,,,,,,,,,,,
+19350,,,,1,,,Rybitwa,,,,,,,,,,,,,,
+19350,,,,1,,,Zarow,,,,,,,,,,,,,,
+19350,,,,1,,,MTB-76,,,,,,,,,,,,,19 MTB,Higgins
+19350,,,,1,,,MTB-116,,,,,,,,,,,,,,
+10051,,,,1.5,,,4th Bomber Regiment,,,,,,,,,,,,,12 Bomber,Pe-2FT Pechka   (Buck)
+10051,,,,1.5,,,5th Bomber Regiment,,,,,,,,,,,,,12 Bomber,Pe-2FT Pechka
+10053,,,,1,,,6th Assault Regiment,,,,,,,,,,,,,12 Bomber,Il-2m3 (AM-38F)
+10053,,,,1,,,8th Assault Regiment,,,,,,,,,,,,,12 Bomber,IL-2m3 (AM-38F)
+9136,,,,2,,,2nd Fighter Regiment,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9  (M-105PF)
+9136,,,,1.5,,,3rd Fighter Regiment,,,,,,,,,,,,,9 Ftr-Interceotor,Yak-9DD Dahl' Deystviya
+9683,,,,2,,,1st 'Warsaw' Fighter Regt - Yak-1,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-1   (M-105PA)
+9136,,,,2,,,1st 'Warsaw' Fighter Regt - Yak-9,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9  (M-105PF)
+10053,,,,1,,,4th Assault Regiment,,,,,,,,,,,,,12 Bomber,IL-2m3 (AM-38F)
+10053,,,,1,,,5th Assault Regiment,,,,,,,,,,,,,12 Bomber,IL-2m3 (AM-38F)
+14051,,,,1,,,6th Transport Squadron,,,,,,,,,,,,,14 Transport,Lisunov Li-2VP
+2,,,,8,,,,,,,,,,,,,,,,0,Infantry
+180,,,,2,,,,,,,,,,,,,,,,0,Motorized Infantry
+6,,,,2,,,,,,,,,,,,,,,,0,Engineer
+42,,,,2,,,,,,,,,,,,,,,,0,BTR-40
+2088,,,,1,,,,,,,,,,,,,,,,1,T-70 (recon tank?)
+2143,,,,2,,,,,,,,,,,,,,,,2,T-34
+2166,,,,2,,,,,,,,,,,,,,,,2,IS-2
+3043,,,,2,,,,,,,,,,,,,,,,3,Archer
+3242,,,,6,,,,,,,,,,,,,,,,3,SU-100
+3073,,,,0.5,,,,,,,,,,,,,,,,3,ISU-122
+3039,,,,3,,,,,,,,,,,,,,,,3,ISU-152
+4200,,,,6,,,,,,,,,,,,,,,,,A-19
+4233,,,,2,,,,,,,,,,,,,,,,,D-1
+5103,,,,8,,,,,,,,,,,,,,,,,52-K (KS-12)
+5108,,,,3,,,,,,,,,,,,,,,,,ZPU-2

@@ -1,0 +1,4 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2107,// Ported from 2107CW.csv
+2,,,,2,,,,,,,,,,,,,,,,Infantry,
+1,,,,15,,,,,,,,,,,,,,,,Militia,

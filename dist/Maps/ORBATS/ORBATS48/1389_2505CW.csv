@@ -1,0 +1,3 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2505,// Ported from 1389_2505CW.csv
+2,419,325,,0.5,,,"1st. Bn., Glouchestershire Regiment",,,,,,,,,,,,,0 Infantry,Infantry

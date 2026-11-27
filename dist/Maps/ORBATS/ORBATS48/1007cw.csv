@@ -1,0 +1,31 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1007,// Ported from 1007cw.csv
+9683,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-1
+9744,,,,0.5,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-3
+9757,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,C.205V Veltro
+10053,,,,1,,,,,,,,,,,,,,,,12 Bomber,IL-2 Sturmovik
+19351,,,,6,,,,,,,,,,,,,,,,19 Patrol Craft,PB VAS.1 - 6
+19350,,,,6,,,,,,,,,,,,,,,,19 MTB,"MAS 555, MS.1 - 6"
+20315,,,,1,,,MFD.1,,,,,,,,,,,,,20 Amphibious,MFP-D
+20315,,,,1,,,MFD.2,,,,,,,,,,,,,,
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry (SMG) Bn.
+2,,,,6,,,,,,,,,,,,,,,,0 Infantry,Infantry Rifle Bn.
+2,,,,6,,,,,,,,,,,,,,,,0 Infantry,Frontier
+1,,,,6,,,,,,,,,,,,,,,,0 Infantry,Militia
+1059,,,,2,,,,,,,,,,,,,,,,1 Recon,BA-20M 4x4 A/C
+1061,,,,1,,,,,,,,,,,,,,,,1 Recon,BA-30 4x4 A/C
+2143,,,,2,,,,,,,,,,,,,,,,2 Tank,T-34/76 Model 1943
+2154,,,,2,,,,,,,,,,,,,,,,2 Tank,T-34/85 Model 1944
+3053,,,,2,,,,,,,,,,,,,,,,3 Anti-Tank,SU-85 Anti-Tank Bn.
+3180,,,,2,,,,,,,,,,,,,,,,3 Anti-Tank,76.2mm ZIS-3 AT Bn.
+4215,,,,2,,,,,,,,,,,,,,,,4 Artillery,152mm ML-20 How
+4233,,,,1,,,,,,,,,,,,,,,,4 Artillery,152mm D-1 How
+4200,,,,1,,,,,,,,,,,,,,,,4 Artillery,122mm A-19 Corps How
+4043,,,,3,,,,,,,,,,,,,,,,4 Artillery,76.2mm Model 36 field gun
+4122,,,,2,,,,,,,,,,,,,,,,4 Artillery,85mm D48 Model 1945
+4043,,,,2,,,,,,,,,,,,,,,,4 Artillery,76.2mm M1938 Mtn. Gun
+5103,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,85mm KS-12 towed AA
+5100,,,,5,,,,,,,,,,,,,,,,5 Anti-Air,37mm Model 1938 AA
+5110,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,14.5mm ZPU-4 Quad AA
+5108,,,,4,,,,,,,,,,,,,,,,5 Anti-Air,14.5-mm ZPU-2 Twin AA
+6536,,,,3,,,,,,,,,,,,,,,,6 Supply,GAZ-AAA Supply Bn.

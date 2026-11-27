@@ -1,0 +1,155 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2297,// Ported from 2297CW.csv
+18060,,,,8,,,,,,,,,,,,,,,,River,
+17088,,,,3,,,,,,,,,,,,,,,,Tribal,
+17123,,,,2,,,,,,,,,,,,,,,,Q/R class,
+16031,,,,1,,,HMAS Melbourne,,,,,,,,,,,,,Majestic,
+16031,,,,1,,,HMAS Sydney,,,,,,,,,,,,,Majestic,
+16030,,,,1,,,HMS Vengeance,,,,,,,,,,,,,Colossus,
+18045,,,,14,,,,,,,,,,,,,,,,Bathurst,
+2,,,,1,,,,,,,,,,,,,,,,County Class,
+17686,,,,0,,,,,,,,,,,,,,,,Leanders,
+17128,,,,2,,,,,,,,,,,,,,,,Battle Class,
+17142,,,,1,,,,,,,,,,,,,,,,Daring Class,
+10103,,,,2,,,,,,,,,,,,,,,,Sea Fury,
+9051,,,,2,,,,,,,,,,,,,,,,Fairy Firefly,
+9826,,,,1,,,,,,,,,,,,,,,,Sea Venom,
+14051,,,,4,,,,,,,,,,,,,,,,C-47B Skytrain,
+12115,,,,2,,,,,,,,,,,,,,,,Liberator,
+10082,,,,1,,,,,,,,,,,,,,,,Mosquito FB.Mk.40,
+10082,,,,1,,,,,,,,,,,,,,,,Mosquito FB.Mk.40,
+10082,,,,1,,,,,,,,,,,,,,,,Mosquito FB.Mk.40,
+10039,,,,1,,87,Squadron,,,,,,,,,,,,,Mosquito F.B.Mk.6,
+10042,,,,1,,6,Squadron,,,,,,,,,,,,,Beaufighter TF Mk.X,
+10042,,,,1,,8,Squadron,,,,,,,,,,,,,Beaufighter TF Mk.X,
+10042,,,,1,,100,Squadron,,,,,,,,,,,,,Beaufighter TF Mk.X,
+9963,,,,3,,,,,,,,,,,,,,,,Spitfire LF.Mk. VIII,
+9059,,,,3,,,,,,,,,,,,,,,,Spifire Mk. VIII,
+9756,1634,239,,1,,77,Squadron,,,,,,,,,,,,,P-51D Mustang,
+9756,,,,1,,78,Squadron,,,,,,,,,,,,,P-51D Mustang,
+9756,,,,1,,82,Squadron,,,,,,,,,,,,,P-51D Mustang,
+9774,,,,0,,,,,,,,,,,,,,,,Vampire,
+13283,,,,1,,,,,,,,,,,,,,,,Mosquito P.R.35,
+13283,,,,1,,,,,,,,,,,,,,,,Mosquito P.R.35,
+14092,,,,0.5,,,,,,,,,,,,,,,,Freighter C.Mk.21,
+13027,,,,1,,11,Squadron,,,,,,,,,,,,,PBY-5A Catalina,
+13027,,,,1,,20,Squadron,,,,,,,,,,,,,PBY-5A Catalina,
+12189,,,,1,,10,Bomber Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B.Mk.2 (B.30)
+12189,,,,1,,13,Bomber Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B.Mk.2 (B.30)
+12189,,,,1,,25,Bomber Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B.Mk.2 (B.30)
+12189,,,,1,,27,Bomber Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B.Mk.2 (B.30)
+12189,,,,1,,36,Bomber Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B.Mk.2 (B.30)
+12189,,,,1,,50,Bomber Squadron,,,,,,,,,,,,,12 Bomber,Lincoln B.Mk.2 (B.30)
+9051,,,,1,,805,ASW Squadron,,,,,,,,,,,,,13 ASW,Firefly A.S.4
+9051,,,,1,,816,ASW Squadron,,,,,,,,,,,,,13 ASW,Firefly A.S.4
+2,,,,12,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,6,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+1021,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,T17E1 Staghound II A/C
+2122,,,,1,,,Light Tank Bn.,,,,,,,,,,,,,2 Tank,M1A2 Stuart light tank
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4156,,,,1,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+4434,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm How towed
+5105,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+6467,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,3-t. 4x2 Bedford OYD Supply
+4085,,,,2,,,Indep. Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M1 Upgrade Gun towed
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,3,,,Infantry (HT) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+180,,,,3,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+4025,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2095,,,,0.5,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Matilda II (A.12)
+2162,,,,0.5,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Matilda FROG
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4089,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) Mk. II Gun towed"
+4084,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How towed
+5105,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62
+4085,,,,2,,,Indep. Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M1 Upgrade Gun towed
+4091,,,,1,,,Indep. Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,"5.5"" (140mm) Mk.III Gun towed"
+5044,,,,1,,,Indep. Anti-Air (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm M1 AA Gun towed
+5105,,,,3,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,3,,,Infantry (HT) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+180,,,,3,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+2095,,,,1,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Matilda II (A.12)
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4156,,,,1,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+5105,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62
+180,,,,3,,,Indep. Infantry (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+4012,,,,3,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm M101 How towed
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,6,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+2095,,,,0.5,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Matilda II (A.12)
+2162,,,,0.5,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Matilda FROG
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4073,,,,1,,,Artillery (Medium) Bn.,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) Mk. II Upgrade"
+4084,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How towed
+5105,,,,0.5,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+5107,,,,0.5,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Aie,12.7mm Quad M55 AA towed
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,6,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+2095,,,,1,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Matilda II (A.12)
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4156,,,,1,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+4434,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm How towed
+5105,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Prime Mover,4-ton 6x6 Diamond T968A P.M.
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62
+4012,,,,3,,,Indep. Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm M101 How towed
+5044,,,,1,,,Indep. Anti-Air (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm M1 AA Gun towed
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,6,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4156,,,,1,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+4434,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm How towed
+5105,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62
+4091,,,,3,,,Indep. Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,"5.5"" (140mm) Mk.III Gun towed"
+5044,,,,1,,,Indep. Anti-Air (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm M1 AA Gun towed
+2,,,,9,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+180,,,,6,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+3105,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4434,,,,3,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm How towed
+4156,,,,1,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+5105,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1 AA towed
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62
+25,,,,2,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,T.17 Bren Carrier Mk.1
+180,,,,1,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+4025,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2135,,,,3,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Churchill VII (Mk.4)
+2122,,,,1,,,Light Tank Bn.,,,,,,,,,,,,,2 Tank,M1A2 Stuart light tank
+3119,,,,2,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT towed
+4156,,,,3,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+5285,,,,1,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm HT SPAAG
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Prime Mover,4-ton 6x6 Diamond T968A P.M.
+25,,,,2,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,T.17 Bren Carrier Mk.1
+180,,,,1,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+1022,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,T.17 Staghound I 4x4 A/C
+2157,,,,1,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Sentinel AC.3
+2135,,,,3,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Churchill VII (Mk.4)
+3119,,,,2,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT towed
+4156,,,,2,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+4434,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm How towed
+5285,,,,1,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm HT SPAAG
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Prime Mover,4-ton 6x6 Diamond T968A P.M.
+25,,,,2,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,T.17 Bren Carrier Mk.1
+180,,,,1,,,Infantry (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+7,,,,1,,,Engineer (Motor) Bn.,,,,,,,,,,,,,0 Infantry,Engineer Motorized
+1022,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,T.17 Staghound I 4x4 A/C
+2122,,,,1,,,Light Tank Bn.,,,,,,,,,,,,,2 Tank,M1A2 Stuart light tank
+2135,,,,3,,,Tank (Medium) Bn.,,,,,,,,,,,,,2 Tank,Churchill VII (Mk.4)
+3119,,,,2,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. AT towed
+4434,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr./87.6mm How towed
+4156,,,,2,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SP How
+5285,,,,1,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm HT SPAAG
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Prime Mover,4-ton 6x6 Diamond T968A P.M.

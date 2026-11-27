@@ -1,0 +1,9 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 101,// Kingdom of Egypt (1947)
+2,1041,261,El Arish,3,A,,Egyptian Sinai Brigade,,,,,,,,,,,,,,Egyptian Sinai Brigade
+2,1027,266,Cairo,5,A,,Royal Egyptian Infantry,,,,,,,,,,,,,,Royal Egyptian Infantry
+2106,1041,261,El Arish,1,A,,Egyptian Sherman Squadron,,,,,,,,,,,,,,Egyptian Sherman Squadron
+4043,1041,261,El Arish,2,A,,Egyptian 25-pdr Artillery,,,,,,,,,,,,,,Egyptian 25-pdr Artillery
+9977,1027,266,Cairo,2,A,,REAF Spitfire Wing,,,,,,,,,,,,,,REAF Spitfire Wing
+14051,1027,266,Cairo,1,A,,REAF C-47 Transport Sqn,,,,,,,,,,,,,,REAF C-47 Transport Sqn
+18060,1032,260,Port Said,1,A,,Egyptian Escort Flotilla,,,,,,,,,,,,,,Egyptian Escort Flotilla

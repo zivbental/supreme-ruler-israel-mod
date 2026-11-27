@@ -1,0 +1,380 @@
+// RegionINCL data
+// Created by the Asset Manager on 04/24/2024 12:55:53
+// RegionID, // RegionName
+&&REGIONINCL
+611, // Northern Yemen
+620, // Houthi Movement
+703, // Georgia Republic
+103, // Algeria
+105, // Western Sahara
+216, // Senegal
+221, // Canary Islands
+301, // Kenya
+403, // Namibia
+406, // Mozambique
+407, // Malawi
+410, // Angola
+416, // Comoros
+418, // Mayotte
+419, // Reunion
+609, // Türkiye
+701, // Armenia
+704, // Kazakhstan
+706, // Tajikistan
+707, // Turkmenistan
+708, // Uzbekistan
+903, // Rajasthan
+907, // Nepal
+912, // Bangladesh
+1008, // Slovenia
+1106, // Poland
+1108, // Slovakia
+1109, // Czech Republic
+1115, // North Macedonia
+1201, // Denmark
+1202, // Norway
+1205, // Iceland
+2001, // Japan
+0, // United Nations
+101, // Egypt
+102, // Libya
+104, // Morocco
+106, // Tunisia
+109, // Suez Canal Zone
+201, // Nigeria
+202, // Benin
+203, // Burkina Faso
+204, // Cameroon
+205, // Central Africa
+206, // Chad
+207, // Cote d'Ivoire
+208, // Mauritania
+209, // Gambia
+210, // Ghana
+211, // Guinea
+212, // Guinea-Bissau
+213, // Liberia
+214, // Mali
+215, // Niger
+217, // Sierra Leone
+218, // Togo
+219, // Cape Verde
+220, // Saint Helena
+222, // Madeira
+223, // Ascension
+224, // Sao Tome & Principe
+302, // Eritrea
+303, // Ethiopia
+304, // Somalia
+305, // Rwanda
+306, // Djibouti
+307, // Burundi
+309, // Uganda
+310, // Tanzania
+311, // Somaliland
+313, // South Sudan
+401, // South Africa
+402, // Lesotho
+404, // Madagascar
+405, // Botswana
+408, // Eswatini
+409, // Zimbabwe
+411, // Zambia
+412, // Congo Dem Rep
+413, // Congo
+414, // Gabon
+415, // Equat Guinea
+417, // Mauritius
+420, // Seychelles
+421, // Kerguelen Isles
+422, // Heard Island
+501, // Israel
+503, // Jordan
+601, // Iran
+602, // Iraq
+603, // Kuwait
+604, // Oman
+605, // Qatar
+606, // Saudi Arabia
+607, // Mainland Syria
+608, // Lebanon
+612, // Kurdistan
+613, // Bahrain
+616, // Straits
+617, // Islamic State
+699, // Türkiye
+702, // Azerbaijan
+705, // Kyrgyzstan
+799, // Georgia Republic
+801, // St Petersburg
+802, // Moscow
+803, // Western Urals
+804, // Volgograd
+805, // North Caucasus
+806, // Eastern Siberia
+807, // Central Siberia
+808, // Western Siberia
+809, // South Ossetia
+810, // Abkhazia
+812, // Crimea
+889, // Russia
+901, // New Delhi
+902, // Andhra Pradesh
+904, // Punjab
+905, // Kashmir
+906, // West India
+908, // Bhutan
+909, // Sri Lanka
+910, // Pakistan
+911, // Afghanistan
+913, // Chagos
+917, // Maldives
+989, // India
+1001, // Bosnia Herzegovina
+1002, // Serb Republic
+1003, // Croatia
+1004, // Serbia
+1005, // Montenegro
+1006, // Kosovo
+1007, // Albania
+1101, // Belarus
+1103, // Moldova
+1104, // Romania
+1105, // Bulgaria
+1107, // Hungary
+1110, // Latvia
+1111, // Lithuania
+1112, // Estonia
+1113, // Kaliningrad
+1114, // Greece
+1116, // Cyprus
+1117, // Northern Cyprus
+1199, // Greece
+1203, // Finland
+1204, // Sweden
+1206, // Greenland
+1207, // Faroe Islands
+1301, // England
+1302, // North England
+1303, // Northern Ireland
+1304, // Wales
+1305, // Scotland
+1306, // Ireland
+1399, // United Kingdom
+1401, // West Germany
+1402, // East Germany
+1403, // Southern Germany
+1404, // Austria
+1499, // Germany
+1501, // Milan
+1502, // Rome
+1503, // Naples
+1504, // Sicily
+1505, // Malta
+1599, // Italy
+1601, // Paris
+1602, // Occitania
+1603, // Belgium
+1604, // Netherlands
+1605, // Luxembourg
+1697, // Netherlands
+1699, // France
+1701, // Madrid
+1702, // Catalonia
+1703, // Portugal
+1704, // Gibraltar
+1705, // Andorra
+1798, // Portugal
+1801, // Switzerland
+1901, // Taiwan
+1902, // Hong Kong
+1903, // Southern China
+1904, // Northern China
+1905, // Manchuria
+1906, // Uyghuristan
+1907, // Tibet
+1908, // Inner Mongolia
+1909, // Mongolia
+1999, // China
+2002, // North Korea
+2003, // South Korea
+2101, // Thailand
+2102, // Vietnam
+2103, // Myanmar
+2104, // Cambodia
+2105, // Laos
+2106, // Philippines
+2107, // Indonesia
+2108, // East Timor
+2109, // West Papua
+2110, // Papua New Guinea
+2111, // Malaysia
+2112, // Brunei
+2113, // Singapore
+2199, // Indonesia
+2201, // Christmas Island
+2202, // New Zealand
+2203, // Fiji
+2207, // Solomon Islands
+2208, // Vanuatu
+2209, // Hawaii
+2211, // Palau
+2212, // Fed. States of Micronesia
+2301, // Argentina
+2302, // Bolivia
+2303, // Brazil
+2304, // Chile
+2305, // Colombia
+2306, // Ecuador
+2307, // Guiana
+2308, // Guyana
+2309, // Paraguay
+2310, // Peru
+2311, // Suriname
+2312, // Uruguay
+2313, // Venezuela
+2315, // South Georgia
+2316, // Bouvet Island
+2401, // Ontario
+2402, // Québec
+2403, // Manitoba
+2404, // Alberta
+2405, // Saskatchewan
+2406, // NW Territories
+2407, // Nunavut
+2408, // British Columbia
+2409, // Yukon Territory
+2410, // Nfld & Labrador
+2411, // Nova Scotia
+2412, // New Brunswick
+2413, // PEI
+2414, // St Pierre & Miq.
+2415, // Alaska
+2499, // Canada
+2501, // Bahamas
+2502, // Bermuda
+2503, // Dominican Republic
+2504, // Haiti
+2505, // Jamaica
+2507, // Puerto Rico
+2508, // Virgin Isles
+2509, // Turks and Caicos
+2510, // Cayman Islands
+2511, // Antigua
+2512, // Aruba
+2513, // Barbados
+2514, // Dominica
+2515, // Grenada
+2516, // Guadeloupe
+2517, // Martinique
+2518, // Antilles
+2519, // St Kitts & Nevis
+2520, // Saint Lucia
+2521, // Grenadines
+2522, // Trinidad
+2523, // Anguilla
+2601, // Mexico
+2602, // El Salvador
+2603, // Guatemala
+2604, // Honduras
+2605, // Nicaragua
+2606, // Panama
+2607, // Costa Rica
+2608, // Belize
+2609, // Canal Zone
+2700, // North East US
+2701, // Maine
+2702, // Massachusetts
+2703, // New Hampshire
+2704, // New York
+2705, // Pennsylvania
+2706, // Vermont
+2707, // Michigan
+2708, // Indiana
+2709, // Ohio
+2710, // Illinois
+2711, // Iowa
+2712, // Missouri
+2713, // Minnesota
+2714, // Wisconsin
+2715, // Connecticut
+2716, // Rhode Island
+2717, // Delaware
+2718, // DC
+2719, // Maryland
+2720, // New Jersey
+2727, // Cuba
+2796, // Connecticut
+2797, // New England
+2798, // Jersey
+2800, // South East US
+2801, // Florida
+2802, // Georgia
+2803, // Alabama
+2804, // Tennessee
+2805, // North Carolina
+2806, // South Carolina
+2807, // Kentucky
+2808, // West Virginia
+2809, // Virginia
+2810, // Arkansas
+2811, // Louisiana
+2812, // Mississippi
+2900, // West US
+2901, // West Texas
+2902, // Houston
+2903, // Dallas
+2904, // Oklahoma
+2905, // New Mexico
+2906, // Arizona
+2907, // Washington
+2908, // Idaho
+2909, // Montana
+2910, // North Dakota
+2911, // South Dakota
+2912, // Oregon
+2913, // Wyoming
+2914, // Nebraska
+2915, // Nevada
+2916, // Utah
+2917, // Colorado
+2918, // Kansas
+2919, // North California
+2920, // South California
+2989, // United States
+2997, // Texas
+2998, // California
+2214, // SW Australia
+2215, // Queensland
+2216, // New South Wales
+2217, // Victoria
+2218, // Tasmania
+2724, // Guantanamo
+1406, // Liechtenstein
+2314, // Falklands
+1098, // Bosnia Herzegovina
+2297, // Australia
+1299, // Norway
+2922, // Soviet Union
+2921, // United Republic
+619, // Dem Rep Yemen
+610, // United Arab Emirates
+1121, // Southern Ukraine
+1122, // Donbas
+314, // RS Forces
+308, // Sudan
+618, // Rojava
+1102, // West Ukraine
+2205, // Guam
+2206, // New Caledonia
+2210, // Chatham Islands
+2213, // Northern Mariana
+2204, // Polynesia
+1799, // Spain
+694, // Syria
+1196, // Ukraine
+696, // Yemen
+504, // West Bank
+502, // Gaza
+599, // Palestine
+&&END

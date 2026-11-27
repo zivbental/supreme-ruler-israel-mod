@@ -1,0 +1,130 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 989,// Ported from 989CW.csv
+17686,,,,1,,,Delhi (i),,,,,,,,,,,,,17 Cruiser,Leander
+17123,,,,1,,,Rana  (D 115),,,,,,,,,,,,,17 Destroyer,R
+17123,,,,1,,,Rajput  (D 41),,,,,,,,,,,,,,
+17123,,,,1,,,Ranjit  (D 209),,,,,,,,,,,,,,
+18059,,,,1,,,Kistna,,,,,,,,,,,,,18 Sloop,Mod Black Swan
+18059,,,,1,,,Cauvery,,,,,,,,,,,,,,
+18060,,,,1,,,Khukri (i),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,Tir,,,,,,,,,,,,,,
+17136,,,,1,,,Rajputana,,,,,,,,,,,,,18 Patrol Ship,Bangor
+2,,,,1,,,Rohilkand,,,,,,,,,,,,,,
+2,,,,1,,,Konkan,,,,,,,,,,,,,,
+2,,,,1,,,Carnatic,,,,,,,,,,,,,,
+2,,,,1,,,Khyber,,,,,,,,,,,,,,
+2,,,,1,,,Kumaon,,,,,,,,,,,,,,
+2,,,,1,,,Orissa,,,,,,,,,,,,,,
+17136,,,,1,,,Madras,,,,,,,,,,,,,18 Patrol Ship,Australian Bangor
+2,,,,1,,,Bombay,,,,,,,,,,,,,,
+2,,,,1,,,Bengal,,,,,,,,,,,,,,
+17136,,,,1,,,Bihar,,,,,,,,,,,,,18 Patrol Ship,Indian Bangor
+2,,,,1,,,Deccan,,,,,,,,,,,,,,
+19350,,,,1,,,Amritsar,,,,,,,,,,,,,18 Patrol Ship,Bassett
+19350,,,,1,,,Calcutta,,,,,,,,,,,,,,
+19350,,,,1,,,Cochin,,,,,,,,,,,,,,
+19350,,,,1,,,Nasik,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1110,,,,,,,,,,,,,19 Patrol Craft,HDML
+19103,,,,1,,,HDML 1121,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1117,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1118,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1261,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1262,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1263,,,,,,,,,,,,,,
+19103,,,,1,,,HDML 1266,,,,,,,,,,,,,,
+9977,,,,1,,,No. 14 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire XIVe (LF Mk.14e)
+9977,,,,1,,,No. 9 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire XVIII (F.Mk.18)
+10097,,,,1,,,No. 4 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Tempest II
+10097,,,,1,,,No. 7 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Tempest II
+10097,,,,1,,,No. 8 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Tempest II
+9977,,,,1,,,,,,,,,,,,,,,,9 Ftr-interceptor,Spitfire LF VIIIc (LF Mk.8c)
+10070,,,,4,,,,,,,,,,,,,,,,10 Ftr-Bomber,Hurricane 12 (Canadian)
+12115,,,,1,,,No. 5 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,B-24J Liberator
+13405,,,,1,,,No. 101 PR Sdn - Flt 1,,,,,,,,,,,,,13 Recon,Spitfire PR.XIX (PR Mk.19)
+13405,,,,1,,,No. 101 PR Sdn - Flt 2,,,,,,,,,,,,,13 Recon,Spitfire PR XIX (PR Mk.19)
+13382,,,,1,,,No. 6 (MPA) Squadron,,,,,,,,,,,,,13 MPA,PB4Y1 Liberator (B-24)
+13021,,,,1,,,No. 1 (Indep) AOP,,,,,,,,,,,,,13 Recon,Auster AOP Mk.4-6
+13021,,,,1,,,No. 2 (Indep) AOP,,,,,,,,,,,,,13 Recon,Auster AOP Mk.4-6
+14051,,,,1,,,No. 12 Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Dakota
+25,,,,2,,,Bren Carriers,,,,,,,,,,,,,0 Infantry,Universal Carriers
+7,,,,1,,429th,Field Engineer (Motor),,,,,,,,,,,,,0 Infantry,
+7,,,,1,,350th,Field Engineer (Motor),,,,,,,,,,,,,0 Infantry,
+7,,,,1,,,Engineer (Motor),,,,,,,,,,,,,0 Infantry,
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+7,,,,1,,,Engineer,,,,,,,,,,,,,0 Infantry,
+7,,,,1,,,Engineer,,,,,,,,,,,,,0 Infantry,
+7,,,,1,,,Engineer,,,,,,,,,,,,,0 Infantry,
+7,,,,1,,,Engineer,,,,,,,,,,,,,0 Infantry,
+7,,,,1,,,Engineer,,,,,,,,,,,,,0 Infantry,
+7,,,,1,,,Engineer,,,,,,,,,,,,,0 Infantry,
+180,,,,2,,,,,,,,,,,,,,,,0 Infantry,M3A1 Half-Track
+180,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+8,,,,2,,,Paratroop,,,,,,,,,,,,,0 Infantry,
+8,,,,2,,,Paratroop,,,,,,,,,,,,,0 Infantry,
+8,,,,2,,,Paratroop,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,2,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,2,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,2,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,2,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,2,,,Infantry,,,,,,,,,,,,,0 Infantry,
+2,,,,3,,,Infantry,,,,,,,,,,,,,0 Infantry,
+7,,,,1,,411th,Royal Bombay Airb. Eng.,,,,,,,,,,,,,0 Infantry,
+7,,,,1,,36th,Q.V.O. Madras Sappers,,,,,,,,,,,,,0 Infantry,
+8,,,,3,,,Paratroops,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,10th,Ghurka Rifles,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,,Ghurka,,,,,,,,,,,,,0 Infantry,
+2122,,,,1,,,,,,,,,,,,,,,,2 Light Tank,M5A1 Stuart
+1022,,,,1,,,,,,,,,,,,,,,,1 Recon,T17 Staghound I
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. 1
+1020,,,,1,,44th,Airborne Recce Bn.,,,,,,,,,,,,,1 Recon,Dailmer Scout Car
+1005,,,,1,,7th,Light Cavalry,,,,,,,,,,,,,1 Recon,
+1005,,,,1,,,Central India Horse,,,,,,,,,,,,,1 Recon,
+1022,,,,1,,,"Cavalry, Machine Gun",,,,,,,,,,,,,1 Recon,
+2122,,,,1,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+2136,,,,2,,,,,,,,,,,,,,,,2 Tank,M4A2 HVSS Sherman
+2585,,,,1,,,,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2585,,,,1,,,,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2115,,,,2,,,,,,,,,,,,,,,,2 Tank,Crusader III
+3119,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank (Towed)
+3119,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank (Towed)
+3119,,,,3,,,17-pdr. Anti-Tank,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank (Towed)
+3119,,,,3,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank (Towed)
+3119,,,,3,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank (Towed)
+3043,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Archer SP AT
+3085,,,,1,,36th,Mahratta Para. AT,,,,,,,,,,,,,3 Anti-Tank,
+4087,,,,2,,,,,,,,,,,,,,,,4 Artillery,114mm M17 (Towed)
+4087,,,,3,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,3,,,24-pdr. Artillery,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,1,,30th,Field Artillery,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,1,,16th,Field Artillery,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,3,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,1,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,3,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,3,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,2,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,2,,178th,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,2,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,1,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,1,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4087,,,,1,,,,,,,,,,,,,,,,4 Artillery,24-pdr. Artillery (Towed)
+4158,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Sexton SP How
+4043,,,,3,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 (Towed)
+4043,,,,2,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 (Towed)
+4043,,,,2,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 (Towed)
+4043,,,,2,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 (Towed)
+4143,,,,1,,,"Airborne Arty, Light",,,,,,,,,,,,,4 Artillery,
+5106,,,,3,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5048,,,,1,,,Airborne Anti-Aircraft,,,,,,,,,,,,,5 Anti-Air,
+5106,,,,3,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5106,,,,3,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5106,,,,3,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5106,,,,3,,,,,,,,,,,,,,,,5 Anti-Air,40-mm Bofors Mk.1 AA
+5106,,,,3,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5106,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 AA
+5106,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk. 1 AA

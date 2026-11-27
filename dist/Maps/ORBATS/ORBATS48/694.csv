@@ -1,0 +1,6 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 694,// Syrian Republic (1947)
+2,1052,246,Damascus,4,A,,Syrian 1st & 2nd Infantry Brigades,,,,,,,,,,,,,,Syrian 1st & 2nd Infantry Brigades
+2088,1052,247,Quneitra Approach,1,A,,Syrian Light Tank Battalion,,,,,,,,,,,,,,Syrian Light Tank Battalion
+4043,1052,247,Damascus,2,A,,Syrian Field Artillery,,,,,,,,,,,,,,Syrian Field Artillery
+9977,1052,246,Damascus,1,A,,Syrian Air Force Fighter Flight,,,,,,,,,,,,,,Syrian Air Force Fighter Flight

@@ -1,0 +1,49 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1090,// Ported from 1090CW.csv
+1,,,,6,,,,,,,,,,,,,,,,0,Militia
+2,,,,10,,,,,,,,,,,,,,,,0,Infantry
+180,,,,4,,,,,,,,,,,,,,,,0,Halftrack
+180,,,,2,,,,,,,,,,,,,,,,0,motorized infantry
+1005,,,,4,,,,,,,,,,,,,,,,1,cavalry
+1024,,,,1,,,,,,,,,,,,,,,,1,M-8 Greyhound
+1042,,,,2,,,,,,,,,,,,,,,,1,BA-64
+2088,,,,1,,,,,,,,,,,,,,,,2,Hotchkiss
+2122,,,,2,,,,,,,,,,,,,,,,2,M3A3 Stuart
+2124,,,,10,,,,,,,,,,,,,,,,2,M4A3E (75) W Sherman
+2171,,,,9.5,,,,,,,,,,,,,,,,2,M4A3E4 (76) W Sherman
+2154,,,,4.5,,,,,,,,,,,,,,,,2,T-34/85
+4200,,,,11,,,,,,,,,,,,,,,,4,A-19 1222mm
+4230,,,,4,,,,,,,,,,,,,,,,4,M1A1 155mm
+5025,,,,6,,,,,,,,,,,,,,,,5,AA
+5044,,,,3,,,,,,,,,,,,,,,,5,AA
+9136,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9M  (VK-105PF)
+9136,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9DD Dahl'deystviya
+9297,,,,0.5,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Ikarus S-49A
+9744,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Ikarus Yak-3m
+9744,,,,3,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-3P Pushechnyy
+9960,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-6
+9198,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-10
+9951,,,,0,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire Vc
+9951,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire Vb
+10070,,,,0,,,,,,,,,,,,,,,,10 Ftr-bomber,Hurricane IV
+10078,,,,2,,,,,,,,,,,,,,,,10 Ftr-Bomber,Yak-9U    (VK-105PF-2)
+10051,,,,2,,,715 Samonstahna Izvid. Esk.,,,,,,,,,,,,,12 Bomber,Pe-2FT Peshka
+10051,,,,5,,,97 Avijacijski Puk,,,,,,,,,,,,,12 Bomber,Pe-2FT Peshka
+10053,,,,3,,,,,,,,,,,,,,,,12 Bomber,IL-2m3 Sturmovik
+14051,,,,2,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,Li-2VP  (PS-84)
+15094,,,,1,,,Tara,,,,,,,,,,,,,15 Submarine,"Nebojsa (Hrabri, Mod L Class)"
+15094,,,,1,,,Nebojsca,,,,,,,,,,,,,15 Submarine,British L/Hrabri
+15350,,,,1,,,Sava  (S-802),,,,,,,,,,,,,15 Submarine,Sava
+17136,,,,1,,,Durmitor II,,,,,,,,,,,,,18 Corvette,Ariete
+17136,,,,1,,,Ucka,,,,,,,,,,,,,18 Corvette,Ariete
+17136,,,,1,,,Velebit,,,,,,,,,,,,,18 Corvette,Ariete
+17136,,,,1,,,Golesnica  (T 1),,,,,,,,,,,,,18 Sloop,Golesnica
+19350,,,,1,,,PT 201,,,,,,,,,,,,,19 MTB,Higgins 78-ft
+19350,,,,1,,,PT 204,,,,,,,,,,,,,19 MTB,Higgins 78-ft
+19350,,,,1,,,PT 207,,,,,,,,,,,,,19 MTB,Higgins 78-ft
+19350,,,,1,,,PT 208,,,,,,,,,,,,,19 MTB,Higgins 78-ft
+19350,,,,1,,,PT 209,,,,,,,,,,,,,19 MTB,Higgins 78-ft
+19350,,,,1,,,PT 211,,,,,,,,,,,,,19 MTB,Higgins 78-ft
+19350,,,,1,,,PT 213,,,,,,,,,,,,,19 MTB,Higgins 78-ft
+19350,,,,1,,,PT 217,,,,,,,,,,,,,19 MTB,Higgins 78-ft

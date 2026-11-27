@@ -1,0 +1,59 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 911,// Ported from 911CW.csv
+9618,,,,1,,,No. 1 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.IXe
+9618,,,,1,,,No. 2 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.IXe
+10062,,,,1,,,No. 3 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Hurricane IIc
+9756,,,,1,,,No. 4 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Hurricane IV
+14051,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+6,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn
+7,,,,1,,,,,,,,,,,,,,,,0 Engineer,Engineer (Motorized) Bn.
+2060,,,,1,,,,,,,,,,,,,,,,2 Tank,Light Mk.IIA/III
+1025,,,,1,,,,,,,,,,,,,,,,1 Recon,M8 Cavalry Recon Bn.
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply,2.5-ton 6x6 M34 Cargo Bn.
+2,,,,5,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,4,,,,,,,,,,,,,,,,0 Infantry,Militia
+7,,,,2,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+1005,,,,2,,,,,,,,,,,,,,,,1 Recon,Cavalry (Horse) Bn.
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply,Fiat 618 MilColonial Bn.
+4072,,,,2,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How.
+4043,,,,2,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. 1 Artillery Bn.
+6505,,,,1,,,,,,,,,,,,,,,,6 Supply,2.5-ton Fiat Spa.38R Bn.
+6,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Infantry Recon Bn.
+4043,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.1 Artillery Bn
+4072,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply,Fiat 618 Mil.Colonial Bn.
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+6,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Infantry Recon Bn.
+4072,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Militia Bn.
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+1005,,,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry (Horse) Bn.
+4072,,,,0.5,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Militia Bn.
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+1005,,,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry (Horse) Bn.
+4072,,,,0.5,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Militia Bn.
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Infantry Recon Bn.
+4043,,,,2,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.1 Artillery Bn.
+6,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Militia Bn.
+1005,,,,2,,,,,,,,,,,,,,,,1 Recon,Cavalry (Horse) Bn.
+4072,,,,0.5,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia Bn.
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Infantry Recon. Bn.
+4043,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.1 Artillery Bn.
+4072,,,,0.5,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How.

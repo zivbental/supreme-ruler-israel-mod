@@ -1,0 +1,11 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 599,// Palestine (Arab Higher Committee Militias - Nov 1947)
+2,1049,256,East Jerusalem,2,A,,Jaysh al-Jihad al-Muqaddas,,,,,,,,,,,,,,Jaysh al-Jihad al-Muqaddas
+1,1049,255,Ramallah,2,A,,Central Samaria Militia,,,,,,,,,,,,,,Central Samaria Militia
+2,1048,255,Nablus,2,A,,Nablus Arab Regiment,,,,,,,,,,,,,,Nablus Arab Regiment
+1,1048,259,Hebron,2,A,,Hebron Hills Militia,,,,,,,,,,,,,,Hebron Hills Militia
+2,1044,259,Gaza,2,A,,Gaza Coastal Militia,,,,,,,,,,,,,,Gaza Coastal Militia
+1,1047,260,Beersheba,2,A,,Negev Bedouin Irregulars,,,,,,,,,,,,,,Negev Bedouin Irregulars
+2,1047,251,Nazareth,2,A,,Galilee Arab Forces,,,,,,,,,,,,,,Galilee Arab Forces
+1,1045,256,Isdud,1,A,,Southern Coastal Guard,,,,,,,,,,,,,,Southern Coastal Guard
+4043,1049,256,East Jerusalem,1,A,,Artillery Battery,,,,,,,,,,,,,,Artillery Battery

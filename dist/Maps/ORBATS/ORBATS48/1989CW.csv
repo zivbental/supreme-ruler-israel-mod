@@ -1,0 +1,76 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1999,// Ported from 1989CW.csv
+17705,,,,1,,,Tchoung King,,,,,,,,,,,,,17 Cruiser,Arethusa Class
+18060,,,,1,,,Lin-i  (FF-211),,,,,,,,,,,,,18 Corvette,Flower  (PRC)
+18060,,,,1,,,Kai Feng  (FF-213),,,,,,,,,,,,,18 Corvette,
+18100,,,,1,,,Kuang Chou  (FF-212),,,,,,,,,,,,,17 Frigate,Castle  (PRC)
+18100,,,,1,,,Ch'iu Chin  (FF-213),,,,,,,,,,,,,17 Frigate,
+19350,,,,15,,,Yen Ting 1001 to 1029,,,,,,,,,,,,,19 Patrol Craft,Yen Ting
+20304,,,,13,,,LST-301 to LST-313,,,,,,,,,,,,,20 Amphibious,LST-1
+20303,,,,17,,,LST-350 to LST-366,,,,,,,,,,,,,20 Amphibious,LST-511
+20300,,,,4,,,AKL-301 to AKL-304,,,,,,,,,,,,,14 Transport,AKL-381
+20300,,,,1,,,Hai Yu 4011,,,,,,,,,,,,,14 Tanker,JP 2 TM
+20300,,,,1,,,Hai Yu 4012,,,,,,,,,,,,,,
+9756,,,,2,,,,,,,,,,,,,,,,,P-51D Mustang
+2,,,,1,,,,,,,,,,,,,,,,,P-38J Lightning
+2,,,,1,,,,,,,,,,,,,,,,,Lavochkin La-9 (Ash-82FN)
+2,,,,1,,,,,,,,,,,,,,,,,Lavochkin La-9 (Ash-82FN)
+2,,,,1,,,,,,,,,,,,,,,,,Lavochkin La-11 Fang
+10045,,,,1,,,,,,,,,,,,,,,,,P-63A-6 Kingcobra
+9758,,,,1.5,,,,,,,,,,,,,,,,,Ki-84-1b Hayate (Frank)
+9698,,,,2,,,,,,,,,,,,,,,,,Ki-44-IIb Shoki (Tojo)
+12127,,,,1,,,,,,,,,,,,,,,,,B-25J Mitchell
+12127,,,,0.5,,,,,,,,,,,,,,,,,B-25J Mitchell
+10046,,,,1,,,,,,,,,,,,,,,,,A-20G-20 Havoc
+9794,,,,1,,,,,,,,,,,,,,,,,Lavochkin LA-9M Dalny
+13284,,,,1,,,,,,,,,,,,,,,,,Lavochkin LA-11R
+2,,,,0.5,,,,,,,,,,,,,,,,,F.5G Lightning (RP-38L)
+14051,,,,1,,,,,,,,,,,,,,,,,C-47A/B Skytrain
+14119,,,,0.5,,,,,,,,,,,,,,,,,C-60A-5 Lodestar
+1,,,,15,,,,,,,,,,,,,,,,,Militia
+6,,,,5,,,,,,,,,,,,,,,,0 Infantry,Engineer
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+180,,,,18,,,,,,,,,,,,,,,,HT Inf,
+2,,,,35,,,,,,,,,,,,,,,,0 Infantry,Infantry
+3,,,,15,,,,,,,,,,,,,,,,0 Infantry,Infantry (Motorized)
+2,,,,4,,,,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+1005,,,,4,,,,,,,,,,,,,,,,1 Recon,Cavalry
+1059,,,,12,,,,,,,,,,,,,,,,1 Recon,BA-10 or BA-20
+1020,,,,8,,,,,,,,,,,,,,,,1 Recon,M2A1 Scout Car
+1145,,,,1,,,,,,,,,,,,,,,,,Sd Kfz 221
+2223,,,,4,,,,,,,,,,,,,,,,2 Light Tank,Japanese Type 95
+2122,,,,3,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+2106,,,,1,,,,,,,,,,,,,,,,2 Light Tank,M4A1 Sherman
+2057,,,,2,,,,,,,,,,,,,,,,2 Light Tank,T-26
+2177,,,,1,,,,,,,,,,,,,,,,2 Tank,IS-2 Mod 1945 Stalin
+2109,,,,1,,,,,,,,,,,,,,,,2 Tank,M3 Grant
+2106,,,,1,,,,,,,,,,,,,,,,2 Tank,M3A1 Stuart
+2106,,,,1,,,,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2136,,,,1,,,,,,,,,,,,,,,,2 Tank,M4A2 Sherman
+3035,,,,5,,,,,,,,,,,,,,,,3 Anti-Tank,37mm M6 AT
+3073,,,,2,,,,,,,,,,,,,,,,3 Anti-Tank,Su-122
+4024,,,,72,,,,,,,,,,,,,,,,4 Artillery,75mm Yr.1941 J-75 IG
+4034,,,,40,,,,,,,,,,,,,,,,4 Artillery,77mm M1915 field gun
+4044,,,,4,,,,,,,,,,,,,,,,4 Artillery,76.5mm/L40 Mod.28 Mtn Gun
+4047,,,,42,,,,,,,,,,,,,,,,4 Artillery,105mm J-92 Towed Field Gun
+4043,,,,16,,,,,,,,,,,,,,,,4 Artillery,150mm Year J-1 Towed How
+4043,,,,12,,,,,,,,,,,,,,,,4 Artillery,70mm J-92 M.1932 Infantry Gun
+4055,,,,13,,,,,,,,,,,,,,,,4 Mortar,90mm J-94 Towed Mortar
+4062,,,,8,,,,,,,,,,,,,,,,4 Artillery,105mm LwG Mk.1 Towed Gun
+4043,,,,24,,,,,,,,,,,,,,,,4 Artillery,150mm J.97 Mortar
+4071,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm L.F. 18M field gun
+4084,,,,78,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+4087,,,,10,,,,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm)/L43 M1 Towed How"
+4012,,,,43,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 Towed How
+4043,,,,8,,,,,,,,,,,,,,,,4 MRL,"4.5"" (114mm) T-27 MRL"
+4158,,,,5,,,,,,,,,,,,,,,,4 MRL,82mm BM-8-32 GAZ MRL
+4200,,,,3,,,,,,,,,,,,,,,,4 Artillery,122mm A-19 Corps Towed Gun
+4223,,,,57,,,,,,,,,,,,,,,,4 Artillery,105mm/L32 Osaka M.05 field gun
+5025,,,,3,,,,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M1929 AA Towed
+5030,,,,62,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935 AA
+5045,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 AA Towed
+5100,,,,5,,,,,,,,,,,,,,,,5 Anti-Air,37mm M1939 Towed AA Gun
+5103,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,85mm 52-K AA Towed
+5285,,,,14,,,,,,,,,,,,,,,,5 Anti-Air,M15A1 HT SPAAG
+6536,,,,3,,,Motor Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 GAZ-AAA Supply Truck

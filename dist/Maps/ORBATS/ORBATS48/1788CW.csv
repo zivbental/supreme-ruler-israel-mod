@@ -1,0 +1,171 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1798,// Ported from 1788CW.csv
+17069,,,,1,,,Vouga  (V),,,,,,,,,,,,,17 Destroyer,Vouga
+17069,,,,1,,,Dao  (D),,,,,,,,,,,,,,
+17069,,,,1,,,Lima   (L),,,,,,,,,,,,,,
+17069,,,,1,,,Tejo  (T),,,,,,,,,,,,,,
+17069,,,,1,,,Douro  (DR),,,,,,,,,,,,,,
+18060,,,,1,,,Diogo Gomes  (F 331),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,Nuno Tristao  (F 332),,,,,,,,,,,,,,
+15195,,,,1,,,Delfim  (DE),,,,,,,,,,,,,15 Submarine,Delfim
+15195,,,,1,,,Espadarte  (ES),,,,,,,,,,,,,,
+15195,,,,1,,,Golfinho  (GO),,,,,,,,,,,,,,
+15133,,,,1,,,Narval  (S 160),,,,,,,,,,,,,15 Submarine,S
+15133,,,,1,,,Nautilo  (S 161),,,,,,,,,,,,,,
+15133,,,,1,,,Neptuno  (S 162),,,,,,,,,,,,,,
+19350,,,,1,,,Almirante Lacerda,,,,,,,,,,,,,18 Patrol Ship,Canadian Bangor
+19350,941,459,,1,,,Faial,,,,,,,,,,,,,18 Patrol Ship,Isles
+19350,941,459,,1,,,Sam Miguel,,,,,,,,,,,,,,
+19350,704,210,,1,,,Santa Maria,,,,,,,,,,,,,,
+19350,704,210,,1,,,Teroeira,,,,,,,,,,,,,,
+19350,,,,1,,,Bruray  (P 1),,,,,,,,,,,,,18 Patrol Ship,Tree
+19350,,,,1,,,Mangrove  (P 2),,,,,,,,,,,,,,
+19350,,,,1,,,Hayling  (P 3),,,,,,,,,,,,,,
+19350,,,,1,,,Whalsay  (P 4),,,,,,,,,,,,,,
+19061,,,,1,,,Altair  (L.1),,,,,,,,,,,,,19 Patrol Craft,Fairmile B PC
+19061,,,,1,,,Belatrix  (L.2),,,,,,,,,,,,,,
+19061,,,,1,,,Canopus  (L.3),,,,,,,,,,,,,,
+19061,,,,1,,,Deneb  (L.4),,,,,,,,,,,,,,
+19061,,,,1,,,Espiga  (L.5),,,,,,,,,,,,,,
+19061,,,,1,,,Pomalhaut  (L.6),,,,,,,,,,,,,,
+9951,,,,1,,,Esquadra 20,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire VC
+9951,,,,1,,,Esquadra 22,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire VC
+9951,,,,1,,,Esquadra 24,,,,,,,,,,,,,9 Ftr-interceptor,Spitfire VC
+11016,,,,1,,,Esquadra 19,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 Thunderbolt
+11016,,,,1,,,Esquadra 21,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 Thunderbolt
+10070,,,,1,,,Esquadra 18,,,,,,,,,,,,,10 Ftr-Bomber,Hurricane IIC
+10070,,,,1,,,Esquadra 21,,,,,,,,,,,,,10 Ftr-Bomber,Hurricane IIC
+10070,944,458,,1,,,Esquadra 14,,,,,,,,,,,,,10 Ftr-Bomber,Hurricane IIC
+10068,,,,1,,,Esquadra 16,,,,,,,,,,,,,10 Ftr-Bomber,P-39L Airacobra
+12058,,,,0.5,,,Esquadra 13,,,,,,,,,,,,,12 Bomber,Blenheim IV
+13021,,,,0.5,,,Esquadra 9  AOP,,,,,,,,,,,,,13 Recon,Lysander III
+13030,,,,0.5,,,Esquadra 8,,,,,,,,,,,,,13 MPA,PV-2 Harpoon
+13030,,,,0.5,,,Esquadra 10,,,,,,,,,,,,,13 MPA,PV-2 Harpoon
+13030,,,,0.5,,,Esquadra 12,,,,,,,,,,,,,13 MPA,PV-2 Harpoon
+13026,944,458,,1,,,Esquadra 6,,,,,,,,,,,,,13 MPA,JRF-5 (G-21B) Goose
+13030,944,458,,0.5,,,Esquadra 4 (MPA) Det 1,,,,,,,,,,,,,13 MPA,PV-2 Harpoon
+13030,1074,512,,0.5,,,Esquadra 4 (MPA) Det 2,,,,,,,,,,,,,13 MPA,PV-2 Harpoon
+13021,,,,1,,,Esquadra 1,,,,,,,,,,,,,13 MPA,J4F-1 (G-44) Widgeon
+12058,,,,0.5,,,Esquadra 2,,,,,,,,,,,,,12 Bomber,Blenheim IV
+14049,1074,512,,1,,,,,,,,,,,,,,,,14 Transport,Ju-52/3m
+14051,,,,1,,,Esquadra 40,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,Esquadra 42,,,,,,,,,,,,,14 Transport,C-47A/B
+14055,,,,0.5,,,Esquadra 44,,,,,,,,,,,,,14 Transport,C-54A Skymaster
+14055,,,,0.5,,,Esquadra 45,,,,,,,,,,,,,14 Transport,C-54D Skymaster
+14049,944,458,,1,,,Esquadra 46,,,,,,,,,,,,,14 Transport,Ju-52/3m
+3,,,,2,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Motorized"
+180,,,,8,,,,,,,,,,,,,,,,0 Infantry,Infantry
+8,,,,1,,,,,,,,,,,,,,,,0 Infantry,Paratroops
+6,,,,2,,,,,,,,,,,,,,,,0 Infantry,Engineers
+2,,,,2,,,,,,,,,,,,,,,,0 Infantrty,Infantry
+1,,,,5,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1,,,,5,,,,,,,,,,,,,,,,0 Infantry,Militia
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,"Cavalry, Machine Gun"
+1024,,,,2,,,,,,,,,,,,,,,,1 Recon,M8 6x6 A/C
+1064,,,,2,,,,,,,,,,,,,,,,1 Recon,Alvis Strassler A.C.2
+2106,,,,1,,,,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2122,,,,0.5,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+3105,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 AT towed
+4299,,,,1,,,,,,,,,,,,,,,,4 Artillery,"114mm (4.5"") M.17 towed"
+4091,,,,2,,,,,,,,,,,,,,,,4 Artillery,"5.5"" (140mm) Mk. III Gun towed"
+4434,,,,1,,,,,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. Mk.2 field gun
+4220,,,,3,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+5035,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,90mm D.C.A. Mod.1939 AA
+5105,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA towed
+5026,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,37mm modele 1925 AA towed
+5027,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss M.38/39 AA
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply H/T,"M3 Half-Track, Personnel"
+6467,,,,2,,,,,,,,,,,,,,,,6 Supply Truck,3-t. 4x2 Bedord OYD Truck
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Marines
+6540,,,,1,,,,,,,,,,,,,,,,6 Supply Truck,1.5-ton 4x4 Chev G4100 CGO
+180,,,,8,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Foreign Legion
+2,,,,2,,,,,,,,,,,,,,,,0 Infantrty,Infantry
+1,,,,5,,,,,,,,,,,,,,,,0 Infantry,Infantry
+6,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineers
+1,,,,2,,,,,,,,,,,,,,,,0 Infantry,Militia
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,"Cavalry, Machine Gun"
+1022,,,,2,,,,,,,,,,,,,,,,1 Recon,T17 Staghound A/C
+1020,,,,2,,,,,,,,,,,,,,,,1 Recon,M2A1 White S/C
+2122,,,,1,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+2097,,,,1,,,,,,,,,,,,,,,,2 Tank,Valentine I
+4220,,,,3,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+5033,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,20mm Flak 38 AA towed
+5026,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,37mm modele 1925 AA towed
+5027,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss M.38/39 AA
+6002,,,,3,,,,,,,,,,,,,,,,6 Supply Truck,1.5-t. 4x2 Fiat 618 Mil. Col CGO
+2,711,340,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1,711,340,,2,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,904,413,,0.5,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1,904,413,,1,,,,,,,,,,,,,,,,0 Infantry,Militia
+2,907,406,,0.5,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1,907,406,,1,,,,,,,,,,,,,,,,0 Infantry,Militia
+4220,907,406,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+8,944,458,,1,,,,,,,,,,,,,,,,0 Infantry,Paratroops
+2,944,458,,1,,,,,,,,,,,,,,,,0 Infantry,Foreign Legion
+3,944,458,,1,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+2,944,458,,2,,,,,,,,,,,,,,,,0 Infantrty,Infantry
+1,944,458,,2,,,,,,,,,,,,,,,,0 Infantry,Militia
+1020,944,458,,2,,,,,,,,,,,,,,,,1 Recon,M2A1 White S/C
+4220,944,458,,2,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+5026,944,458,,1,,,,,,,,,,,,,,,,5 Anti-Air,37mm modele 1925 AA towed
+6002,944,458,,2,,,,,,,,,,,,,,,,6 Supply Truck,1.5-t. 4x2 Fiat 618 Mil. Col CGO
+2,959,477,,1,,,,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,959,477,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+1,959,477,,1,,,,,,,,,,,,,,,,0 Infantry,Militia
+4220,959,477,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+6,963,461,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+1,963,461,,1,,,,,,,,,,,,,,,,0 Infantry,Militia
+1020,963,461,,2,,,,,,,,,,,,,,,,1 Recon,M2A1 White S/C
+2,946,488,,1,,,,,,,,,,,,,,,,0 Infantry,Foreign Legion
+3,946,488,,1,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+1,946,488,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+1064,946,488,,2,,,,,,,,,,,,,,,,1 Recon,Alvis Strassler A.C.2
+4434,946,488,,1,,,,,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. Mk.2 field gun
+6002,946,488,,1,,,,,,,,,,,,,,,,6 Supply Truck,1.5-t. 4x2 Fiat 618 Mil. Col CGO
+2,1074,512,,2,,,,,,,,,,,,,,,,0 Infantry,Marines
+1,1074,512,,2,,,,,,,,,,,,,,,,0 Infantry,Militia
+1020,1074,512,,1,,,,,,,,,,,,,,,,1 Recon,M2A1 White S/C
+4220,1074,512,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+5026,1074,512,,1,,,,,,,,,,,,,,,,5 Anti-Air,37mm modele 1925 AA towed
+6467,1060,542,,1,,,,,,,,,,,,,,,,6 Supply Truck,3-t. 4x2 Bedord OYD Truck
+2,1060,542,,1,,,,,,,,,,,,,,,,0 Infantry,Foreign Legion
+8,1060,542,,1,,,,,,,,,,,,,,,,0 Infantry,Paratroops
+3,1060,542,,1,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+1064,1060,542,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-Herrington Mk.2 A/C
+4434,1060,542,,1,,,,,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. field gun
+6467,1060,542,,1,,,,,,,,,,,,,,,,6 Supply Truck,3-t. 4x2 Bedord OYD Truck
+1,1060,542,,2,,,,,,,,,,,,,,,,0 Infantry,Militia
+3,1100,489,,1,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+4220,1100,489,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+1064,1100,489,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-Herrington Mk.2 A/C
+3,1100,489,,1,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+1,1100,489,,1,,,,,,,,,,,,,,,,0 Infantry,Militia
+3,,,,1,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+6,,,,0.5,,,,,,,,,,,,,,,,0 Infantry,Engineer
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Marmon-Herrington Mk.2 A/C
+4434,,,,1,,,,,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. field gun
+5027,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss M.38/39 AA
+3,,,,3,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+1,,,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+1064,,,,0.5,,,,,,,,,,,,,,,,1 Recon,Alvis Strassler A.C.2
+4434,,,,1,,,,,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. field gun
+4220,,,,3,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+5027,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss M.38/39 AA
+3,1593,456,,2,,,,,,,,,,,,,,,,0 Infantry,"Infantry, Light (Motorized)"
+6,1593,456,,0.5,,,,,,,,,,,,,,,,0 Infantry,Engineer
+1,1593,456,,3,,,,,,,,,,,,,,,,0 Infantry,Militia
+1024,1593,456,,1,,,,,,,,,,,,,,,,1 Recon,M8 Greyhound A/C
+1020,1593,456,,1,,,,,,,,,,,,,,,,1 Recon,M2A1 White S/C
+4434,1593,456,,1,,,,,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. field gun
+4220,1593,456,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M.05 Krupp field gun
+5026,1593,456,,1,,,,,,,,,,,,,,,,5 Anti-Air,37mm modele 1925 AA towed
+5027,1593,456,,1,,,,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss M.38/39 AA
+6002,1593,456,,1,,,,,,,,,,,,,,,,6 Supply Truck,1.5-t. 4x2 Fiat 618 Mil. Col CGO
+8,,,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+2,,,,2,,,Innfantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. 1 field gun
+5106,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors Mk.1
+2,,,,2,,,Innfantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+4043,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,25-pdr. Mk. 1 field gun

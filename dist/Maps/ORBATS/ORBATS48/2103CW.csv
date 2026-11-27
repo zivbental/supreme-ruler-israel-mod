@@ -1,0 +1,60 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2103,// Ported from 2103CW.csv
+18090,,,,1,,,Mayu,,,,,,,,,,,,,18 Frigate,River
+19350,,,,1,,,Indaw,,,,,,,,,,,,,19 Gunboat,LCG(Medium)
+19350,,,,1,,,Inlay,,,,,,,,,,,,,,
+19350,,,,1,,,Inma,,,,,,,,,,,,,,
+19350,,,,1,,,Inya,,,,,,,,,,,,,,
+19350,,,,1,,,MGB.101,,,,,,,,,,,,,19 Patrol Boat,Burma 83
+19350,,,,1,,,MGB.102,,,,,,,,,,,,,,
+19350,,,,1,,,MGB.103,,,,,,,,,,,,,,
+19350,,,,1,,,MGB.104,,,,,,,,,,,,,,
+19350,,,,1,,,MGB.105,,,,,,,,,,,,,,
+19350,,,,1,,,MGB.106,,,,,,,,,,,,,,
+19350,,,,1,,,MGB.110,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1272,,,,,,,,,,,,,19 Patrol Boat,HDML
+19103,,,,1,,,ML 1299,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1304,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1306,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1369,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1456,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1462,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1463,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1467,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1476,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1478,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1486,,,,,,,,,,,,,,
+19103,,,,1,,,ML 1488,,,,,,,,,,,,,,
+9951,,,,0.5,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire Mk.18
+10082,,,,0.5,,,,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB. Mk. VI (FB.6)
+13021,,,,0.5,,,,,,,,,,,,,,,,13 Recon,Westland Lysander II
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+6,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineers
+2128,,,,1,,,,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2122,,,,1,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. 1
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. 1
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,Humber Mk. 1
+1024,,,,1,,,,,,,,,,,,,,,,1 Recon,M8 Greyhound
+1024,,,,1,,,,,,,,,,,,,,,,1 Recon,M8 Greyhound
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,"Cavalry, Machine Gun"
+1064,,,,1,,,,,,,,,,,,,,,,1 Recon,"Cavalry, Machine Gun"
+4091,,,,1,,,,,,,,,,,,,,,,4 Artillery,"5.5"" Medium Gun"
+4091,,,,1,,,,,,,,,,,,,,,,4 Artillery,"5.5"" Medium Gun"
+4154,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M8 SP How
+4158,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Sexton SP How
+4087,,,,1,,,,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm) Mk. II Gun Towed"
+4027,,,,2,,,,,,,,,,,,,,,,4 Artillery,18-pdr (83.8mm) Mk. IV field gun
+4027,,,,1,,,,,,,,,,,,,,,,4 Artillery,18-pdr (83.8mm) Mk. IV field gun
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,
+48,,,,1,,,,,,,,,,,,,,,,0 Infantry,
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,
+4158,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm Sexton SP How
+5106,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm Bofors Mk.1 Anti-Air
+6101,,,,1,,,,,,,,,,,,,,,,6 Supply,
+25,,,,1,,,,,,,,,,,,,,,,0 Infantry,Militia
+25,,,,1,,,,,,,,,,,,,,,,0 Infantry,Militia
+25,,,,1,,,,,,,,,,,,,,,,0 Infantry,Militia

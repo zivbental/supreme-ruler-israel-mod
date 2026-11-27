@@ -1,0 +1,12 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2607,// Ported from 2607CW.csv
+19350,,,,1,,,,,,,,,,,,,,,,19 Patrol Craft,Argo PC
+19350,,,,4,,,,,,,,,,,,,,,,19 Patrol Boat,Active  PB
+19350,,,,2,,,,,,,,,,,,,,,,19 M.T.B.,Elso 80-ft.
+19350,,,,1,,,,,,,,,,,,,,,,19 Patrol Craft,Argo PC
+19350,,,,4,,,,,,,,,,,,,,,,19 Patrol Boat,Active PB
+9756,,,,0.5,,,,,,,,,,,,,,,,9 Ftr-Interceptor,P-51D Mustang
+10068,,,,0.75,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-39N Airacobra
+14051,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+1,,,,6,,,,,,,,,,,,,,,,0 Infantry,Militia
+6,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer

@@ -1,0 +1,72 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1199,// Ported from 1114CW.csv
+9977,,,,1,,,No. 335 Sdn,,,,,,,,,,,,,10 Ftr-Bomber,Spitfire IXb (Spitfire Mk.9b)
+9977,,,,1,,,No. 337 Sdn,,,,,,,,,,,,,10 Ftr-Bomber,Spitfire IXb (Spitfire Mk.9B)
+10116,,,,1,,,No. 336 (LB) Mira Sdn,,,,,,,,,,,,,12 Bomber,SB2C-5 Helldiver
+12625,,,,1,,,No. 335 Sdn Wellington,,,,,,,,,,,,,13 Recon,Wellington GR. XIII (GR.13)
+13021,,,,1,,,No. 335 Sdn Det Anson,,,,,,,,,,,,,13 Recon,Avro Anson I/XII
+13021,,,,1,,,No. 345 Flight,,,,,,,,,,,,,13 Recon,Auster AOP III
+14051,,,,0.5,,,No. 335 Sdn Det Dakota,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain C.1
+15212,,,,1,,,Amfitriti,,,,,,,,,,,,,15 Submarine,U Class
+15212,,,,1,,,Xifian,,,,,,,,,,,,,15 Submarine,U Class
+15140,,,,1,,,Argonaftis,,,,,,,,,,,,,15 Submarine,V Class
+15140,,,,1,,,Delfin,,,,,,,,,,,,,15 Submarine,V
+15140,,,,1,,,Pipinos,,,,,,,,,,,,,15 Submarine,V
+15140,,,,1,,,Triaina,,,,,,,,,,,,,15 Submarine,V
+17048,,,,1,,,Georgios Averoff,,,,,,,,,,,,,17 Cruiser,Averoff
+17069,,,,1,,,Navarnon,,,,,,,,,,,,,17 Destroyer,Echo
+17069,,,,1,,,Salamis,,,,,,,,,,,,,17 Destroyer,B
+18060,,,,1,,,Apostolis,,,,,,,,,,,,,18 Corvette,Flower
+18060,,,,1,,,Kriezis,,,,,,,,,,,,,18 Corvette,Flower
+18060,,,,1,,,Sakhtouris,,,,,,,,,,,,,18 Corvette,Flower
+18060,,,,1,,,Tompazis,,,,,,,,,,,,,18 Corvette,Flower
+18063,,,,1,,,Aegeon,,,,,,,,,,,,,18 Frigate,Hunt Type 2
+18063,,,,1,,,Kriti,,,,,,,,,,,,,18 Frigate,Hunt Type 2
+18063,,,,1,,,Themistocles,,,,,,,,,,,,,18 Frigate,Hunt Type 2
+18063,,,,1,,,Adrias,,,,,,,,,,,,,18 Frigate,Hunt Type 3
+18063,,,,1,,,Hastings,,,,,,,,,,,,,18 Frigate,Hunt Type 3
+18063,,,,1,,,Kanaris,,,,,,,,,,,,,18 Frigate,Hunt Type 3
+18063,,,,1,,,Miaoulis,,,,,,,,,,,,,18 Frigate,Hunt Type 3
+18063,,,,1,,,Pindos,,,,,,,,,,,,,18 Frigate,Hunt Type 3
+18087,,,,1,,,Armatolos,,,,,,,,,,,,,19 Patrol Ship,Algerine
+18087,,,,1,,,Machitis,,,,,,,,,,,,,19 Patrol Ship,Algerine
+18087,,,,1,,,Navmachos,,,,,,,,,,,,,19 Patrol Ship,Algerine
+18087,,,,1,,,Polemistis,,,,,,,,,,,,,19 Patrol Ship,Algerine
+18087,,,,1,,,Pyropolitis,,,,,,,,,,,,,19 Patrol Ship,Algerine
+18060,,,,1,,P 53,A Laskos,,,,,,,,,,,,,19 Patrol Ship,PGM-9
+18060,,,,1,,P 75,A Pezopoulos,,,,,,,,,,,,,19 Patrol Ship,PGM-9
+18060,,,,1,,P 57,A Meletopoulos,,,,,,,,,,,,,19 Patrol Ship,PGM-9
+18060,,,,1,,P 14,P Arsanoglou,,,,,,,,,,,,,19 Patrol Ship,PGM-9
+18060,,,,1,,P 96,P Chadzikonstandis,,,,,,,,,,,,,19 Patrol Ship,PGM-9
+18060,,,,1,,P 61,P Blessas,,,,,,,,,,,,,19 Patrol Ship,PGM-9
+19061,,,,1,,,Doliana,,,,,,,,,,,,,19 Patrol Craft,Fairmile B
+19061,,,,1,,,Drama,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Elefteron,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Halki,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Kalambaka,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Karpathos,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Karpenissi,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Kassos,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Kastelorizon,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Kos,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Nissiros,,,,,,,,,,,,,,Fairmile B
+19061,,,,1,,,Tilos,,,,,,,,,,,,,,Fairmile B
+20312,,,,1,,,Chios,,,,,,,,,,,,,20 Amphibious,LST 1-510
+20312,,,,1,,,Lemnos,,,,,,,,,,,,,,LST 1-510
+20312,,,,1,,,Samos,,,,,,,,,,,,,,LST 1-510
+20090,,,,1,,,Axios,,,,,,,,,,,,,20 Amphibious,LST (3)
+20090,,,,1,,,Strymon,,,,,,,,,,,,,,LST (3)
+20090,,,,1,,,Alfios,,,,,,,,,,,,,,LST (3)
+20090,,,,1,,,Acheloos,,,,,,,,,,,,,,LST (3)
+20090,,,,1,,,Pinios,,,,,,,,,,,,,,LST (3)
+20090,,,,1,,,Aliakmon,,,,,,,,,,,,,,LST (3)
+2122,,,,2,,,,,,,,,,,,,,,,,M3 Stuart
+2158,,,,4,,,,,,,,,,,,,,,,,M24 Chafee
+4230,,,,5,,,,,,,,,,,,,,,,,M1A1
+1024,,,,1,,,,,,,,,,,,,,,,,M-8 Greyhound
+180,,,,3,,,,,,,,,,,,,,,,,motorized infantry (M3 Scout)
+1020,,,,2,,,,,,,,,,,,,,,,,M2 Half track
+2,,,,10,,,,,,,,,,,,,,,,,inf
+6,,,,2,,,,,,,,,,,,,,,,,Eng
+3119,,,,6,,,,,,,,,,,,,,,,,
+4086,,,,8,,,,,,,,,,,,,,,,,

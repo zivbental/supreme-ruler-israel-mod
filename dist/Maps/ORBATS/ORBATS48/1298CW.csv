@@ -1,0 +1,90 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1298,// Ported from 1298CW.csv
+9781,,,,1,,,3rd Air Flotilla - NAS,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9756,,,,1,,,Eskadrille 722,,,,,,,,,,,,,10 Ftr-Bomber,Spitfire F. Mk.9
+9756,,,,1,,,Eskadrille 725,,,,,,,,,,,,,10 Ftr-Bomber,Spitfire F. Mk. 9
+10074,,,,0.5,,,Eskadrille 720,,,,,,,,,,,,,12 Bomber,Saab 17C
+13027,,,,0.5,,,Eskadrille 721 - Catalina,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+18096,,,,1,,,Willemoes  (P.521),,,,,,,,,,,,,18 Frigate,Najaden
+18096,,,,1,,,Huttfeldt  (P.520),,,,,,,,,,,,,18 Frigate,
+18060,,,,1,,,Holger Danske,,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,Neils Ebbesen,,,,,,,,,,,,,18 Frigate,
+17136,,,,1,,,Thetis  (K.16),,,,,,,,,,,,,18 Corvette,Mod. Flower
+15212,,,,1,,,Stringeren,,,,,,,,,,,,,15 Submarine,British U
+15212,,,,1,,,Storen,,,,,,,,,,,,,15 Submarine,
+15212,,,,1,,,Saelen,,,,,,,,,,,,,15 Submarine,
+19350,,,,1,,,Krabbe,,,,,,,,,,,,,19 Patrol Vessel,Krabbe
+19350,,,,1,,,Bille,,,,,,,,,,,,,,
+19350,,,,1,,,Buhl,,,,,,,,,,,,,,
+19350,,,,1,,,Hammer,,,,,,,,,,,,,,
+19350,,,,1,,,Holm,,,,,,,,,,,,,,
+19350,,,,1,,,Krieger,,,,,,,,,,,,,,
+19350,,,,1,,,T-54,,,,,,,,,,,,,19 M.T.B.,S/Schnellboote
+19350,,,,1,,,T-53,,,,,,,,,,,,,,
+19350,,,,1,,,T-52,,,,,,,,,,,,,,
+19350,,,,1,,,T-51,,,,,,,,,,,,,,
+19350,,,,1,,,T-50,,,,,,,,,,,,,,
+19350,,,,1,,,T-55,,,,,,,,,,,,,,
+19350,,,,1,,,T-56,,,,,,,,,,,,,,
+19350,,,,1,,,T-57,,,,,,,,,,,,,,
+19350,,,,1,,,T-58,,,,,,,,,,,,,,
+19350,,,,1,,,T-59,,,,,,,,,,,,,,
+19350,,,,1,,,T-60,,,,,,,,,,,,,,
+19350,,,,1,,,T-61,,,,,,,,,,,,,,
+19350,,,,1,,,Hvalen,,,,,,,,,,,,,19 Patrol Craft,Hvalen
+19350,,,,1,,,Hogen,,,,,,,,,,,,,,
+19350,,,,1,,,Ornen,,,,,,,,,,,,,,
+1,,,,3,,,Kobenhaven Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,Viborg Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,3,,,Bornholm Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,Albenra Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,Alberg Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1,,,,2,,,Odense Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+25,,,,3,,,Dragoon Bn.,,,,,,,,,,,,,0 Infantry,Bren Infantry Carriers
+25,,,,1,,,Dragoon Bn.,,,,,,,,,,,,,0 Infantry,Bren Infantry Carriers
+25,,,,1,,,Dragoon Bn.,,,,,,,,,,,,,0 Infantry,Bren Infantry Carriers
+7,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer
+7,,,,1,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer
+180,,,,2,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,M3 Half-Track APC
+2,,,,9,,,Life of the Guards Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,12,,,Life of the Guards Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1022,,,,1,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,T17 Staghound I A/C
+1022,,,,1,,,Armored Car Bn.,,,,,,,,,,,,,1 Recon,T17 Staghound I A/C
+1064,,,,1,,,Hussars of the Guard Bn.,,,,,,,,,,,,,1 Recon,"Cavalry, Machine Gun"
+1123,,,,1,,,Scout Car Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. 1 S/C
+1123,,,,1,,,Scout Car Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. 1 S/C
+2122,,,,0.5,,,Light Tank (Recon) Bn.,,,,,,,,,,,,,2 Tank,M3A1 Stuart
+2122,,,,0.5,,,Light Tank (Recon) Bn.,,,,,,,,,,,,,2 Tank,M3A1 Stuart
+2124,,,,3,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A3(75mm)W
+2138,,,,3,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,Cromwell IV (A.27M)
+3045,,,,0.5,,,Anti-Tank Bn. (SP),,,,,,,,,,,,,3 Anti-Tank,M10A1 (17-pdr.) Achilles
+3045,,,,0.5,,,Anti-Tank Bn. (SP),,,,,,,,,,,,,3 Anti-Tank,M10A1 (17-pdr.) Achilles
+3119,,,,2,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank Gun towed
+3119,,,,2,,,Anti-Tank (Towed) Bn.,,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank Gun towed
+4043,,,,4,,,Artillery Bn. (Light),,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. Mk.1 field gun
+4060,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm Mod.36 field gun towed
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm Feldkanone 38 gun towed
+4012,,,,2,,,Artillery (MRL) Bn.,,,,,,,,,,,,,4 Artillery,150mm Nebelwerfer 41 towed MRL
+4126,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,15-cm sIG33 (Sd.Kfz.121)
+4043,,,,3,,,Weapons Support Bn.,,,,,,,,,,,,,4 Artillery,"4.2"" Chemical Mortar"
+4043,,,,3,,,Weapons Support Bn.,,,,,,,,,,,,,4 Artillery,"4.2"" Chemical Mortar"
+4168,,,,2,,,Indep. Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest SPG
+4043,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L28 Rheinmetall M.18M How
+4434,,,,4,,,Artillery Bn. (Light),,,,,,,,,,,,,4 Artillery,87.6mm/25-pdr. Mk. II field gun
+5030,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935 AA towed
+5030,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935 AA towed
+5030,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935 AA towed
+5030,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935 AA towed
+5030,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M1935 AA towed
+5045,,,,1,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 Anti-Air
+5045,,,,2,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 Anti-Air
+5045,,,,1,,,Anti-Aircraft (Medium) Bn.,,,,,,,,,,,,,5 Anti-Air,88mm Flak 36/37 Anti-Air
+5106,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+5106,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+5106,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+5106,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+5106,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+6002,,,,1,,,Half-Track Supply Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track
+6002,,,,2,,,Transportation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+6002,,,,1,,,Weasel Cargo Bn.,,,,,,,,,,,,,6 Supply,M29C Weasel Cargo Vehicle
+6002,,,,1,,,Prime Mover Bn.,,,,,,,,,,,,,6 Support,M5 Medium Cargo/Prime Mover

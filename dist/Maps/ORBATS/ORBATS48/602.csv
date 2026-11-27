@@ -1,0 +1,6 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 602,// Kingdom of Iraq (1947)
+2,1100,247,Baghdad,6,A,,Royal Iraqi Infantry Divisions,,,,,,,,,,,,,,Royal Iraqi Infantry Divisions
+1064,1100,247,Baghdad,2,A,,Iraqi Armored Car Regiments,,,,,,,,,,,,,,Iraqi Armored Car Regiments
+4043,1100,247,Baghdad,2,A,,Iraqi Artillery Brigades,,,,,,,,,,,,,,Iraqi Artillery Brigades
+9977,1100,247,Baghdad,2,A,,Royal Iraqi Air Force Squadron,,,,,,,,,,,,,,Royal Iraqi Air Force Squadron

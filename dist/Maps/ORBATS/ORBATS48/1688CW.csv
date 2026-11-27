@@ -1,0 +1,60 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1688,// Ported from 1688CW.csv
+12127,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-25D Mitchell
+12127,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+9781,,,,1,,,No. 327 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteror F.Mk.4
+9781,,,,1,,,No. 322 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,No. 323 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F.Mk.4
+9977,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF Mk. IX (LF.9)
+14118,,,,1,,,,,,,,,,,,,,,,14 Transport,C-54A Skymaster
+12127,,,,0.5,,,No. 18 Squadron,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+12127,,,,0.5,,,,,,,,,,,,,,,,,
+12127,,,,1,,,No. 16 Squadron,,,,,,,,,,,,,12 Bomber,B-25D Mitchell
+9962,,,,0.5,,,No. 120 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-40N Warhawk
+9962,,,,0.5,,,,,,,,,,,,,,,,,P-40N Warhawk
+9756,,,,1,,,No. 121 Squadron,,,,,,,,,,,,,10 Ftr-Bmber,P-51D Mustang
+9756,,,,1,,,No. 122 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+13021,,,,1,,,RNNAS Patrol Sdn.,,,,,,,,,,,,,13 MPA,PBY-5 Catalina
+2,,,,0.5,,,RNNAS Patrol - Flt A,,,,,,,,,,,,,,PBY-5 Catalina
+2,,,,0.5,,,RNNAS Patrol Flt B,,,,,,,,,,,,,,PBY-5 Catalina
+14051,,,,1,,,No. 19 Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,No. 20 Squadron,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,8 Squadron  (MLD),,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+13021,,,,1,,,No. 17 (AOP) Squadron,,,,,,,,,,,,,13 Recon,L-4J Piper Cub
+2,,,,1,,,,,,,,,,,,,,,,,L-4
+2,,,,1,,,,,,,,,,,,,,,,,L-4
+2,,,,1,,,,,,,,,,,,,,,,,L-4
+2,,,,1,,,,,,,,,,,,,,,,,L-4
+9977,,,,1,,,322 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F.Mk.IX  (F. Mk.9)
+13021,,,,0.5,,,6 ARVA Flt A,,,,,,,,,,,,,,Auster III
+13021,,,,0.5,,,6 ARVA Flt B,,,,,,,,,,,,,,Auster III
+10103,,,,0.5,,,RNNAS Fury Flt,,,,,,,,,,,,,9 Ftr-Interceptor,Sea Fury F. Mk. 10 (Mk.50)
+9809,,,,1,,,RNNAS NF Flight,,,,,,,,,,,,,9 Ftr-Night,Firefly NF Mk.5
+9051,,,,2,,,No. 861 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Firefly F.R. MK.4
+9712,,,,1,,,No. 860 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Firefly F. Mk.1
+13382,,,,1,,,No. 331 Squadron,,,,,,,,,,,,,13 MPA,PBY-4B  (PB2B-1/2)
+13382,,,,1,,,No. 332 Squadron,,,,,,,,,,,,,13 MPA,PBY-4B (PB2B-1/2)
+13021,,,,1,,,No. 333 Squadron,,,,,,,,,,,,,13 MPA,PBY-5 Catalina
+13382,,,,2,,,No. 321 Squadron - Liberator Flt,,,,,,,,,,,,,13 MPA,PB4Y-1 Liberator (GR.VI)
+16101,,,,1,,,Karel Doorman  (R 81),,,,,,,,,,,,,16 Carriers,Colossus
+17713,,,,1,,,Tromp,,,,,,,,,,,,,17 Cruiser,Tromp
+17713,,,,1,,,Jacob van Heemskerck,,,,,,,,,,,,,,
+17122,,,,1,,,Evertsen  (J-2),,,,,,,,,,,,,17 Destroyer,S/Savage
+17122,,,,1,,,Kortenaer  (J-6),,,,,,,,,,,,,,
+17122,,,,1,,,Piet Hein  (J-4),,,,,,,,,,,,,,
+17123,,,,1,,,Banckert  (J-1),,,,,,,,,,,,,17 Destroyer,Q/Quilliam
+17120,,,,1,,,Van Galen  (J-3),,,,,,,,,,,,,17 Destroyer,"British ""L/N"" class"
+17120,,,,1,,,Tjerk Hiddes  (J-5),,,,,,,,,,,,,,
+18060,,,,1,,,Johan Maurits  (PF-1),,,,,,,,,,,,,18 Frigate,River
+18045,,,,1,,,Ceram,,,,,,,,,,,,,18 Corvette,Bathurst
+18045,,,,1,,,Batjan,,,,,,,,,,,,,,
+18045,,,,1,,,Boeroe,,,,,,,,,,,,,,
+18045,,,,1,,,Ternate,,,,,,,,,,,,,,
+18045,,,,1,,,Banda,,,,,,,,,,,,,,
+18045,,,,1,,,Tidore,,,,,,,,,,,,,,
+18045,,,,1,,,Ambon,,,,,,,,,,,,,,
+18045,,,,1,,,Morotai,,,,,,,,,,,,,,
+15192,,,,1,,,O-21,,,,,,,,,,,,,15 Submarines,O-21
+2,,,,1,,,O-23,,,,,,,,,,,,,,
+2,,,,1,,,O-24,,,,,,,,,,,,,,
+2,,,,1,,,O-27,,,,,,,,,,,,,,

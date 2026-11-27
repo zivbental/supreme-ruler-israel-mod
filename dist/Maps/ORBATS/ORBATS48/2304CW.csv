@@ -1,0 +1,47 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2304,// Ported from 2304CW.csv
+10089,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-35 Thunderbolt (-40)
+10046,,,,0.75,,,,,,,,,,,,,,,,12 Bomber,A-24B Dauntless
+13027,,,,1,,,,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+13195,,,,1,,,,,,,,,,,,,,,,13 MPA,OS3U-3 Kingfisher
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+17824,,,,1,,,Almirante Latorre,,,,,,,,,,,,,17 Battleship,Almirante Latorre
+17059,,,,1,,,Orelia  (D-O),,,,,,,,,,,,,,
+17059,,,,1,,,Riquelme  (D-R),,,,,,,,,,,,,,
+17059,,,,1,,,Hyatt  (D-H),,,,,,,,,,,,,,
+17059,,,,1,,,Aldea  (D-A),,,,,,,,,,,,,,
+17059,,,,1,,,Videla  (D-V),,,,,,,,,,,,,,
+18060,,,,1,,,Covadonga  (F-1),,,,,,,,,,,,,17 Frigate,Canadian River
+18060,,,,1,,,Esmeralda  (F-2),,,,,,,,,,,,,,
+18060,,,,1,,,Iquique  (F-3),,,,,,,,,,,,,,
+18060,,,,1,,,Casma  C-1),,,,,,,,,,,,,17 Corvette,Canadian Flower
+18060,,,,1,,,Chipana  (C-2),,,,,,,,,,,,,,
+18060,,,,1,,,Papudo  (C-3),,,,,,,,,,,,,,
+15107,,,,1,,,Captain O'Brien,,,,,,,,,,,,,15 Submarine,O'Brien
+15107,,,,1,,,Captain Thompson,,,,,,,,,,,,,,
+15107,,,,1,,,Almirante Simpson,,,,,,,,,,,,,,
+15110,,,,1,,,Gualcoda  (H.1),,,,,,,,,,,,,15 Submarine,Holland (US)
+15110,,,,1,,,Guale  (H.4),,,,,,,,,,,,,,
+15110,,,,1,,,Quidara  (H.5),,,,,,,,,,,,,,
+15110,,,,1,,,Fresia  (H.6),,,,,,,,,,,,,,
+17059,,,,1,,,Serrano  (D-S),,,,,,,,,,,,,17 Destroyer,Serrano
+20315,,,,1,,,Aspirante Goicolea (LSM-89),,,,,,,,,,,,,20 Amphibious,LSM-1
+20315,,,,1,,,Aspirante Izaza (LSM-91),,,,,,,,,,,,,,
+20315,,,,1,,,Aspirante Morel (LSM-92),,,,,,,,,,,,,,
+23,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+1025,,,,1,,,,,,,,,,,,,,,,1 Recon,M8 6x6 Cavalry Recon Bn.
+2122,,,,1,,,,,,,,,,,,,,,,2 Tank,M3A1 Stuart Tank Bn.
+4156,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M7 Priest SPH
+4086,,,,2,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 Artillery Bns.
+5106,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1A1
+5031,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Oerlikon Mk.1 AA [Mk.IV]
+23,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer Bn.
+3341,,,,1,,,,,,,,,,,,,,,,3 Anti-Tank,106mm M40A1 RR Bn.
+4086,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 Artillery Bns.
+23,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+4086,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 Artillery Bn
+23,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer
+5030,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M.1935
+5037,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Q.F. Mk.III AA"
+5030,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M.1935

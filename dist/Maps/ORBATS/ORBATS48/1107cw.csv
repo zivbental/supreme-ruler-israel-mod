@@ -1,0 +1,16 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1107,// Ported from 1107cw.csv
+9960,,,,2,,,101 Fighter Sdn.,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-6
+9960,,,,2,,,102 Fighter Sdn.,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-14
+9136,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9  [version?]
+9198,,,,0.75,,,102 Recon Sdn.,,,,,,,,,,,,,13 Recon,Me-109G-10/R2
+14049,,,,2,,,,,,,,,,,,,,,,14 Transport,Ju-52/3m
+2134,,,,3,,,,,,,,,,,,,,,,,T-34/85
+1,,,,6,,,,,,,,,,,,,,,,,Militia
+2,,,,3,,,,,,,,,,,,,,,,,Infantry
+180,,,,1,,,,,,,,,,,,,,,,,motorized infantry
+180,,,,4,,,,,,,,,,,,,,,,,Halftrack
+1005,,,,2,,,,,,,,,,,,,,,,,cavalry
+3112,,,,2,,,,,,,,,,,,,,,,,ZIS-3
+5100,,,,3,,,,,,,,,,,,,,,,,37mm AA
+3138,,,,2,,,,,,,,,,,,,,,,,PAK 40 75mm

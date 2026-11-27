@@ -1,0 +1,7 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 615,// Ported from 1389_615CW.csv
+10167,1124,351,,1,,,No.8 Squadron,,,,,,,,,,,,,12 Bomber,Brigand B. Mk. 2
+14051,1124,351,,1,,,No. 78 (Transport) Squadron,,,,,,,,,,,,,14 Transport,C-48B Skytrain
+1064,1124,351,,1,,,10th Armored Car Squadron,,,,,,,,,,,,,11 Recon,Humber Mk.1 A/C
+1122,1124,351,,1,,,66th Field Squadron,,,,,,,,,,,,,11 Recon,Daimler Light A/C
+2,1124,351,,1,,,1st Bn Seaforth Highlanders,,,,,,,,,,,,,0 Infantry,

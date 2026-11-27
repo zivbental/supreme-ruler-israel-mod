@@ -1,0 +1,38 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1801,// Ported from 1801CW.csv
+9756,,,,1,,,No. 1 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+9756,,,,1,,,No. 2 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+9756,,,,1,,,No. 3 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Pilatus D-3801
+9960,,,,1,,,No. 4 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Donier-W. Me-109E-3
+9960,,,,1,,,No. 5 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-4/6
+9960,,,,1,,,No. 10 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Donier-W. Me-109E-3
+9960,,,,1,,,No. 11 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-4/6
+9960,,,,1,,,No. 13 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Donier-W. Me-109E-3
+9960,,,,1,,,No. 14 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-4/6
+9756,,,,1,,,No. 16 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+9960,,,,1,,,No. 17 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Donier-W. Me-109E-3
+9756,,,,0.5,,,No. 19 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+9960,,,,1,,,No. 21 Squadron,,,,,,,,,,,,,9 Ftr-Interceptor,Donier-W Me-109E-3
+10043,,,,1,,,No. 7 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Pilatus C.3603
+10043,,,,1,,,No. 8 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Pilatus C.3603
+10043,,,,1,,,No. 9 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Pilatus C.3603
+10105,,,,0.5,,,No. 9 Squadron,,,,,,,,,,,,,10 Str-Bomber,Vampire F. Mk.1
+10043,,,,0.5,,,No. 22 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Pilatus C-3603
+10043,,,,0.5,,,No. 23 Squadron,,,,,,,,,,,,,10 Ftr-Bomber,Pilatus C-3603
+13811,,,,1,,,No. 30(R) Squadron,,,,,,,,,,,,,13 Recon,Fokker C.V-E (C-35)
+13811,,,,1,,,No. 31(R) Squadron,,,,,,,,,,,,,13 Recon,Fokker C.V-E (C-35)
+13168,,,,1,,,No. 32(R) Squadron,,,,,,,,,,,,,13 Recon,Fiesler Fi-156C Storch
+13168,,,,1,,,No. 33(R) Squadron,,,,,,,,,,,,,13 Recon,Fiesler Fi-156C Storch
+2,,,,20,,,,,,,,,,,,,,,,0,Infantry
+1,,,,25,,,,,,,,,,,,,,,,0,Militia
+1022,,,,3,,,,,,,,,,,,,,,,1,T-17 Staghound
+1005,,,,5,,,,,,,,,,,,,,,,1,cavalry
+2068,,,,2,,,,,,,,,,,,,,,,2,R35
+2224,,,,3,,,,,,,,,,,,,,,,2,Panzer 38
+3037,,,,4,,,,,,,,,,,,,,,,3,Hetzer 138/2 modified
+3105,,,,8,,,,,,,,,,,,,,,,3,47mm AT
+4074,,,,7,,,,,,,,,,,,,,,,4,Bofors 105 howitzer
+4152,,,,5,,,,,,,,,,,,,,,,4,
+4220,,,,5,,,,,,,,,,,,,,,,4,1939 krupp 75mm
+5060,,,,6,,,,,,,,,,,,,,,,5,Schneider 75mm AA
+5106,,,,12,,,,,,,,,,,,,,,,5,Bofors 40mm AA

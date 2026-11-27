@@ -1,0 +1,48 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1109,// Ported from 1189CW.csv
+9764,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia S.92 (Me-262A-1) Turbina
+9764,,,,0.5,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia S.92 (Me-262B-1) Turbina
+9295,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yakovlev Yak-23
+9685,,,,1,,,1st Fighter Regiment,,,,,,,,,,,,,9 Ftr-interceptor,Lavochkin La-5FN
+9730,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Lavochkin La-7
+9618,,,,1,,,310th Fighter Sdn.,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF XIVe  (LF.Mk.14e)
+9618,,,,1,,,312th Fighter Sdn.,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF XIVe  (LF Mk.14e)
+9618,,,,1,,,313th Fighter Sdn.,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF XIVe (LF Mk. 14e)
+9960,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia C.10   (Me-109G/DB 605)
+9960,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia C.10 (Me-109-G/DB 605)
+9960,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia S.199  (Me-109G/Jumo 211F)
+9960,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia S.199 (Me-109G/Jumo 211F)
+9960,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia S.199 (Me-109G/Jumo 211F)
+9960,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia S.199 (Me-109G/Jumo 211F)
+9198,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia CS-99 (Me-109G-12)
+9198,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Avia CS-99 (Me-109G-12)
+10038,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB.Mk.6
+10038,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB.Mk.6
+10051,,,,0.5,,,41st Bomber-Recon Regt,,,,,,,,,,,,,12 Bomber,Petlyakov Pe-2FT
+10051,,,,0.5,,,43rd Bomber-Recon Regt,,,,,,,,,,,,,12 Bomber,Petlyakov Pe-2FT
+10051,,,,0.5,,,44th Bomber-Recon Regt,,,,,,,,,,,,,12 Bomber,Petlyakov Pe-2FT
+10044,,,,1,,,"3rd Attack Regiment (""Ostrava"")",,,,,,,,,,,,,,Ilyushin Il-2
+13021,,,,1,,,,,,,,,,,,,,,,13 Recon,Focke-Wulf Fw-189
+13168,,,,1,,,,,,,,,,,,,,,,13 Recon,Fieseler Fi.156 Storch
+13168,,,,1,,,,,,,,,,,,,,,,13 Recon,Fieseler Fi.156 Storch
+13168,,,,1,,,,,,,,,,,,,,,,13 Recon,Fieseler Fi.156 Storch
+14051,,,,1.5,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+14049,,,,1,,,,,,,,,,,,,,,,14 Transport,Junker Ju-52/3m
+14049,,,,1,,,,,,,,,,,,,,,,14 Transport,Junker Ju-52/3m
+14051,,,,0,,,,,,,,,,,,,,,,14 Transport,Li-2
+2,,,,11,,,,,,,,,,,,,,,,0,Infantry
+180,,,,3,,,,,,,,,,,,,,,,0,Halftracks
+1,,,,1,,,,,,,,,,,,,,,,0,Mountain Infantry
+6,,,,1,,,,,,,,,,,,,,,,0,Engineers
+2,,,,3,,,,,,,,,,,,,,,,0,Mounted Infantry
+1005,,,,4,,,,,,,,,,,,,,,,1,Cavalry
+1019,,,,6,,,,,,,,,,,,,,,,1,Motorcycles
+2154,,,,9,,,,,,,,,,,,,,,,2,T-34/85
+4081,,,,3,,,,,,,,,,,,,,,,,Skoda 210mm
+4049,,,,7,,,,,,,,,,,,,,,,,Skoda 149mm
+4074,,,,6,,,,,,,,,,,,,,,,,Skoda 105mm
+3138,,,,6,,,,,,,,,,,,,,,,,PAK 40 75mm
+3242,,,,6,,,,,,,,,,,,,,,,3,SU-100
+4096,,,,6,,,,,,,,,,,,,,,,4,D-44 85 mm anti-tank gun
+5108,,,,5,,,,,,,,,,,,,,,,5,ZPU-2 / ZPU-4 anti-aircraft
+2344,,,,0,,,,,,,,,,,,,,,,2,AH-IV (known Design)

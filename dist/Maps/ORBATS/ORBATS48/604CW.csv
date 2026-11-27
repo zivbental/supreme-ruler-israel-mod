@@ -1,0 +1,5 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 604,// Ported from 604CW.csv
+2,,,,3,,,,,,,,,,,,,,,,,inf
+3,,,,1,,,,,,,,,,,,,,,,,mounted inf
+1064,,,,1,,,,,,,,,,,,,,,,,Humber Rec

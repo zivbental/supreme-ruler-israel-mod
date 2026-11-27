@@ -1,0 +1,109 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2301,// Ported from 2301CW.csv
+17183,,,,1,,,ARA Pueyrredón,,,,,,,,,,,,,,Giuseppe Garibaldi Class
+17822,,,,1,,,Rivadavia,,,,,,,,,,,,,17 Battleship,Rivadavia
+17822,,,,1,,,Moreno,,,,,,,,,,,,,,
+17677,,,,1,,,Almirante Brown,,,,,,,,,,,,,17 Cruiser,Alm. Brown
+17677,,,,1,,,Veinticinco de Mayo,,,,,,,,,,,,,,
+17136,,,,1,,,La Argentina,,,,,,,,,,,,,17 Cruiser,La Argentina
+17136,,,,1,,,Buenos Aires  (E.6),,,,,,,,,,,,,17 Destroyer,Buenos Aires
+17136,,,,1,,,Enire Rioz  (E.7),,,,,,,,,,,,,,
+17136,,,,1,,,San Juan  (E.9),,,,,,,,,,,,,,
+17136,,,,1,,,San Luiz  (E.10),,,,,,,,,,,,,,
+17136,,,,1,,,Misiones  (E.11),,,,,,,,,,,,,,
+17136,,,,1,,,Santa Cruz  (E.12),,,,,,,,,,,,,,
+17061,,,,1,,,Mendoza  (E.3),,,,,,,,,,,,,17 Destroyer,Mendoza
+17061,,,,1,,,La Rioja  (E.4),,,,,,,,,,,,,,
+17061,,,,1,,,Tucuman  (E.5),,,,,,,,,,,,,,
+17054,,,,1,,,Cervantes  (E.1),,,,,,,,,,,,,17 Destroyer,Churruca class
+17054,,,,1,,,Juan de Garay  (E.2),,,,,,,,,,,,,,
+18063,,,,1,,,Catamarco  (FF-1),,,,,,,,,,,,,18 Frigate,Hunt  (Type 1)
+18063,,,,1,,,Cordova  (FF-2),,,,,,,,,,,,,,
+18063,,,,1,,,Jujuy  (FF-3),,,,,,,,,,,,,,
+18063,,,,1,,,La Plata (FF-4),,,,,,,,,,,,,,
+15193,,,,1,,,Salta,,,,,,,,,,,,,15 Submarine,Cavallini
+15193,,,,1,,,Santa Fe,,,,,,,,,,,,,,http://en.wikipedia.org/wiki/Argentine_Submarine_Force
+15193,,,,1,,,Santiago del Estero,,,,,,,,,,,,,,
+18060,,,,1,,,Hercules,,,,,,,,,,,,,18 Frigate,River
+18290,,,,1,,,Heroina,,,,,,,,,,,,,18 Frigate,Tacoma
+18290,,,,1,,,Sarandi,,,,,,,,,,,,,,
+18290,,,,1,,,Trinidad,,,,,,,,,,,,,,
+18060,,,,1,,,Republica,,,,,,,,,,,,,18 Corvette,Flower
+19350,,,,1,,,Pinedo  (M.6),,,,,,,,,,,,,18 Patrol Ship,Pinedo
+19350,,,,1,,,Bathurst  (M.1),,,,,,,,,,,,,,
+19350,,,,1,,,Thorne  (M.8),,,,,,,,,,,,,,
+9781,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9781,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Meteor F. Mk.4
+9729,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Fiat G.55 Centauro
+9729,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Fiat G.55
+9729,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Fiat G.55
+12119,,,,1,,,,,,,,,,,,,,,,12 Bomber,Lancaster B. Mk.1
+13027,,,,0.5,,,Esquadron 3,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+13027,,,,0.5,,,Esquadron 2,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+14055,,,,1,,,,,,,,,,,,,,,,14 Transport,C-54A Skymaster
+14130,,,,2,,,,,,,,,,,,,,,,14 Transport,Viking C. Mk.2
+14092,,,,2,,,,,,,,,,,,,,,,14 Transport,Freighter Mk.41M
+14049,,,,0.5,,,,,,,,,,,,,,,,14 Transport,Junker JU-52/3m
+9768,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,F6F-5 Hellcat
+13026,,,,1,,,,,,,,,,,,,,,,13 MPA,JRF-4/5 Goose
+13195,,,,0.5,,,,,,,,,,,,,,,,13 MPA,OS2U-3 Kingfisher
+13020,,,,1,,,,,,,,,,,,,,,,13 MPA,Vought V.142 Corsair
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Frontier Bn.
+2,,,,4,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,6,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Frontier Bn.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,6,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,9,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Frontier Bn.
+2,,,,9,,,,,,,,,,,,,,,,0 Infantry,Infantry
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Frontier Bns.
+6,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry
+6,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry
+6,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineers
+7,,,,0,,,,,,,,,,,,,,,,0 Engineer,Engineers
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineers
+7,,,,0,,,,,,,,,,,,,,,,0 Infantry,Engineers
+7,,,,0.5,,,,,,,,,,,,,,,,0 Infantry,Engineers
+1019,,,,1,,,,,,,,,,,,,,,,1 Recon,Motorcycle Recon Bn.(-)
+1019,,,,1,,,,,,,,,,,,,,,,1 Recon,Motorcycle Recon. Bn.
+1025,,,,1,,,,,,,,,,,,,,,,1 Recon,M8A1 Cavalry Recon Bn.
+1025,,,,0.5,,,,,,,,,,,,,,,,1 Recon,M8A1 Cavalry Recon Bn.
+1064,,,,0.5,,,,,,,,,,,,,,,,1 Recon,Humber 4x4 Recon A/C
+4043,,,,1,,,,,,,,,,,,,,,,4 Artillery,155mm M1918M1 Upgrade
+1122,,,,0.5,,,,,,,,,,,,,,,,1 Recon,Daimler Mk.I/II A/C
+2122,,,,1,,,,,,,,,,,,,,,,2 Tank,M3A1 Stuart
+3105,,,,0.5,,,,,,,,,,,,,,,,3 Anti-Tank,37mm M1A1 towed AT
+4025,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M1909 Mtn How
+4043,,,,1,,,,,,,,,,,,,,,,4 Artillery,25-pdr. Mk.1 field gun
+4084,,,,2,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+4084,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How.
+4086,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1
+4086,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 How
+4012,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 towed How
+4156,,,,1,,,,,,,,,,,,,,,,4 Artillery,M7A1 Priest SPH
+4043,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm T30 HT Motor Carriage
+5030,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA
+5030,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA
+5030,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA
+5030,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA
+5030,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA
+5030,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA
+5106,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+5106,,,,1,,,,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+6540,,,,2,,,,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 Cargo
+6540,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 CGO
+6540,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 CGO
+6540,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 Cargo
+2,,,,2,,,Marine Bn.,,,,,,,,,,,,,0 Infantry,Naval Infantry
+2,,,,2,,,Marine Bn.,,,,,,,,,,,,,0 Infantry,Naval Infantry
+149,,,,0.5,,,Amphibious Tractor Bn.,,,,,,,,,,,,,0 Infantry,AMTRAC LVT-1
+4084,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How.
+5030,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA towed
+5030,,,,2,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA towed
+6540,,,,0.5,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 Cargo
+6540,,,,0.5,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 Cargo

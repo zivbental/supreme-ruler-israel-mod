@@ -1,0 +1,109 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1901,// Ported from 1901CW.csv
+9962,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-40N Warhawk
+9756,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,P-51D Mustang
+9756,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,P-51D Mustang
+9756,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,P-51D Mustang
+9756,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,P-51D Mustang
+10082,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB.XXVI (FB.26)
+10089,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-47D Thunderbolt
+10089,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-47N Thunderbolt
+10089,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-47N Thunderbolt
+10089,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-47N Thunderbolt
+10096,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-38L Lightning
+12115,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-24J Liberator
+12115,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-24M/N Liberator
+12127,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-25C/D Mitchell
+12127,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+13021,,,,0.5,,,12 Recon Sdn - Det A,,,,,,,,,,,,,13 Recon,Stinson V-76 / L-5 Sentinel
+13021,,,,0.5,,,12 Recon Sdn - Det B,,,,,,,,,,,,,13 Recon,Stinson V-76 / L-5 Sentinel
+13021,,,,0.5,,,12 Recon Sdn - Det C,,,,,,,,,,,,,13 Recon,Stinson V-76 / L-5 Sentinel
+13021,,,,0.5,,,12 Recon Sdn - Det D,,,,,,,,,,,,,13 Recon,Stinson V-76 / L-5 Sentinel
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47D Skytrain C.4
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain C.1
+14118,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-54A Skymaster
+14055,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-87 Liberator Transport
+14121,,,,1,,,,,,,,,,,,,,,,14 Transport,C-46D Commando
+14121,,,,1,,,,,,,,,,,,,,,,14 Transport,C-46A Commando
+14121,,,,1,,,,,,,,,,,,,,,,14 Transport,C-46A Commando
+17280,,,,1,,,Tai Ho  (DE-23),,,,,,,,,,,,,18 Destroyer Escort,Bostwick
+17280,,,,1,,,Tai Chao  (DE-26),,,,,,,,,,,,,,
+17280,,,,1,,,Tai Hu  (DE-25),,,,,,,,,,,,,,
+17280,,,,1,,,Tai Tsang  (DE-24),,,,,,,,,,,,,,
+18086,,,,1,,,Tai Kang  (DE-21),,,,,,,,,,,,,18 Destroyer Escort,Evarts
+17136,,,,1,,,Hsin Yang  (DE-15),,,,,,,,,,,,,18 Destroyer Escort,Mod. Matsu
+19350,,,,1,,,Chien Fang   (PC-400),,,,,,,,,,,,,19 Patrol Craft,PC-173-ft.
+19350,,,,1,,,Fu Kiang  (PC-105),,,,,,,,,,,,,19 Patrol Craft,PC-173-ft.
+19350,,,,1,,,Wu Sung  (PC-593),,,,,,,,,,,,,19 Patrol Craft,PC-173-ft.
+19350,,,,1,,,PC-595,,,,,,,,,,,,,19 Patrol Craft,PC-173-ft.
+19350,,,,1,,,Chialing  (PC-1247),,,,,,,,,,,,,19 Patrol Craft,PC-173-ft.
+19350,,,,1,,,PC-1549,,,,,,,,,,,,,19 Patrol Craft,PC-173-ft.
+2,,,,3,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,
+1,,,,3,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,
+1,,,,2,,,Fortress Infantry Bn.,,,,,,,,,,,,,0 Infantry,Fortress Infantry
+1020,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 8x8 A/C
+2122,,,,1,,,Light Tank Bn.,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+3035,,,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M6 GMC AT
+4247,,,,2,,,Light Howitzer Bn.,,,,,,,,,,,,,4 Artillery,74mm Krupp T.R. 18 How
+4034,,,,2,,,Light Howitzer Bn.,,,,,,,,,,,,,4 Artillery,77mm M.1915 field gun
+4154,,,,1,,,SP Howitzer Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SPH
+5025,,,,1,,,"Medium Anti-Aircraft Bn,",,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 Towed AA
+5030,,,,3,,,Light Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M.1935 AA
+3,,,,1,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,
+25,,,,2,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,T-16/Mk.1 Carden Lloyd
+2,,,,6,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,
+2106,,,,1,,,Medium Tank Bn.,,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2122,,,,2,,,Light Tank Bn.,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+3035,,,,2,,,Anti-Tank B.,,,,,,,,,,,,,3 Anti-Tank,37mm M6 GMC AT
+4247,,,,1,,,SP Artillery Bn.,,,,,,,,,,,,,4 Artillery,T3 (75mm) SP How GMC
+4087,,,,1,,,Heavy Howitzer Bn.,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm)/L43 M1 How"
+4055,,,,1,,,Medium Mortar Bn.,,,,,,,,,,,,,4 Mortar,90mm J-94 Mortar
+4084,,,,2,,,Mountain Gun Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+5106,,,,1,,,Light Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/60 Bofors M1 Towed AA
+5030,,,,2,,,Light Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M.1935 Towed AA
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 M5-6 International
+180,,,,1,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,
+25,,,,1,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,T-16/Mk.1 Carden Lloyd
+2,,,,6,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,
+1024,,,,1,,,Reconnaisance Bn.,,,,,,,,,,,,,1 Recon,M8 8x8 A/C
+2124,,,,1,,,Medium Tank Bn.,,,,,,,,,,,,,2 Tank,M4A3 (75) W Sherman
+2122,,,,1,,,Light Tank Bn.,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+3030,,,,1,,,SP Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,"3"" M10/M10A1 SP AT"
+3035,,,,1,,,Anti-Tank B.,,,,,,,,,,,,,3 Anti-Tank,37mm M6 GMC AT
+4087,,,,1,,,Heavy Howitzer Bn.,,,,,,,,,,,,,4 Artillery,"4.5"" (114mm)/L43 M1 How"
+4055,,,,1,,,Medium Mortar Bn.,,,,,,,,,,,,,4 Mortar,90mm J-94 Mortar
+4084,,,,2,,,Mountain Gun Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+5106,,,,1,,,Light Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/60 Bofors M1 Towed AA
+5030,,,,2,,,Light Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M.1935 Towed AA
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 M5-6 International
+2,,,,6,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,
+1,,,,3,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,
+1024,,,,1,,,Reconnaisance Bn.,,,,,,,,,,,,,1 Recon,M8 8x8 A/C
+3035,,,,2,,,Anti-Tank B.,,,,,,,,,,,,,3 Anti-Tank,37mm M6 GMC AT
+4012,,,,1,,,Medium Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm M2A1 How Towed
+4154,,,,1,,,SP Artillery Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SPH
+4043,,,,1,,,MRL Battalion,,,,,,,,,,,,,4 MRL,"4.5"" (114mm) T-27 Truck MRL"
+4043,,,,3,,,Light Artillery Bn.,,,,,,,,,,,,,4 Artillery,70mm J-92 M.1932 Infantry Gun
+5106,,,,3,,,Light Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,25mm J-96 Twin AA
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,2.5-ton 6x6 M34 Truck
+5106,,,,2,,,indep. Light AA Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/60 Bofors M1 Towed AA
+5106,,,,1,,,Indep. Light AA Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/60 Bofors M1 Towed AA
+5106,,,,1,,,Indep. Light AA Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/60 Bofors M1 Towed AA
+5106,,,,1,,,Indep. Light AA Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/60 Bofors M1 Towed AA
+5025,,,,2,,,Medium Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,75mm Bofors M.29 Towed AA
+5044,,,,1,,,Medium Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,90mm M1 Towed AA
+5044,,,,1,,,Medium Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,90mm M1 Towed AA
+2,,,,2,,,Indep. Mountain Inf. Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,2,,,Indep. Mountain Inf. Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,2,,,Marine Bn.,,,,,,,,,,,,,0 Infantry,Marines
+2,,,,2,,,Marine Bn.,,,,,,,,,,,,,0 Infantry,Marines
+149,,,,1,,,Amphibious Tractor Bn.,,,,,,,,,,,,,0 Infantry,LVT-1 AMTRAC
+1020,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M2A1 White Scout Car
+1024,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 8x8 A/C
+4247,,,,1,,,SP Artillery Bn.,,,,,,,,,,,,,4 Artillery,T3 (75mm) SP How GMC
+4062,,,,2,,,Light Artillery Bn.,,,,,,,,,,,,,4 Artillery,105mm LwG Mk.1 Towed How
+4084,,,,2,,,Mountain Gun Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+5106,,,,2,,,Light Anti-Aircraft Bn.,,,,,,,,,,,,,5 Anti-Air,25mm J-96 Twin AA
+6002,,,,1,,,Transport-Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x4 M5-6 International
+7,,,,2,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer
+6,,,,3,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer

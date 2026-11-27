@@ -1,0 +1,11 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 589,// Ported from 589CW.csv
+9756,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,Tempest Mk. VI
+3,,,,3,,,,,,,,,,,,,,,,,mounted inf
+2,,,,20,,,,,,,,,,,,,,,,,inf
+1064,,,,2,,,,,,,,,,,,,,,,,Humber Rec
+2095,,,,3,,,,,,,,,,,,,,,,,Matilda
+3085,,,,2,,,,,,,,,,,,,,,,,QF 6 pdr
+4043,,,,6,,,,,,,,,,,,,,,,,QF 25 pdr
+5106,,,,6,,,,,,,,,,,,,,,,,40mm bofor
+1065,,,,2,,,,,,,,,,,,,,,,,M-H mk1

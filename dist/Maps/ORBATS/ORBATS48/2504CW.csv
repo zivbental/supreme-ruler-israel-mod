@@ -1,0 +1,22 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2504,// Ported from 2504CW.csv
+9756,,,,0.5,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+13021,,,,0.5,,,,,,,,,,,,,,,,13 Recon,L-4 Grasshopper
+13027,,,,0.5,,,,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+14051,,,,0.5,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+10076,,,,1,,,,,,,,,,,,,,,,12 Dive Bomber,SBD-5 Dauntless
+9962,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-40N Warhawk
+10098,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,P-63C Kingcobra
+13028,,,,0.5,,,,,,,,,,,,,,,,13 MPA,PV-1 Ventura
+10098,,,,1,,,,,,,,,,,,,,,,9-Ftr-Interceptor,P-63C Kingcobra
+9771,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,F-80A Shooting Star
+19350,,,,1,,,Gonaives   (PB 03),,,,,,,,,,,,,19 Patrol Craft,83300 83-ft PB
+19350,,,,1,,,Les Caves  (PB 04),,,,,,,,,,,,,,83300 83-ft PB
+19350,,,,1,,,PC 05,,,,,,,,,,,,,19 Patrol Boat,Active  125-ft
+19350,,,,1,,,PC 06,,,,,,,,,,,,,,
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+1,,,,4,,,,,,,,,,,,,,,,0 Infantry,Militia
+1020,,,,0.5,,,,,,,,,,,,,,,,1 Recon,M2 HT Scout Car
+1025,,,,0.5,,,,,,,,,,,,,,,,1 Recon,M8 Armored Recon. Bn.
+4029,,,,0.5,,,,,,,,,,,,,,,,4 Artillery,105mm Schneider mle 1913
+4034,,,,2,,,,,,,,,,,,,,,,4 Artillery,77mm M1915 field gun

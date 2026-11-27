@@ -1,0 +1,39 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2302,// Ported from 2302CW.csv
+9756,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+12127,,,,0.75,,,,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+2,,,,4,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+2,,,,4,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Infantry (Blackshirts) Bn
+7,,,,1,,,,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+2,,,,2,,,,,,,,,,,,,,,,0 Infantry,Frontier Bn.
+1025,,,,0.5,,,,,,,,,,,,,,,,1 Recon,M8 Cavalry Recon. Bn.
+1020,,,,1,,,,,,,,,,,,,,,,1 Recon,M2 HT Scout Car
+1005,,,,1,,,,,,,,,,,,,,,,1 Recon,Cavalry (Horse) Bn.
+2122,,,,0.5,,,,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart Lt. Tank Bn.
+4086,,,,1,,,,,,,,,,,,,,,,4 Artillery,105mm M2A1 How
+4072,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn How
+4034,,,,2,,,,,,,,,,,,,,,,4 Artillery,77mm M1915 field gun
+5030,,,,2,,,,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod.1935 AA
+6002,,,,1,,,,,,,,,,,,,,,,6 Supply,1.5-ton 4x2 Fiat 618 Mil.Col CGO
+6505,,,,1,,,,,,,,,,,,,,,,6 Supply,2.5-ton 4x2 Fiat Spa.38R CGO
+2,,,,1,,,,,,,,,,,,,,,,0 Infantry,Infantry (Mech) Bn.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+6,,,,2,,,,,,,,,,,,,,,,0 Infantry,Engineers
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Frontier Bn.
+1021,,,,1,,,,,,,,,,,,,,,,1 Recon,Staghound II 6x6 (M6) A/C
+1005,,,,2,,,,,,,,,,,,,,,,1 Recon,Cavalry (Horse) Bn.
+4072,,,,2,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn How
+4026,,,,2,,,,,,,,,,,,,,,,4 Artillery,70mm Arsenal Turin M.11 Mtn How
+5029,,,,2,,,,,,,,,,,,,,,,5 Artillery,Breda 20/L65 Modello 35 AA
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Infantry Bn.
+6,,,,2,,,,,,,,,,,,,,,,0 Infantry,Engineers
+2,,,,3,,,,,,,,,,,,,,,,0 Infantry,Frontier Bn.
+1024,,,,0.5,,,,,,,,,,,,,,,,1 Recon,M8 Cavalry Recon Bn.
+4072,,,,1,,,,,,,,,,,,,,,,4 Artillery,75mm/18 Modello 35 Mtn. How
+4026,,,,1,,,,,,,,,,,,,,,,4 Artillery,70mm Arsenal Turin M.11 Mtn How
+5029,,,,1,,,,,,,,,,,,,,,,5 Artillery,Breda 20/L65 Modello 35 AA
+6002,,,,1,,,,,,,,,,,,,,,,6 Suply,1.5-ton 4x2 Fiat 618 Mil.Col CGO

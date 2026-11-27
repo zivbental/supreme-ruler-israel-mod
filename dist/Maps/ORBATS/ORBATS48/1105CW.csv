@@ -1,0 +1,33 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1105,// Ported from 1105CW.csv
+9289,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-17
+9136,,,,2,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9P Pushechnyy
+9136,,,,1,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9DD Dahl' Deystviya
+9136,,,,6,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Yak-9M           (M/VK-105PF)
+9960,,,,4,,,,,,,,,,,,,,,,9 Ftr-Interceptor,Me-109G-6
+10774,,,,2,,,,,,,,,,,,,,,,12 Bomber,Tu-2S      (Bat)
+10051,,,,2,,,,,,,,,,,,,,,,12 Bomber,Pe-2FT Peshka
+10053,,,,4,,,,,,,,,,,,,,,,12 Bomber,Il-2m3 Stormovik   (Bark)
+14049,,,,1,,,,,,,,,,,,,,,,14 Transport,Ju-52/3m
+19350,,,,1,,,Khrabri,,,,,,,,,,,,,18 Torpedo Boat,Khrabri
+19350,,,,1,,,Derski,,,,,,,,,,,,,,
+19350,,,,1,,,Strogl,,,,,,,,,,,,,,
+19350,,,,1,,,F.1,,,,,,,,,,,,,19 M.T.B.,Lurssen S-2
+19350,,,,1,,,F.2,,,,,,,,,,,,,,
+19350,,,,1,,,F.3,,,,,,,,,,,,,,
+19350,,,,1,,,F.4,,,,,,,,,,,,,,
+2,,,,16,,,,,,,,,,,,,,,,0,Infantry
+180,,,,8,,,,,,,,,,,,,,,,0,Halftracks
+1,,,,2,,,,,,,,,,,,,,,,0,Mountain Infantry
+6,,,,3,,,,,,,,,,,,,,,,0,Engineers
+2,,,,5,,,,,,,,,,,,,,,,0,Mounted Infantry
+1005,,,,6,,,,,,,,,,,,,,,,1,Cavalry
+1019,,,,4,,,,,,,,,,,,,,,,1,Motorcycles
+2154,,,,12,,,,,,,,,,,,,,,,2,T-34/85
+3138,,,,6,,,,,,,,,,,,,,,,3,PAK 40 75mm
+3242,,,,8,,,,,,,,,,,,,,,,3,SU-100
+4096,,,,9,,,,,,,,,,,,,,,,4,D-44 85 mm anti-tank gun
+4200,,,,16,,,,,,,,,,,,,,,,4,A-19
+5103,,,,5,,,,,,,,,,,,,,,,5,KS-19 100 mm anti-aircraft gun
+5105,,,,3,,,,,,,,,,,,,,,,5,KS-12 85 mm anti-aircraft gun
+5108,,,,7,,,,,,,,,,,,,,,,5,ZPU-2 / ZPU-4 anti-aircraft

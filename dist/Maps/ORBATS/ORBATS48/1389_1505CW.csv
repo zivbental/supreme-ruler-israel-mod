@@ -1,0 +1,7 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1505,// Ported from 1389_1505CW.csv
+12119,919,232,,1,,,No. 621 (Bomber) Squadron,,,,,,,,,,,,,12 Bomber,Lancaster III
+13021,919,232,,1,,,No. 37 (GR) Squadron,,,,,,,,,,,,,13 MPA,Lancaster M.R. Mk. 3
+14051,919,232,,1,,,No. 267 (Transport) Squadron,,,,,,,,,,,,,14 Transport,C-47B Dakota IV
+5037,919,232,,1,,,"36th Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III Anti-Air towed"
+5037,919,232,,1,,,"73rd Heavy AA Regiment, RA",,,,,,,,,,,,,5 Anti-Air,"3.7"" (94mm) Mk. III Anti-Air Towed"

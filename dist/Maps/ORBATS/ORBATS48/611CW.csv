@@ -1,0 +1,5 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 696,// Ported from 611CW.csv
+25,,,,1,,,,,,,,,,,,,,,,,Bren Carrier
+2,,,,6,,,,,,,,,,,,,,,,,Infantry
+3085,,,,1,,,,,,,,,,,,,,,,,QF 6 pdr

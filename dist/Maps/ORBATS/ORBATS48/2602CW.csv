@@ -1,0 +1,15 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2602,// Ported from 2602CW.csv
+14051,,,,1,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+19103,,,,1,,,HDML GC.1,,,,,,,,,,,,,19 Patrol Boat,HDML
+2,,,,1,,,Mountain Infantry Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,4,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1,,,,4,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+6,,,,2,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineers
+1025,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 Armored Recon Bn.
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Light Tank,M3A1 Stuart
+3035,,,,1,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,M6 37mm GMC AT
+4086,,,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm M2A1 towed How
+4084,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How towed
+5285,,,,1,,,Anti-Aircraft (Light) SP Bn.,,,,,,,,,,,,,5 Anti-Air,M15/A1 37/12.7mm SPAAG
+5030,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen Mod 1935 AA

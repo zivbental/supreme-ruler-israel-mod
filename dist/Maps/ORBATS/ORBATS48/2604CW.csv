@@ -1,0 +1,18 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 2604,// Ported from 2604CW.csv
+9756,,,,0.5,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-38L Lightning
+10098,,,,1,,,,,,,,,,,,,,,,10 Ftr-Bomber,P-63E Kingcobra
+13026,,,,0.75,,,,,,,,,,,,,,,,13 MPA,JRF-5 Goose
+14051,,,,1.5,,,,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+18060,,,,1,,,San Lorenzo,,,,,,,,,,,,,18 Corvette,Flower
+2,,,,2,,,Infantry (Mountain) Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+2,,,,4,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1,,,,6,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+6,,,,2,,,Engineer Bn.,,,,,,,,,,,,,0 Infantry,Engineer
+1020,,,,2,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M2A1 White Scout Car
+1024,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+4042,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm mle 1897/A2 mod.
+4084,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn. How
+4153,,,,0.5,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,81mm M4A1 Mortar (SP)
+5030,,,,3,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,20mm Madsen M.1935 AA towed
+6002,,,,0.5,,,Supply-Transport Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62

@@ -1,0 +1,469 @@
+, // Location X,Y, LocName, Quantity, Status, BattNum, BattName, Entrench, Eff, Exp, Special, Str, MaxStr, DaysLeft, Facing, Group#, TargetRole, StatustoBattC, StatustoBattN,Class,Name
+&&OOB 1699,// Ported from 1689CW.csv
+14049,,,,1,,,1/62 Alger,,,,,,,,,,,,,14 Transport,Ju-52/3m Toucans
+13283,781,264,,1,,,1/37 Lorraine,,,,,,,,,,,,,13 Recon,Mosquito PR Mk.26
+14049,,,,1,,,1/64 Bearn,,,,,,,,,,,,,14 Transport,Ju-52/3m Toucans
+14051,,,,1,,,2/64 Anjou,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+12120,,,,1,,,2/62 Franche-Comte,,,,,,,,,,,,,12 Bomber,B-26G Marauder
+12127,,,,1,,,,,,,,,,,,,,,,12 Bomber,B-25J Mitchell
+12083,,,,1,,,1/21 Tunisia,,,,,,,,,,,,,12 Bomber,Halifax B.III
+12083,,,,1,,,2/21 Guyenne,,,,,,,,,,,,,12 Bomber,Halifax B.III
+12111,,,,1,,,1/60 G.T.L.,,,,,,,,,,,,,12 Bomber,Martin 187 Baltimore V
+13021,,,,1,,,B.E. 705,,,,,,,,,,,,,13 MPA,Wellington GR.XIV
+14049,,,,1,,,3/61 Poitou,,,,,,,,,,,,,14 Transport,Ju-52/3m Toucans
+11016,862,152,,1,,,1/2 Stork,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 Thunderbolt
+11016,862,152,,1,,,2/2 Alsace,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 Thunderbolt
+9756,,,,1,,,1/33 Belfort,,,,,,,,,,,,,13 Recon,F-6D (RP-51D) Mustang
+10153,,,,0.5,,,1/33 Belfort - Lightning Recce,,,,,,,,,,,,,13 Recon,F-5L (RP-38L) Lightning
+9756,,,,1,,,2/33,,,,,,,,,,,,,10 Ftr-Bomber,P-51D Mustang
+11016,876,166,,1,,,1/4 Dauphine,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 Thunderbolt
+11016,876,166,,1,,,2/4 Lafayette,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 Thunderbolt
+9977,1501,353,,1,,,1/3 Navarre,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF Mk. IXe
+10098,1480,311,,1,,,2/5 Ile-de-France,,,,,,,,,,,,,10 Ftr-Bomber,P-63C Kingcobra
+10098,1480,311,,1,,,3/6 Roussillon,,,,,,,,,,,,,10 Ftr-Bomber,P-63C Kingcobra
+11016,,,,1,,,1/9 Limousin,,,,,,,,,,,,,9 Ftr-Interceptor,P-39Q Airacobra
+10098,1480,311,,1,,,1/5 Travail,,,,,,,,,,,,,10 Ftr-Bomber,P-63C Kingcobra
+14051,,,,1,,,1/61 Touraine,,,,,,,,,,,,,14 Transport,C-47A/B Skytrain
+12120,802,243,,1,,,1/25 Tunisie,,,,,,,,,,,,,12 Bomber,B-26G Marauder
+11016,802,243,,1,,,B.E. 708 - Thunderbolt,,,,,,,,,,,,,10 Ftr-Bomber,P-47D-25 Thunderbolt
+9977,802,243,,1,,,B.E. 708 - Spitfire,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.IXe
+10068,802,243,,1,,,B.E. 708 - Airacobra,,,,,,,,,,,,,10 Ftr-Bomber,P-39Q Airacobra
+10076,802,243,,1,,,B.E. 708 - Dauntless,,,,,,,,,,,,,12 Bomber,A-24 Dauntless
+9977,1501,353,,1,,,2/3 Champagne,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire LF Mk.IXe
+9977,,,,1,,,1/1 Provence,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F.Mk.IXe
+9977,,,,1,,,2/1 Nice,,,,,,,,,,,,,9 Ftr-Interceptor,Spitfire F. Mk.IXe
+14049,,,,1,,,2/61 Maine,,,,,,,,,,,,,14 Transport,Ju-52/3m  Toucans
+14049,,,,0.5,,,B.E. 703,,,,,,,,,,,,,14 Transport,Ju-52/3m Toucans
+10038,795,243,,1,,,1/6 Corse,,,,,,,,,,,,,10 Ftr-Bomber,Mosquito FB.VI (FB Mk.6)
+11016,,,,1,,,2/9 Auvergne,,,,,,,,,,,,,10 Ftr-Bomber,P-63C Airacobra
+10098,1486,361,,1,,,2/6 Normandie-Niemen,,,,,,,,,,,,,10 Ftr-Bomber,P-63C Kingcobra
+12127,,,,0.5,,,,,,,,,,,,,,,,12 Bomber,B-25C/D Mitchell
+10116,,,,1,,,Flotilla 3F,,,,,,,,,,,,,12 Bomber,SB2C-5 Helldiver
+10116,,,,1,,,Flotilla 9F,,,,,,,,,,,,,12 Bomber,SB2C-5 Helldiver
+10165,,,,1,,,Flotilla 6F,,,,,,,,,,,,,12 Bomber,Bloch M.B.175T
+10165,,,,1,,,Flotilla 12F,,,,,,,,,,,,,12 Bomber,Bloch M.B. 175T
+10165,,,,1,,,Flotilla 14F,,,,,,,,,,,,,12 Bomber,Bloch M.B. 175T
+13026,,,,1,,,Flotilla 8S,,,,,,,,,,,,,13 MPA,JRF-5 Goose
+13027,,,,1,,,,,,,,,,,,,,,,13 MPA,PBY-5A Catalina
+13030,,,,1,,,Flotilla 11S,,,,,,,,,,,,,13 MPA,PV-2 Harpoon
+13277,,,,1,,,Flotilla 30S,,,,,,,,,,,,,13 MPA,Dornier Do-24
+13739,,,,1,,,Flotilla 27F,,,,,,,,,,,,,13 MPA,Sunderland GR Mk.5
+15130,,,,1,,,Blaison  (S 10),,,,,,,,,,,,,15 Submarine,Type IXB
+15130,,,,1,,,Bouan  (S 11),,,,,,,,,,,,,15 Submarine,Type IXC
+15146,,,,1,,,Mille  (S 08),,,,,,,,,,,,,15 Submarine,Type VIIc
+15146,,,,1,,,Laubie  (S 09),,,,,,,,,,,,,15 Submarine,Type VIIc
+15149,,,,1,,,Roland Morillot  (S 12),,,,,,,,,,,,,15 Submarine,Type XXI
+15202,,,,1,,,La Creole  (S 606),,,,,,,,,,,,,15 Submarine,"Le Creole, Aurore Class"
+15202,,,,1,,,L'Africaine  (S 607),,,,,,,,,,,,,15 Submarine,"Le Creole, Aurore Class"
+15202,,,,1,,,L'Astree  (S 608),,,,,,,,,,,,,15 Submarine,"Le Creole, Aurore Class"
+15210,,,,1,,,Narval,,,,,,,,,,,,,15 Submarine,"600 series, Acciaio Subclass"
+16030,,,,1,,,Arromaches   (R 95),,,,,,,,,,,,,16 Carrier,Colossus
+16037,,,,1,,,Dixmunde,,,,,,,,,,,,,16 Carrier,Avenger Class
+17136,,,,0,,,Suffren,,,,,,,,,,,,,17 Heavy Cruiser,Suffren
+17210,,,,1,,,Duguay-Trouin,,,,,,,,,,,,,17 Light Cruisers,Duguay-Trouin
+17136,,,,1,,,Tourville,,,,,,,,,,,,,17 Heavy Cruiser,Duquesne
+17136,,,,1,,,Duquesne,,,,,,,,,,,,,17 Heavy Cruiser,Duquesne
+17214,,,,1,,,Gloire,,,,,,,,,,,,,17 Light Cruiser,Gloire
+17214,,,,1,,,Montcalm,,,,,,,,,,,,,17 Light Cruiser,
+17214,,,,1,,,Georges Leygues,,,,,,,,,,,,,17 Light Cruiser,
+17722,,,,1,,,Chateaurenault  (D 606),,,,,,,,,,,,,17 Destroyer Leader,Capitani Romani Class
+17722,,,,1,,,Guichen  (D 607),,,,,,,,,,,,,17 Destroyer Leader,Capitani Romani Class
+17877,,,,1,,,Richelieu,,,,,,,,,,,,,17 Battleship,Richelieu
+17885,,,,1,,,Jean Bart,,,,,,,,,,,,,17 Battleship,"Jean Bart, Richelieu Class"
+17182,,,,1,,,D'Estang  (T 15),,,,,,,,,,,,,17 Destroyer,Oriani
+17280,,,,1,,,Algerien  (F 01),,,,,,,,,,,,,17 Dest. Escort,Cannon
+17280,,,,1,,,Senegalais  (F 02),,,,,,,,,,,,,17 Dest. Escort,Cannon
+17280,,,,1,,,Somali  (F 03),,,,,,,,,,,,,17 Dest. Escort,Cannon
+17280,,,,1,,,Hova  (F 04),,,,,,,,,,,,,17 Dest. Escort,Cannon
+17280,,,,1,,,Marocain  (F 05),,,,,,,,,,,,,17 Dest. Escort,Cannon
+17280,,,,1,,,Tunisien  (F 06),,,,,,,,,,,,,17 Dest. Escort,Cannon
+18060,,,,1,,,L'Adventure  (F 07),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,La Surprise  (F 08),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,L'Escarmouche  (F 09),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,Croix de Lorraine  (F 10),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,Tonkinois  (F 11),,,,,,,,,,,,,18 Frigate,River
+18060,,,,1,,,La Decouverte  (F 12),,,,,,,,,,,,,18 Frigate,River
+18060,893,224,,1,,,Aconit,,,,,,,,,,,,,18 Corvette,Mod. Flower
+18060,747,343,,1,,,Lobelia,,,,,,,,,,,,,,
+18060,747,343,,1,,,Commandant Detroyat,,,,,,,,,,,,,,
+18060,1493,331,,1,,,Commandant Drogou,,,,,,,,,,,,,,
+18060,1488,364,,1,,,Commandant D'Estienne D'Orves,,,,,,,,,,,,,,
+18060,851,225,,1,,,Roselys,,,,,,,,,,,,,,
+18060,851,225,,1,,,Renoncule,,,,,,,,,,,,,,
+19350,,,,1,,,L'Attentif,,,,,,,,,,,,,19 Patrol Craft,PC-173-ft
+19350,,,,1,,,Carabinier,,,,,,,,,,,,,,
+19350,,,,1,,,Cavalier,,,,,,,,,,,,,,
+19350,,,,1,,,Cimenterre,,,,,,,,,,,,,,
+19350,,,,1,,,Coutelas,,,,,,,,,,,,,,
+19350,,,,1,,,Dague,,,,,,,,,,,,,,
+19350,,,,1,,,Dragon,,,,,,,,,,,,,,
+19350,,,,1,,,L'Effronte,,,,,,,,,,,,,,
+19350,,,,1,,,L'Emporte,,,,,,,,,,,,,,
+19350,,,,1,,,L'Eveilie,,,,,,,,,,,,,,
+19350,,,,1,,,Frantassin,,,,,,,,,,,,,,
+19350,,,,1,,,Franc Tireur,,,,,,,,,,,,,,
+19350,,,,1,,,Groumier,,,,,,,,,,,,,,
+19350,,,,1,,,Grenadier,,,,,,,,,,,,,,
+19350,,,,1,,,Hussard,,,,,,,,,,,,,,
+20312,,,,1,,,Laita  (L 9001),,,,,,,,,,,,,20 Amphibious,LST 1-511
+20312,,,,1,,,Orne  (L 9002),,,,,,,,,,,,,,
+20312,,,,1,,,Vire  (L 9003),,,,,,,,,,,,,,
+20312,,,,1,,,Rance  (L 9004),,,,,,,,,,,,,,
+20312,,,,1,,,Odet  (L 9005),,,,,,,,,,,,,,
+20312,,,,1,,,Cheliff  (L 9006),,,,,,,,,,,,,,
+20312,,,,1,,,Adour  (L 9007),,,,,,,,,,,,,,
+20312,,,,1,,,Golo  (L 9008),,,,,,,,,,,,,,
+20300,,,,1,,,Lac Noir,,,,,,,,,,,,,14 Tanker,Guyandot
+20300,,,,1,,,Lac Pavin,,,,,,,,,,,,,,
+20300,,,,1,,,Var,,,,,,,,,,,,,14 Tranker,Var
+20300,,,,1,,,Elorn,,,,,,,,,,,,,,Elorn
+20312,,,,1,,,Adour,,,,,,,,,,,,,20 Amphibious,LST 1-511
+20312,,,,1,,,Cheluff,,,,,,,,,,,,,,
+20312,,,,1,,,Laite,,,,,,,,,,,,,,
+20312,,,,1,,,Liamone,,,,,,,,,,,,,,
+20312,,,,1,,,Odet,,,,,,,,,,,,,,
+20312,,,,1,,,Orne,,,,,,,,,,,,,,
+20312,,,,1,,,Poutanne,,,,,,,,,,,,,,
+20312,,,,1,,,Rance,,,,,,,,,,,,,,
+20312,,,,1,,,Vire,,,,,,,,,,,,,,
+2,,,,27,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1020,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M2A1 White H-T Scout Car
+2124,,,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A3(75)W Sherman
+3045,,,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M10 (76mm) Achilles T.D.
+4078,,,,1,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M1 Field Gun towed
+4086,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+4156,,,,0.5,,,Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+5106,,,,1,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1 AA towed
+6002,,,,2,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 P.M.
+2,,,,27,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1123,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+2124,,,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A3(75)W Sherman
+3045,,,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M10 (76mm) Achilles T.D.
+4078,,,,1,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M1 Field Gun towed
+4086,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+4156,,,,0.5,,,Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+5106,,,,1,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1 AA towed
+6002,,,,2,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 P.M.
+2,,,,21,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2136,,,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+3045,,,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M10 (76mm) Achilles T.D.
+4078,,,,1,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M1 Field Gun towed
+4086,,,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+4156,,,,0.5,,,Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+5106,,,,1,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1 AA towed
+6002,,,,2,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 P.M.
+25,,,,9,,,Mechanized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Bren Carriers
+8,,,,2,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+2,,,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+2106,,,,3,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2158,,,,2,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M24 Chafee
+2122,,,,3,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+3035,,,,5,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M6 GMC
+4152,,,,3,,,Artillery (Heavy) (SP) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 GMC
+5106,,,,3,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,4 Artillery,40mm/L60 Bofors M1
+6002,,,,2,,,Heavy Truck Bn.,,,,,,,,,,,,,6 Supply,M35 Tracked Prime Mover
+6540,,,,3,,,Medium Truck Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 4x4 Chev G4100 CGO
+6002,,,,3,,,Tank Transporter Bn.,,,,,,,,,,,,,6 Support,M20 6x4 Diamond T981 Tank Trans.
+180,,,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1249,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Panhard M.178B
+3049,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 Achilles (17-pdr.)
+4156,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+4164,,,,2,,,Artillery (Light) SP Bn.,,,,,,,,,,,,,4 Artillery,105mm M37 SP How
+4225,,,,2,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,"203mm (8"") M115 How towed"
+5035,,,,1,,,Anti-Air (Heavy) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm D.C.A. AA towed
+6002,,,,2,,,Heavy Truck Bn.,,,,,,,,,,,,,6 Supply,M35 Tracked Prime Mover
+180,,,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1249,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Panhard M.178B
+3049,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 Achilles (17-pdr.)
+4156,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+180,,,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+3119,,,,0.5,,,Anti-Tank Bn. (Towed),,,,,,,,,,,,,3 Anti-Tank,17-pdr. Anti-Tank Gun towed
+4156,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+6002,,,,1,,,Prime Mover Bn.,,,,,,,,,,,,,6 Supply,4-ton 6x6 Diamond T968A P.M.
+180,,,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A1 Stuart light tank
+3049,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 Achilles (17-pdr.)
+4156,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+180,,,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+3045,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10(76) Achilles tank destroyer
+4156,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+4225,,,,2,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,"203mm (8"") M115 How towed"
+4033,,,,2,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm GPF Gun towed
+4043,,,,2,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Artillery,"107mm (4.2"") Chemical Mortar"
+5035,,,,2,,,Anti-Air (Heavy) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm D.C.A. AA towed
+180,,,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+3049,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 Achilles (17-pdr.)
+4156,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+180,,,,6,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+25,,,,3,,,Mechanized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Bren Carriers
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+2128,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4 (105mm) Sherman
+4153,,,,1,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+6002,,,,1,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+180,,,,6,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+25,,,,3,,,Mechanized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Bren Carriers
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+2128,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4 (105mm) Sherman
+4153,,,,1,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+6002,,,,1,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+180,,,,9,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+2128,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4 (105mm) Sherman
+4153,,,,1,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+6002,,,,1,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+2,858,155,,19,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,858,155,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,858,155,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2136,858,155,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+3045,858,155,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M10 (76mm) Achilles T.D.
+4078,858,155,,1,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M1 Field Gun towed
+4086,858,155,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+4156,858,155,,0.5,,,Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+5106,858,155,,1,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1 AA towed
+6002,858,155,,2,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 P.M.
+2,892,141,,2,,,,,,,,,,,,,,,,,
+2,866,164,,21,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,866,164,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,866,164,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2136,866,164,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+3045,866,164,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M10 (76mm) Achilles T.D.
+4078,866,164,,1,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M1 Field Gun towed
+4086,866,164,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+4156,866,164,,0.5,,,Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+5106,866,164,,1,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1 AA towed
+6002,866,164,,2,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 P.M.
+180,,,,9,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+2128,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4 (105mm) Sherman
+4153,,,,1,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+6002,,,,1,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+180,,,,9,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+2122,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+2136,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+4153,,,,1,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+6002,,,,1,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+180,,,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,,,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+3049,,,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 Achilles (17-pdr.)
+4156,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,,,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+5285,,,,2,,,Anti-Air (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm M15A1 HT SPAAG
+5035,,,,2,,,Anti-Air (Heavy) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm D.C.A. AA towed
+180,858,155,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,858,155,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,858,155,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+3049,858,155,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 Achilles (17-pdr.)
+4156,858,155,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,858,155,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,858,155,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+3240,858,155,,1,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M18 Hellcat
+3085,858,155,,2,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,T48 6-pdr.(57mm) AT
+4225,858,155,,2,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,"203mm (8"") M115 How towed"
+5285,858,155,,2,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm M15A1 HT SPAAG
+180,872,162,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,872,162,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1248,872,162,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,A.E.C. Mk. IV A/C
+3049,872,162,,0.5,,,Anti-Tank Bn.,,,,,,,,,,,,,3 Anti-Tank,M10A2 Achilles (17-pdr.)
+4156,872,162,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,872,162,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,872,162,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+180,867,161,,9,,,Infantry (Mech) Bn.,,,,,,,,,,,,,0 Infantry,"Infantry, Half-Track"
+7,867,161,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,867,161,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2171,867,161,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A3E8 (76) Easy Eight Sherman
+4156,867,161,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,867,161,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+6002,867,161,,1,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+180,,,,9,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+1249,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,Panhard 178B A/C
+2136,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+4153,,,,1,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+6002,,,,1,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+180,,,,9,,,Motorized Infantry Bn.,,,,,,,,,,,,,0 Infantry,Motorized Infantry
+1024,,,,0.5,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2136,,,,0.5,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+4153,,,,1,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+6002,,,,1,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+4043,,,,2,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Artillery,"107mm (4.2"") Chemical Mortar"
+4153,,,,3,,,Artillery (Mortar) Bn.,,,,,,,,,,,,,4 Mortar,M4/M4A1 HT Mortar Carrier (MMC)
+5285,,,,2,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm M15A1 HT SPAAG
+2,,,,4,,,Fusiliers Marins Bn.,,,,,,,,,,,,,0 Infantry,Marines
+149,,,,2,,,Amphibious Tractor Bn.,,,,,,,,,,,,,0 Infantry,AMTRAC LVT-1
+1123,,,,3,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+2137,,,,3,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A4 (Diesel) Sherman
+3045,,,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M10 (76mm) Achilles T.D.
+4156,,,,2,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4154,,,,2,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+4153,,,,2,,,Half-Track Mortar Bn.,,,,,,,,,,,,,4 Artillery,M4/M4A1 HT Mortar Carrier
+4152,,,,1,,,Artillery (Heavy) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 SP How
+5035,,,,1,,,Anti-Air (Heavy) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm D.C.A. AA towed
+5285,,,,2,,,Anti-Aircraft (SP) Bn.,,,,,,,,,,,,,5 Anti-Air,12.7/37mm M15A1 HT SPAAG
+5062,,,,3,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+6002,,,,1,,,Heavy Truck Bn.,,,,,,,,,,,,,6 Supply,M35 Tracked Prime Mover
+6002,,,,3,,,Transporation Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodget T223-WC62 CGO
+149,1475,356,,1,,,Amphibious Tractor Bn.,,,,,,,,,,,,,0 Infantry,AMTRAC LVT-1
+2,1475,356,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+2,1475,356,,1,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+3,1475,356,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1,1475,356,,2,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1122,1475,356,,2,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Daimler Mk. 1 Light A/C
+4086,1475,356,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 How towed
+6002,1475,356,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+3,1481,339,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1,1481,339,,3,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+4084,1481,339,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+1024,1481,339,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+3,1462,325,,3,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+8,1462,325,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+1,1462,325,,3,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+2122,1462,325,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+1122,1462,325,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Daimler Mk. 1 Light A/C
+4086,1462,325,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 How towed
+6002,1462,325,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+3,1480,311,,3,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+8,1480,311,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+149,1480,311,,1,,,Amphibious Tractor Bn.,,,,,,,,,,,,,0 Infantry,AMTRAC LVT-1
+2,1480,311,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+7,1480,311,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1,1480,311,,1,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+2122,1480,311,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+1122,1480,311,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Daimler Mk. 1 Light A/C
+4086,1480,311,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 How towed
+5106,1480,311,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA towed
+5062,1480,311,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+6002,1480,311,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+3,1482,310,,3,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+7,1482,310,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+2158,1482,310,,2,,,Light Tank Bn.,,,,,,,,,,,,,2 Tank,M24 Chafee
+4084,1482,310,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+6002,1482,310,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+3,1491,332,,3,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1495,345,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+3,1495,345,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1,1495,345,,2,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1024,1495,345,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+4086,1495,345,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 How towed
+6002,1495,345,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+3,1486,360,,3,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+8,1486,360,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+7,1486,360,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1,1486,360,,3,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+2,1486,360,,2,,,Fusiliers Marins Bn.,,,,,,,,,,,,,0 Infantry,Marines
+149,1486,360,,1,,,Amphibious Tractor Bn.,,,,,,,,,,,,,0 Infantry,AMTRAC LVT-1
+4086,1486,360,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 How towed
+4084,1486,360,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+5062,1486,360,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+6002,1486,360,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+2,851,227,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+3,851,227,,12,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1,851,227,,6,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1024,851,227,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2136,851,227,,3,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A2(75) HVSS Sherman
+3045,851,227,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M10 (76mm) Achilles T.D.
+4152,851,227,,1,,,Artillery (Heavy) (SP) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 GMC
+4156,851,227,,2,,,Artillery (SP) Bn.,,,,,,,,,,,,,4 Artillery,105mm M7B2 Priest
+4086,851,227,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 How towed
+5035,851,227,,1,,,Anti-Air (Heavy) Bn.,,,,,,,,,,,,,5 Anti-Air,90mm D.C.A. AA towed
+5106,851,227,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors AA towed
+5062,851,227,,6,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+6002,851,227,,2,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+6002,851,227,,2,,,Supply Support Bn.,,,,,,,,,,,,,6 Supply,M3 Half-Track Personnel
+6002,851,227,,1,,,Tank Transporter Bn.,,,,,,,,,,,,,6 Support,M20 6x4 Diamond T981 Tank Trans.
+3,,,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+2,,,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+1122,,,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Daimler Light Mk. 1 S/C
+5062,,,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+3,793,275,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+2,793,275,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+1,793,275,,1,,,Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+1122,793,275,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Daimler Light Mk. 1 S/C
+1123,793,275,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Daimler Mk. IV A/C
+5062,793,275,,1,,,Anti-Aircraft (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,25mm Hotchkiss mle 38/39 AA
+2,747,341,,1,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+3,747,341,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1,747,341,,1,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+149,747,341,,1,,,Amphibious Tractor Bn.,,,,,,,,,,,,,0 Infantry,AMTRAC LVT-1
+4086,747,341,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 How towed
+4084,747,341,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+5106,747,341,,2,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1 AA towed
+6002,747,341,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+3,795,242,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+2,795,242,,1,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+1,795,242,,2,,,Native Militia Bn.,,,,,,,,,,,,,0 Infantry,Militia
+2106,795,242,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A1 Sherman
+2158,795,242,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M24 Chafee
+2122,795,242,,2,,,Reconnaissance Bn.,,,,,,,,,,,,,2 Tank,M3A2 Stuart Light Tank
+3035,795,242,,3,,,Anti-Tank (Light) Bn.,,,,,,,,,,,,,3 Anti-Tank,37mm M6 GMC
+4152,795,242,,2,,,Artillery (Heavy) (SP) Bn.,,,,,,,,,,,,,4 Artillery,155mm M12 GMC
+4086,795,242,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+5106,795,242,,1,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,4 Artillery,40mm/L60 Bofors M1
+3,781,264,,2,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
+7,781,264,,1,,,Engineer (Motorized) Bn.,,,,,,,,,,,,,0 Infantry,Engineer (Motorized)
+1024,781,264,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+2106,781,264,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A1 Sherman
+4086,781,264,,2,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+5106,781,264,,2,,,Anti-Air (Light) Bn.,,,,,,,,,,,,,5 Anti-Air,40mm/L60 Bofors M1 AA towed
+3,866,384,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+3,930,395,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1123,930,395,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+4084,930,395,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+3,775,366,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+8,775,366,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+1024,775,366,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+4084,775,366,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+3,896,348,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+2,896,348,,1,,,Foreign Legion,,,,,,,,,,,,,0 Infantry,Foreign Legion
+3,845,353,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+3,805,351,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1123,805,351,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,0 Infantry,Humber Mk. IV A/C
+3,753,324,,2,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+8,945,354,,1,,,Paratroop Bn.,,,,,,,,,,,,,0 Infantry,Paratroops
+3,945,354,,2,,,Liight Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1123,945,354,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. IV A/C
+4084,945,354,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+3,510,342,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1,510,342,,1,,,Native Militia,,,,,,,,,,,,,0 Infantry,Militia
+4084,510,342,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+3,508,334,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1,508,334,,1,,,Native Militia,,,,,,,,,,,,,0 Infantry,Militia
+3,554,389,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+1024,554,389,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+4084,554,389,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+3,1150,508,,1,,,Light Infantry Bn.,,,,,,,,,,,,,0 Infantry,Light Infantry
+2,1150,508,,2,,,Mountain Infantry Bn.,,,,,,,,,,,,,0 Infantry,Mountain Infantry
+1064,1150,508,,2,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,Humber Mk. 1 S/C
+2106,1150,508,,1,,,Tank Bn. (Medium),,,,,,,,,,,,,2 Tank,M4A1 Sherman
+4154,1150,508,,1,,,Artillery (Light) (SP) Bn.,,,,,,,,,,,,,4 Artillery,75mm M8 SP Howitzer
+4086,1150,508,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,105mm/L22 M2A1 How towed
+6002,1150,508,,1,,,Supply Bn.,,,,,,,,,,,,,6 Supply,1.5-ton 6x6 Dodge T223-WC62 CGO
+2,1160,475,,1,,,Fusiliers Marins Bn.,,,,,,,,,,,,,0 Infantry,Marines
+1024,1160,475,,1,,,Reconnaissance Bn.,,,,,,,,,,,,,1 Recon,M8 6x6 Greyhound A/C
+4084,1160,475,,1,,,Artillery (Light) Bn.,,,,,,,,,,,,,4 Artillery,75mm M1A1 Mtn How
+2,1124,472,,1,,,Infantry Bn.,,,,,,,,,,,,,0 Infantry,Infantry
