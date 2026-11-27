@@ -22,7 +22,7 @@ sys.path.insert(0, str(WORKSPACE_ROOT / "src"))
 from dlc_graphics import EVENT_ART_SPECS, LEADER_PORTRAIT_SPECS  # noqa: E402
 from events_1948_2025 import CUSTOM_NEWS  # noqa: E402
 from leaders_and_oob import CUSTOM_LEADERS  # noqa: E402
-from mod_config import THEMES, load_mod_config, save_mod_config  # noqa: E402
+from mod_config import THEMES, VANILLA_BACKUP_DIR, load_mod_config, save_mod_config  # noqa: E402
 from schema_inspector import DIST_DIR, SR2030_DIR  # noqa: E402
 from techs_israel import ISRAELI_TECHS  # noqa: E402
 from units_israel import ISRAELI_UNITS  # noqa: E402
@@ -42,14 +42,17 @@ def _collect_status() -> Dict[str, Any]:
     cfg = load_mod_config()
     dist_files = [p for p in DIST_DIR.rglob("*") if p.is_file()] if DIST_DIR.exists() else []
     deployed_files = []
+    frontend_overrides = []
     deployed_at = None
     if MANIFEST_PATH.exists():
         try:
             m = json.loads(MANIFEST_PATH.read_text(encoding="utf-8-sig"))
             deployed_files = m.get("files", [])
+            frontend_overrides = m.get("frontendOverrides", [])
             deployed_at = m.get("deployedAt")
         except (OSError, json.JSONDecodeError):
             pass
+    vanilla_backups = [p for p in VANILLA_BACKUP_DIR.rglob("*") if p.is_file()] if VANILLA_BACKUP_DIR.exists() else []
     sav_path = SR2030_DIR / "Cache/Israel1948.SAV"
     exe_candidates = sorted(SR2030_DIR.glob("SupremeRuler*.exe"))
     return {
@@ -57,7 +60,9 @@ def _collect_status() -> Dict[str, Any]:
         "themes": THEMES,
         "distBuilt": len(dist_files) > 0,
         "distFileCount": len(dist_files),
-        "deployedCount": len(deployed_files),
+        "deployedCount": len(deployed_files) + len(frontend_overrides),
+        "frontendOverridesActive": len(frontend_overrides),
+        "vanillaBackupCount": len(vanilla_backups),
         "deployedAt": deployed_at,
         "cacheExists": sav_path.exists(),
         "cacheSizeMB": round(sav_path.stat().st_size / (1024 * 1024), 2) if sav_path.exists() else 0.0,
@@ -234,9 +239,18 @@ class StudioHandler(http.server.BaseHTTPRequestHandler):
                     "imagery": DIST_DIR / "Graphics/Imagery",
                     "people": DIST_DIR / "Graphics/People",
                     "skin": DIST_DIR / "Graphics/Skin4",
+                    "menu": DIST_DIR / "Graphics",
+                    "loading": DIST_DIR / "Graphics/Loading",
+                }
+                allowed_files = {
+                    "menu": {"Menu.png", "BKGND.png"},
+                    "loading": {"LOADT1.png"},
                 }
                 base = folder_map.get(kind)
                 if base is not None:
+                    if kind in allowed_files and fname not in allowed_files[kind]:
+                        self.send_error(404, "Not Found")
+                        return
                     self._send_file(base / fname)
                     return
         self.send_error(404, "Not Found")

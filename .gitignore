@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .deployed_manifest.json
+.vanilla_backup/
 .venv/
 .DS_Store
 Thumbs.db

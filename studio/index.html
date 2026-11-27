@@ -142,6 +142,10 @@
     <h2>DLC HUD Skin &amp; Portrait Palette (Skin4 + Styles.csv)</h2>
     <div class="theme-grid" id="themeGrid"></div>
     <button class="btn primary" onclick="applyConfigAndBuild()">Apply Selected Theme (Rebuild + Deploy)</button>
+    <div id="frontendPreviewWrap" style="margin-top:26px;">
+      <h3>In-Game Main Menu &amp; Loading Screen Override (Option A)</h3>
+      <div class="gallery" id="frontendGallery"></div>
+    </div>
     <h3 style="margin-top:26px;">Event Illustrations (20 DLC Artworks)</h3>
     <div class="gallery" id="artGallery"></div>
     <h3 style="margin-top:26px;">Custom Historical Leader Strips (512x96)</h3>
@@ -154,6 +158,10 @@
       <div class="form-row">
         <div><b>Leader Portrait Style</b><div class="sub">Full color DLC grading vs. archival grayscale</div></div>
         <select id="cfgColor"><option value="true">Full Color Studio Grading</option><option value="false">1948 Archival Sepia/B&amp;W</option></select>
+      </div>
+      <div class="form-row">
+        <div><b>Main Menu &amp; Loading Screen Override</b><div class="sub">Replaces vanilla SR2030 boot menu/logo/loading with Israel 1948 DLC UI (auto-backs up vanilla)</div></div>
+        <select id="cfgFrontend"><option value="true">Enabled — Israel 1948 Main Menu &amp; Loading Screen</option><option value="false">Disabled — Keep Vanilla SR2030 Main Menu</option></select>
       </div>
       <div class="form-row">
         <div><b>Scenario Difficulty</b><div class="sub">Global AI &amp; economic baseline</div></div>
@@ -224,8 +232,9 @@ async function loadAll() {
   STATE.cfg = Object.assign({}, st.config);
 
   const c = st.counts;
+  const feBadge = st.config.frontend_override ? `Front-End: Active (${st.frontendOverridesActive}/${st.vanillaBackupCount} backed up)` : 'Front-End: Vanilla';
   document.getElementById('statusLine').textContent =
-    `Theme: ${st.themes[st.config.ui_theme].name}  |  Deployed: ${st.deployedCount}/${st.distFileCount}  |  Save Cache: ${st.cacheExists ? st.cacheSizeMB + ' MB' : 'Not cached'}`;
+    `Theme: ${st.themes[st.config.ui_theme].name}  |  Deployed: ${st.deployedCount}/${st.distFileCount}  |  ${feBadge}  |  Save Cache: ${st.cacheExists ? st.cacheSizeMB + ' MB' : 'Not cached'}`;
 
   document.getElementById('kpiGrid').innerHTML = [
     ['Units & Domes', `${c.units} (${c.israeliUnits} ISR / ${c.regionalUnits} REG)`],
@@ -245,6 +254,19 @@ async function loadAll() {
       </div>
     </div>`).join('');
 
+  const feWrap = document.getElementById('frontendPreviewWrap');
+  if (st.config.frontend_override) {
+    feWrap.style.display = 'block';
+    const ts = Date.now();
+    document.getElementById('frontendGallery').innerHTML = [
+      ['/api/gallery/menu/Menu.png', 'Main Menu Backdrop (Menu.png)'],
+      ['/api/gallery/loading/LOADT1.png', 'Loading Screen (LOADT1.png)'],
+      ['/api/gallery/menu/BKGND.png', 'Lobby Backdrop (BKGND.png)'],
+    ].map(([u, cap]) => `<div class="gal-item"><img src="${u}?t=${ts}" loading="lazy" /><div class="gal-cap">${cap}</div></div>`).join('');
+  } else {
+    feWrap.style.display = 'none';
+  }
+
   document.getElementById('artGallery').innerHTML = Array.from({length: 20}, (_, i) => 9481 + i).map(id =>
     `<div class="gal-item"><img src="/api/gallery/imagery/w00${id}.jpg?t=${Date.now()}" loading="lazy" /><div class="gal-cap">w00${id}.jpg</div></div>`).join('');
 
@@ -252,6 +274,7 @@ async function loadAll() {
     `<div class="gal-item portrait"><img src="/api/gallery/people/${l.portraitFile}?t=${Date.now()}" loading="lazy" /><div class="gal-cap">${l.name} (${l.title})</div></div>`).join('');
 
   document.getElementById('cfgColor').value = String(!!st.config.color_portraits);
+  document.getElementById('cfgFrontend').value = String(!!st.config.frontend_override);
   document.getElementById('cfgDiff').value = st.config.difficulty;
   document.getElementById('cfgEmbargo').value = String(!!st.config.arms_embargo);
   document.getElementById('cfgShield').value = st.config.missile_shield_mode;
@@ -274,6 +297,7 @@ async function applyConfigAndBuild() {
   const payload = {
     ui_theme: STATE.cfg.ui_theme,
     color_portraits: document.getElementById('cfgColor').value === 'true',
+    frontend_override: document.getElementById('cfgFrontend').value === 'true',
     difficulty: document.getElementById('cfgDiff').value,
     arms_embargo: document.getElementById('cfgEmbargo').value === 'true',
     missile_shield_mode: document.getElementById('cfgShield').value,

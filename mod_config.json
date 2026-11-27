@@ -1,6 +1,7 @@
 {
   "ui_theme": "tactical_blue",
   "color_portraits": true,
+  "frontend_override": true,
   "difficulty": "historic",
   "arms_embargo": true,
   "missile_shield_mode": "realistic",

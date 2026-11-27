@@ -13,6 +13,7 @@ sys.path.insert(0, str(WORKSPACE_ROOT / "src"))
 from dlc_graphics import (  # noqa: E402
     build_dlc_splash,
     build_event_imagery,
+    build_frontend_override,
     build_leader_portraits,
     build_styles_csv,
     build_ui_skin,
@@ -86,6 +87,8 @@ def main() -> None:
     build_dlc_splash(theme_key)
     imagery_count = build_event_imagery(theme_key)
     portrait_count = build_leader_portraits(theme_key, color_portraits)
+    frontend_override = bool(cfg.get("frontend_override", True))
+    frontend_count = build_frontend_override(theme_key) if frontend_override else 0
 
     sevt_count = sum(1 for ln in sevts_txt.splitlines() if ln and ln[0].isdigit())
     batt_count = sum(
@@ -97,7 +100,7 @@ def main() -> None:
         f"Build complete in {DIST_DIR} [Theme: {theme_name}]:\n"
         f"  Regions: {len(active_rids)} | Custom Techs: {len(ISRAELI_TECHS)} | Custom Units: {len(ISRAELI_UNITS)}\n"
         f"  OOB Files: {len(orbats)} ({batt_count} battalions) | Events: {sevt_count} | News/Decisions: {len(CUSTOM_NEWS)}\n"
-        f"  DLC Graphics: Skin4={skin_count} sheets | Splash=1 | EventArt={imagery_count} | Portraits={portrait_count}"
+        f"  DLC Graphics: Skin4={skin_count} sheets | Splash=1 | EventArt={imagery_count} | Portraits={portrait_count} | FrontEnd={frontend_count} files"
     )
 
 

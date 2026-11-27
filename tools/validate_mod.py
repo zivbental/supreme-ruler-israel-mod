@@ -11,7 +11,9 @@ from PIL import Image
 
 WORKSPACE_ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORKSPACE_ROOT / "tools"))
+sys.path.insert(0, str(WORKSPACE_ROOT / "src"))
 
+from mod_config import FRONTEND_OVERRIDE_FILES, load_mod_config  # noqa: E402
 from schema_inspector import (  # noqa: E402
     DIST_DIR,
     SR2030_DIR,
@@ -50,17 +52,25 @@ def main() -> int:
         print("ERROR: dist/ does not exist. Run python tools/build_mod.py first.")
         return 1
 
+    cfg = load_mod_config()
+    frontend_enabled = bool(cfg.get("frontend_override", True))
+    allowed_frontend = {p.replace("/", "\\").lower() for p in FRONTEND_OVERRIDE_FILES}
+
     deployed_rel: set[str] = set()
     if MANIFEST_PATH.exists():
         data = json.loads(MANIFEST_PATH.read_text(encoding="utf-8-sig"))
-        deployed_rel = {p.replace("/", "\\").lower() for p in data.get("files", [])}
+        deployed_rel = {
+            p.replace("/", "\\").lower()
+            for p in (data.get("files", []) + data.get("frontendOverrides", []))
+        }
 
     # 1. Non-destructive check + cp1252/CRLF check across all dist files
     dist_files = [p for p in DIST_DIR.rglob("*") if p.is_file()]
     for p in dist_files:
         rel = str(p.relative_to(DIST_DIR))
+        rel_l = rel.replace("/", "\\").lower()
         vanilla_target = SR2030_DIR / rel
-        if vanilla_target.exists() and rel.lower() not in deployed_rel:
+        if vanilla_target.exists() and rel_l not in deployed_rel and not (frontend_enabled and rel_l in allowed_frontend):
             errors.append(f"Vanilla collision detected: {rel} already exists in SR2030")
         if p.suffix.lower() in {".scenario", ".csv", ".cvp", ".regionincl", ".oof", ".oob", ".unit", ".ttrx", ".pplx", ".newsitems", ".wmdata"}:
             raw = p.read_bytes()
@@ -382,6 +392,25 @@ def main() -> int:
         errors.append("Missing Sandbox/Israel 1948/Israel1948-Styles.csv")
     elif "&&OBSTYLES" not in styles_path.read_text(encoding="cp1252"):
         errors.append("Israel1948-Styles.csv missing &&OBSTYLES section")
+
+    if frontend_enabled:
+        fe_specs = [
+            ("Graphics/Menu.png", (2048, 2048), None),
+            ("Graphics/BKGND.png", (1024, 1024), None),
+            ("Graphics/Loading/LOADT1.png", (2048, 2048), None),
+            ("Graphics/Skin5/SRBITSK.png", (2048, 2048), "RGBA"),
+            ("Localize/LOCALEN/Graphics/Skin5/SRBITS5.png", (2048, 2048), "RGBA"),
+        ]
+        for rel_fe, exp_size, exp_mode in fe_specs:
+            fep = DIST_DIR / rel_fe
+            if not fep.exists():
+                errors.append(f"Missing Option A front-end override file: {rel_fe}")
+            else:
+                with Image.open(fep) as im:
+                    if im.size != exp_size:
+                        errors.append(f"{rel_fe} expected size {exp_size}, got {im.size}")
+                    if exp_mode and im.mode != exp_mode:
+                        errors.append(f"{rel_fe} expected mode {exp_mode}, got {im.mode}")
 
     scen_txt = (DIST_DIR / "Sandbox/Israel 1948.scenario").read_text(encoding="cp1252")
     if re.search(r"^\s*ignorecache\s*:\s*1\b", scen_txt, re.I | re.M):

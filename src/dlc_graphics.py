@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import math
 import pathlib
 from typing import Dict, List, Tuple
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
-from mod_config import THEMES, WORKSPACE_ROOT
+from mod_config import FRONTEND_OVERRIDE_FILES, THEMES, VANILLA_BACKUP_DIR, WORKSPACE_ROOT
 from schema_inspector import DIST_DIR, SR2030_DIR
 
 ASSETS_RAW_DIR = WORKSPACE_ROOT / "assets" / "raw"
@@ -85,7 +86,6 @@ def _load_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont | ImageFo
 
 def _draw_magen_david(draw: ImageDraw.ImageDraw, cx: int, cy: int, radius: int, color: Tuple[int, ...], width: int = 2) -> None:
     """Draw clean vector Star of David emblem centered at (cx, cy)."""
-    import math
     for offset_deg in (-90, 90):
         pts = []
         for k in range(3):
@@ -94,23 +94,117 @@ def _draw_magen_david(draw: ImageDraw.ImageDraw, cx: int, cy: int, radius: int, 
         draw.polygon(pts, outline=color, width=width)
 
 
+def _resolve_vanilla_source(rel_path: str) -> pathlib.Path:
+    """Read pristine BattleGoat assets from .vanilla_backup first, else SR2030_DIR."""
+    backup = VANILLA_BACKUP_DIR / rel_path
+    if backup.exists():
+        return backup
+    return SR2030_DIR / rel_path
+
+
+def _draw_centered_text(
+    draw: ImageDraw.ImageDraw,
+    cx: int,
+    cy: int,
+    text: str,
+    font: ImageFont.FreeTypeFont | ImageFont.ImageFont,
+    fill: Tuple[int, ...],
+    shadow_fill: Tuple[int, ...] = (0, 0, 0, 210),
+    shadow_offset: int = 2,
+) -> None:
+    """Draw text centered at (cx, cy) with a crisp drop shadow."""
+    l, t, r, b = draw.textbbox((0, 0), text, font=font)
+    tx = cx - (r - l) // 2 - l
+    ty = cy - (b - t) // 2 - t
+    if shadow_offset:
+        draw.text((tx + shadow_offset, ty + shadow_offset), text, font=font, fill=shadow_fill)
+    draw.text((tx, ty), text, font=font, fill=fill)
+
+
+def _grade_theme_rgb(im: Image.Image, theme_key: str) -> Image.Image:
+    """Apply consistent theme color grading to an RGB illustration."""
+    if theme_key == "archival_1948":
+        return ImageOps.colorize(im.convert("L"), (18, 16, 12), (240, 224, 192))
+    if theme_key == "tactical_blue":
+        graded = ImageEnhance.Contrast(im).enhance(1.12)
+        arr = np.asarray(graded, dtype=np.float32)
+        arr[..., 0] *= 0.90
+        arr[..., 1] *= 0.96
+        arr[..., 2] = np.clip(arr[..., 2] * 1.10, 0, 255)
+        return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), mode="RGB")
+    return ImageEnhance.Color(im).enhance(1.14)
+
+
+def _compose_dlc_logo(theme_key: str) -> Image.Image:
+    """Compose the (724, 410) RGBA DLC Title Emblem for SRBITSK slot 153."""
+    theme = THEMES.get(theme_key, THEMES["tactical_blue"])
+    accent = theme["accent_rgb"]
+    gold = theme["gold_rgb"]
+    panel = theme["panel_rgb"]
+
+    w, h = 724, 410
+    cx, cy = w // 2, h // 2
+    r = 178
+
+    logo = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(logo)
+
+    # Central globe medallion
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(*panel, 225), outline=(*gold, 225), width=3)
+    d.ellipse((cx - r + 7, cy - r + 7, cx + r - 7, cy + r - 7), outline=(*accent, 185), width=2)
+
+    # Subtle geographic graticule arcs inside medallion
+    grid_col = (*accent, 58)
+    for rx in (52, 108, 152):
+        d.arc((cx - rx, cy - r + 10, cx + rx, cy + r - 10), start=0, end=360, fill=grid_col, width=1)
+    for ry in (48, 104):
+        d.line([(cx - r + 14, cy - ry), (cx + r - 14, cy - ry)], fill=grid_col, width=1)
+        d.line([(cx - r + 14, cy + ry), (cx + r - 14, cy + ry)], fill=grid_col, width=1)
+    d.line([(cx, cy - r + 10), (cx, cy + r - 10)], fill=grid_col, width=1)
+    d.line([(cx - r + 10, cy), (cx + r - 10, cy)], fill=grid_col, width=1)
+
+    # Center horizontal banner backing so main typography stays razor sharp
+    d.rectangle([(24, 118), (w - 24, 290)], fill=(8, 14, 24, 215))
+    d.line([(20, 118), (w - 20, 118)], fill=(*gold, 235), width=3)
+    d.line([(20, 124), (w - 20, 124)], fill=(*accent, 180), width=1)
+    d.line([(20, 284), (w - 20, 284)], fill=(*accent, 180), width=1)
+    d.line([(20, 290), (w - 20, 290)], fill=(*gold, 235), width=3)
+
+    # Crest: twin accent pips + centered gold Star of David
+    _draw_magen_david(d, cx, 60, 22, (*gold, 245), width=3)
+    _draw_magen_david(d, cx, 60, 12, (*accent, 210), width=1)
+
+    f_top = _load_font(54, bold=True)
+    f_main = _load_font(70, bold=True)
+    f_sub = _load_font(20, bold=True)
+
+    _draw_centered_text(d, cx, 162, "SUPREME RULER", f_top, (245, 248, 255, 255), shadow_offset=3)
+    _draw_centered_text(d, cx, 236, "ISRAEL 1948", f_main, (*gold, 255), shadow_offset=3)
+
+    # Bottom subtitle plaque inside medallion
+    d.rectangle([(cx - 196, 314), (cx + 196, 344)], fill=(8, 14, 24, 220), outline=(*accent, 190), width=1)
+    _draw_centered_text(d, cx, 329, "2030  •  GRAND CAMPAIGN", f_sub, (226, 238, 252, 250), shadow_offset=2)
+    return logo
+
+
 def build_ui_skin(theme_key: str) -> int:
-    """Create non-destructive Skin4 / Skin4c / LOCALEN Skin4 UI atlases from Skin5."""
+    """Create non-destructive Skin4 / Skin4c / LOCALEN Skin4 UI atlases from pristine Skin5."""
     theme = THEMES.get(theme_key, THEMES["tactical_blue"])
     r_m, g_m, b_m = theme["tint_rgb"]
     accent = theme["accent_rgb"]
 
-    sheet_pairs: List[Tuple[pathlib.Path, pathlib.Path]] = [
-        (SR2030_DIR / "Graphics/Skin5/SRBITSK.png", DIST_DIR / "Graphics/Skin4/SRBITSK.png"),
-        (SR2030_DIR / "Localize/LOCALEN/Graphics/Skin5/SRBITS5.png", DIST_DIR / "Localize/LOCALEN/Graphics/Skin4/SRBITS5.png"),
+    sheet_pairs: List[Tuple[str, pathlib.Path]] = [
+        ("Graphics/Skin5/SRBITSK.png", DIST_DIR / "Graphics/Skin4/SRBITSK.png"),
+        ("Localize/LOCALEN/Graphics/Skin5/SRBITS5.png", DIST_DIR / "Localize/LOCALEN/Graphics/Skin4/SRBITS5.png"),
     ]
     for sc in ("6", "9", "A", "G", "H", "I"):
         sheet_pairs.append(
-            (SR2030_DIR / f"Graphics/Skin5c/SRBITS{sc}.png", DIST_DIR / f"Graphics/Skin4c/SRBITS{sc}.png")
+            (f"Graphics/Skin5c/SRBITS{sc}.png", DIST_DIR / f"Graphics/Skin4c/SRBITS{sc}.png")
         )
 
     count = 0
-    for src, dst in sheet_pairs:
+    for src_rel, dst in sheet_pairs:
+        src = _resolve_vanilla_source(src_rel)
         dst.parent.mkdir(parents=True, exist_ok=True)
         with Image.open(src) as im:
             rgba = im.convert("RGBA")
@@ -123,7 +217,7 @@ def build_ui_skin(theme_key: str) -> int:
             chroma = max_c - min_c
             alpha = arr[..., 3:4]
 
-            # Apply stronger theme grading on low/mid-chroma dark panels & chrome (chroma < 45 & luma < 175)
+            # Apply stronger theme grading on low/mid-chroma dark panels & chrome
             luma = rgb.mean(axis=2, keepdims=True)
             mask = ((chroma < 52.0) & (luma < 185.0) & (alpha > 8.0)).astype(np.float32)
 
@@ -135,6 +229,10 @@ def build_ui_skin(theme_key: str) -> int:
             out_rgb = rgb * (1.0 - mask) + tinted * mask
             arr[..., :3] = np.clip(out_rgb, 0, 255)
             out_img = Image.fromarray(arr.astype(np.uint8), mode="RGBA")
+            if src_rel == "Graphics/Skin5/SRBITSK.png":
+                out_img.paste(Image.new("RGBA", (724, 410), (0, 0, 0, 0)), (1322, 2))
+                logo = _compose_dlc_logo(theme_key)
+                out_img.paste(logo, (1322, 2), logo)
             out_img.save(dst, format="PNG")
             count += 1
     return count
@@ -325,3 +423,185 @@ def build_leader_portraits(theme_key: str, color_portraits: bool) -> int:
         out_strip.save(dst_dir / f"pic{custom_pic}.png", format="PNG")
         count += 1
     return count
+
+
+def _make_menu_card(
+    art_src: pathlib.Path,
+    label: str,
+    theme_key: str,
+    state: str,
+    ribbon_text: str | None = None,
+) -> Image.Image:
+    """Create a (180, 260) RGBA main-menu button card matching Bitmaps.csv row 826."""
+    theme = THEMES.get(theme_key, THEMES["tactical_blue"])
+    accent = theme["accent_rgb"]
+    gold = theme["gold_rgb"]
+    panel = theme["panel_rgb"]
+
+    card = Image.new("RGBA", (180, 260), (0, 0, 0, 0))
+    # Leave 2px transparent outer gutter around (2, 2, 178, 258) -> 176x256 body
+    bw, bh = 176, 256
+    with Image.open(art_src) as im:
+        art = ImageOps.fit(im.convert("RGB"), (bw, bh), method=Image.Resampling.LANCZOS)
+
+    art = _grade_theme_rgb(art, theme_key)
+    if state == "disabled":
+        art = ImageOps.grayscale(art).convert("RGB")
+        art = ImageEnhance.Brightness(art).enhance(0.55)
+        art = ImageEnhance.Contrast(art).enhance(0.95)
+    elif state == "hover":
+        art = ImageEnhance.Brightness(art).enhance(1.16)
+        art = ImageEnhance.Contrast(art).enhance(1.12)
+    else:
+        art = ImageEnhance.Brightness(art).enhance(0.92)
+
+    body = art.convert("RGBA")
+    ov = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+
+    # Bottom footer gradient + solid label plaque
+    for y in range(bh - 78, bh):
+        alpha = int(230 * ((y - (bh - 78)) / 78.0))
+        d.line([(0, y), (bw, y)], fill=(8, 12, 20, alpha))
+
+    footer_fill = (*panel, 232) if state != "disabled" else (24, 26, 30, 235)
+    d.rectangle([(4, bh - 44), (bw - 5, bh - 5)], fill=footer_fill)
+
+    if state == "hover":
+        outer_c = (*gold, 250)
+        inner_c = (*accent, 235)
+        line_c = (*gold, 240)
+        txt_c = (*gold, 255)
+    elif state == "disabled":
+        outer_c = (96, 102, 112, 210)
+        inner_c = (68, 74, 84, 180)
+        line_c = (110, 116, 124, 180)
+        txt_c = (176, 182, 190, 230)
+    else:
+        outer_c = (*accent, 215)
+        inner_c = (*gold, 150)
+        line_c = (*accent, 200)
+        txt_c = (242, 248, 255, 255)
+
+    if ribbon_text and state != "disabled":
+        d.rectangle([(6, 8), (bw - 7, 27)], fill=(*gold, 235))
+        _draw_centered_text(d, bw // 2, 17, ribbon_text, _load_font(11, bold=True), (14, 18, 26, 255), shadow_offset=0)
+
+    d.line([(4, bh - 44), (bw - 5, bh - 44)], fill=line_c, width=2)
+    d.rectangle([(0, 0), (bw - 1, bh - 1)], outline=outer_c, width=2)
+    d.rectangle([(3, 3), (bw - 4, bh - 4)], outline=inner_c, width=1)
+
+    _draw_centered_text(d, bw // 2, bh - 25, label, _load_font(16, bold=True), txt_c, shadow_offset=2)
+
+    composed = Image.alpha_composite(body, ov)
+    card.paste(composed, (2, 2), composed)
+    return card
+
+
+def build_frontend_override(theme_key: str) -> int:
+    """Build all 5 reversible Option A front-end files in dist/ (read vanilla sources cleanly)."""
+    theme = THEMES.get(theme_key, THEMES["tactical_blue"])
+    accent = theme["accent_rgb"]
+    gold = theme["gold_rgb"]
+    panel = theme["panel_rgb"]
+
+    splash_raw = _find_raw_image("spl0948_raw")
+    art97 = _find_raw_image("w009497_raw") or splash_raw
+    art99 = _find_raw_image("w009499_raw") or splash_raw
+    if splash_raw is None or art97 is None or art99 is None:
+        raise FileNotFoundError("Missing raw imagery assets in assets/raw/ for front-end override")
+
+    # 1. Graphics/Menu.png (2048x2048 RGB)
+    menu_dst = DIST_DIR / "Graphics/Menu.png"
+    menu_dst.parent.mkdir(parents=True, exist_ok=True)
+    with Image.open(splash_raw) as im:
+        menu_rgb = ImageOps.fit(im.convert("RGB"), (2048, 2048), method=Image.Resampling.LANCZOS)
+    menu_rgb = ImageEnhance.Brightness(_grade_theme_rgb(menu_rgb, theme_key)).enhance(0.84)
+    menu_rgba = menu_rgb.convert("RGBA")
+    ov = Image.new("RGBA", (2048, 2048), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    for y in range(0, 760):
+        alpha = int(175 * (1.0 - y / 760.0) ** 1.1)
+        od.line([(0, y), (2048, y)], fill=(*panel, alpha))
+    for y in range(1260, 2048):
+        alpha = int(205 * ((y - 1260) / 788.0) ** 0.9)
+        od.line([(0, y), (2048, y)], fill=(8, 12, 22, alpha))
+    od.line([(96, 1324), (1952, 1324)], fill=(*gold, 150), width=3)
+    od.line([(96, 2006), (1952, 2006)], fill=(*accent, 145), width=2)
+    Image.alpha_composite(menu_rgba, ov).convert("RGB").save(menu_dst, format="PNG")
+
+    # 2. Graphics/BKGND.png (1024x1024 RGB)
+    bkgnd_dst = DIST_DIR / "Graphics/BKGND.png"
+    with Image.open(art97) as im:
+        bg_rgb = ImageOps.fit(im.convert("RGB"), (1024, 1024), method=Image.Resampling.LANCZOS)
+    bg_rgb = _grade_theme_rgb(bg_rgb, theme_key)
+    bg_arr = np.asarray(bg_rgb, dtype=np.float32) * 0.34 + np.array(panel, dtype=np.float32) * 0.66
+    bg_rgba = Image.fromarray(np.clip(bg_arr, 0, 255).astype(np.uint8), mode="RGB").convert("RGBA")
+    bg_ov = Image.new("RGBA", (1024, 1024), (0, 0, 0, 0))
+    bg_d = ImageDraw.Draw(bg_ov)
+    for gxy in range(0, 1024, 32):
+        bg_d.line([(gxy, 0), (gxy, 1024)], fill=(*accent, 24), width=1)
+        bg_d.line([(0, gxy), (1024, gxy)], fill=(*accent, 24), width=1)
+    _draw_magen_david(bg_d, 916, 916, 56, (*gold, 42), width=3)
+    Image.alpha_composite(bg_rgba, bg_ov).convert("RGB").save(bkgnd_dst, format="PNG")
+
+    # 3. Graphics/Loading/LOADT1.png (2048x2048 RGB)
+    load_dst = DIST_DIR / "Graphics/Loading/LOADT1.png"
+    load_dst.parent.mkdir(parents=True, exist_ok=True)
+    with Image.open(art99) as im:
+        load_rgb = ImageOps.fit(im.convert("RGB"), (2048, 2048), method=Image.Resampling.LANCZOS)
+    load_rgb = ImageEnhance.Brightness(_grade_theme_rgb(load_rgb, theme_key)).enhance(0.92)
+    load_rgba = load_rgb.convert("RGBA")
+    lov = Image.new("RGBA", (2048, 2048), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lov)
+    # Place title banner in the widescreen-safe middle-lower band (y=1300..1690)
+    for y in range(1220, 1780):
+        dist_center = abs(y - 1500) / 280.0
+        alpha = int(218 * max(0.0, 1.0 - dist_center ** 1.6))
+        ld.line([(0, y), (2048, y)], fill=(8, 14, 24, alpha))
+    ld.line([(160, 1344), (1888, 1344)], fill=(*gold, 210), width=4)
+    ld.line([(160, 1656), (1888, 1656)], fill=(*accent, 195), width=3)
+    _draw_magen_david(ld, 1812, 1500, 62, (*gold, 210), width=4)
+    _draw_centered_text(ld, 1024, 1388, "SUPREME RULER 2030   |   GRAND CAMPAIGN EXPANSION", _load_font(30, bold=True), (*gold, 245), shadow_offset=3)
+    _draw_centered_text(ld, 1024, 1492, "ISRAEL 1948", _load_font(96, bold=True), (248, 250, 255, 255), shadow_offset=4)
+    _draw_centered_text(ld, 1024, 1602, "PARTITION TO STATEHOOD (1947 - 2035+)   •   LOADING THEATRE", _load_font(34, bold=True), (*accent, 255), shadow_offset=3)
+    Image.alpha_composite(load_rgba, lov).convert("RGB").save(load_dst, format="PNG")
+
+    # 4. Graphics/Skin5/SRBITSK.png (2048x2048 RGBA) — replace slot 153 logo cleanly
+    srk_dst = DIST_DIR / "Graphics/Skin5/SRBITSK.png"
+    srk_dst.parent.mkdir(parents=True, exist_ok=True)
+    with Image.open(_resolve_vanilla_source("Graphics/Skin5/SRBITSK.png")) as im:
+        srk = im.convert("RGBA")
+    srk.paste(Image.new("RGBA", (724, 410), (0, 0, 0, 0)), (1322, 2))
+    logo = _compose_dlc_logo(theme_key)
+    srk.paste(logo, (1322, 2), logo)
+    srk.save(srk_dst, format="PNG")
+
+    # 5. Localize/LOCALEN/Graphics/Skin5/SRBITS5.png (2048x2048 RGBA) — replace 5 main menu cards
+    sr5_dst = DIST_DIR / "Localize/LOCALEN/Graphics/Skin5/SRBITS5.png"
+    sr5_dst.parent.mkdir(parents=True, exist_ok=True)
+    with Image.open(_resolve_vanilla_source("Localize/LOCALEN/Graphics/Skin5/SRBITS5.png")) as im:
+        sr5 = im.convert("RGBA")
+
+    card_specs = [
+        ("TUTORIAL", _find_raw_image("w009486_raw") or splash_raw, None),
+        ("SANDBOX", splash_raw, "ISRAEL 1948"),
+        ("LOAD", _find_raw_image("w009494_raw") or art97, None),
+        ("ONLINE", _find_raw_image("w009495_raw") or art97, None),
+        ("CAMPAIGN", art99, None),
+    ]
+    clear_box = Image.new("RGBA", (180, 260), (0, 0, 0, 0))
+    for idx, (lbl, art_path, ribbon) in enumerate(card_specs):
+        nx = 2 + idx * 182
+        dx = 912 + idx * 182
+        for state, x_pos, y_pos in (
+            ("normal", nx, 1524),
+            ("hover", nx, 1786),
+            ("disabled", dx, 1524),
+        ):
+            card_im = _make_menu_card(art_path, lbl, theme_key, state, ribbon_text=ribbon)
+            sr5.paste(clear_box, (x_pos, y_pos))
+            sr5.paste(card_im, (x_pos, y_pos), card_im)
+    sr5.save(sr5_dst, format="PNG")
+
+    return len(FRONTEND_OVERRIDE_FILES)

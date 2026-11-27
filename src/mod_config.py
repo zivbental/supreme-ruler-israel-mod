@@ -8,10 +8,20 @@ from typing import Any, Dict
 
 WORKSPACE_ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONFIG_PATH = WORKSPACE_ROOT / "mod_config.json"
+VANILLA_BACKUP_DIR = WORKSPACE_ROOT / ".vanilla_backup"
+
+FRONTEND_OVERRIDE_FILES = (
+    "Graphics/Menu.png",
+    "Graphics/BKGND.png",
+    "Graphics/Loading/LOADT1.png",
+    "Graphics/Skin5/SRBITSK.png",
+    "Localize/LOCALEN/Graphics/Skin5/SRBITS5.png",
+)
 
 DEFAULT_CONFIG: Dict[str, Any] = {
     "ui_theme": "tactical_blue",
     "color_portraits": True,
+    "frontend_override": True,
     "difficulty": "historic",
     "arms_embargo": True,
     "missile_shield_mode": "realistic",
@@ -102,6 +112,7 @@ def load_mod_config() -> Dict[str, Any]:
     except (TypeError, ValueError):
         cfg["starting_treasury_mult"] = 1.0
     cfg["color_portraits"] = bool(cfg.get("color_portraits", True))
+    cfg["frontend_override"] = bool(cfg.get("frontend_override", True))
     cfg["arms_embargo"] = bool(cfg.get("arms_embargo", True))
     try:
         cfg["map_music"] = int(cfg.get("map_music", 0))
